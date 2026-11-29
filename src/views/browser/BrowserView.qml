@@ -1618,6 +1618,7 @@ Maui.Page
         _incognitoProfile = _incognitoProfilePrototype.instance()
         _syncOverviewHeadBar()
 
+        const launchUrls = control === root.browserView ? fieryLaunchUrls : []
         if (appSettings.sessionUrlsJson.length > 0)
         {
             var entries = root.decodeSessionUrlsJson(appSettings.sessionUrlsJson)
@@ -1659,12 +1660,16 @@ Maui.Page
                     if (typeof secondary === "string" && secondary.length > 0 && secondary.length <= 2048)
                         openSplit(secondary)
                 })
-                if (opened > 0)
+                if (opened > 0 && launchUrls.length === 0)
                     return
             }
         }
 
-        openTab(appSettings.homePage)
+        if (launchUrls.length === 0)
+            openTab(appSettings.homePage)
+        else
+            for (const url of launchUrls)
+                openTab(url, null, true)
     }
 
     Component
@@ -2082,7 +2087,7 @@ Maui.Page
         return [-1,-1]
     }
 
-    function openTab(path, profile)
+    function openTab(path, profile, foreground = false)
     {
         if(findTab(path))
             return;
@@ -2103,7 +2108,7 @@ Maui.Page
             props["browserProfile"] = profile
 
         activeView.addTab(privateMode ? _privateBrowserComponent : _browserComponent,
-                          props, !appSettings.switchToTab && path.length > 0);
+                          props, !foreground && !appSettings.switchToTab && path.length > 0);
 
         if(path.length === 0)
             Qt.callLater(openEditMode)

@@ -209,12 +209,23 @@ int main(int argc, char *argv[])
     QCommandLineParser parser;
 
     about.setupCommandLine(&parser);
+    parser.addPositionalArgument(QStringLiteral("url"), i18n("URL to open"), QStringLiteral("[url...]"));
     parser.process(app);
 
     about.processCommandLine(&parser);
 
+    QStringList launchUrls;
+    for (const QString &argument : parser.positionalArguments()) {
+        const QUrl target = QUrl::fromUserInput(argument, QDir::currentPath());
+        if (target.isValid() && (target.scheme() == QStringLiteral("http")
+                                 || target.scheme() == QStringLiteral("https")
+                                 || target.isLocalFile()))
+            launchUrls.append(target.toString(QUrl::FullyEncoded));
+    }
+
     PortalInhibit portalInhibit(8, QStringLiteral("Playing media"), &app);
     QQmlApplicationEngine engine;
+    engine.rootContext()->setContextProperty(QStringLiteral("fieryLaunchUrls"), launchUrls);
     engine.rootContext()->setContextProperty(QStringLiteral("portalInhibit"), &portalInhibit);
     engine.rootContext()->setContextProperty(QStringLiteral("fieryFaviconCachePath"), faviconCachePath);
     engine.rootContext()->setContextProperty(QStringLiteral("fieryFaviconTempPath"), faviconTempPath);
