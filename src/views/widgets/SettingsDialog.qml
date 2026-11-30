@@ -15,6 +15,22 @@ Maui.SettingsDialog
     Maui.InfoDialog
     {
         id: confirmationDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: confirmationDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + confirmationDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: confirmationDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property string url: ""
         property string displayUrl: ""
 
@@ -1029,8 +1045,31 @@ Maui.SettingsDialog
                     Maui.InfoDialog
                     {
                         id: _addCredentialsDialog
+                        padding: 0
+                        spacing: Maui.Style.space.small
+                        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+                        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+                        Binding
+                        {
+                            target: _addCredentialsDialog.contentItem
+                            property: "rightPadding"
+                            value: Maui.Style.contentMargins + _addCredentialsDialog.contentItem.effectiveScrollBarWidth
+                        }
+                        Binding
+                        {
+                            target: _addCredentialsDialog.footer
+                            property: "padding"
+                            value: Maui.Style.contentMargins
+                        }
                         title: i18n("Add Credentials")
                         standardButtons: Dialog.Ok | Dialog.Cancel
+                        Component.onCompleted:
+                        {
+                            const saveButton = standardButton(Dialog.Ok)
+                            saveButton.text = i18n("Save")
+                            saveButton.enabled = Qt.binding(() => pendingHost.trim().length > 0
+                                && pendingUsername.trim().length > 0)
+                        }
 
                         property string pendingHost: ""
                         property string pendingUsername: ""
@@ -1059,52 +1098,65 @@ Maui.SettingsDialog
                             Fiery.PasswordManager.save(host, username, password)
                         }
 
-                        Maui.SectionGroup
+                        Maui.SectionItem
                         {
-                            title: i18n("Credentials")
-                            Layout.fillWidth: true
+                            flat: true
+                            leftPadding: 0
+                            rightPadding: 0
+                            label2.wrapMode: Text.WordWrap
+                            label1.text: i18n("Domain")
+                            label2.text: i18n("The site where the credential is used.")
 
-                            Maui.SectionItem
+                            Maui.TextField
                             {
-                                label1.text: i18n("Domain")
-                                label2.text: i18n("The site where the credential is used.")
-
-                                Maui.TextField
-                                {
-                                    id: _addHostField
-                                    Layout.fillWidth: true
-                                    placeholderText: "accounts.example.com"
-                                    onTextChanged: _addCredentialsDialog.pendingHost = text
-                                }
+                                id: _addHostField
+                                inputMethodHints: Qt.ImhUrlCharactersOnly | Qt.ImhNoAutoUppercase
+                                Maui.Controls.status: text.trim().length > 0 ? Maui.Controls.Normal : Maui.Controls.Negative
+                                Maui.Controls.subtitle: text.trim().length > 0 ? "" : i18n("Enter the site domain.")
+                                Layout.fillWidth: true
+                                placeholderText: "accounts.example.com"
+                                onTextChanged: _addCredentialsDialog.pendingHost = text
                             }
+                        }
 
-                            Maui.SectionItem
+                        Maui.SectionItem
+                        {
+                            flat: true
+                            leftPadding: 0
+                            rightPadding: 0
+                            label2.wrapMode: Text.WordWrap
+                            label1.text: i18n("Username")
+                            label2.text: i18n("The login name or email address.")
+
+                            Maui.TextField
                             {
-                                label1.text: i18n("Username")
-                                label2.text: i18n("The login name or email address.")
-
-                                Maui.TextField
-                                {
-                                    id: _addUsernameField
-                                    Layout.fillWidth: true
-                                    placeholderText: "name@example.com"
-                                    onTextChanged: _addCredentialsDialog.pendingUsername = text
-                                }
+                                id: _addUsernameField
+                                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhSensitiveData
+                                Maui.Controls.status: text.trim().length > 0 ? Maui.Controls.Normal : Maui.Controls.Negative
+                                Maui.Controls.subtitle: text.trim().length > 0 ? "" : i18n("Enter the login name or email address.")
+                                Layout.fillWidth: true
+                                placeholderText: "name@example.com"
+                                onTextChanged: _addCredentialsDialog.pendingUsername = text
                             }
+                        }
 
-                            Maui.SectionItem
+                        Maui.SectionItem
+                        {
+                            flat: true
+                            leftPadding: 0
+                            rightPadding: 0
+                            label2.wrapMode: Text.WordWrap
+                            label1.text: i18n("Password")
+                            label2.text: i18n("The password to store for this site.")
+
+                            Maui.TextField
                             {
-                                label1.text: i18n("Password")
-                                label2.text: i18n("The password to store for this site.")
-
-                                Maui.TextField
-                                {
-                                    id: _addPasswordField
-                                    Layout.fillWidth: true
-                                    placeholderText: i18n("Password")
-                                    echoMode: TextInput.Password
-                                    onTextChanged: _addCredentialsDialog.pendingPassword = text
-                                }
+                                id: _addPasswordField
+                                inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
+                                Layout.fillWidth: true
+                                placeholderText: i18n("Password")
+                                echoMode: TextInput.Password
+                                onTextChanged: _addCredentialsDialog.pendingPassword = text
                             }
                         }
                     }

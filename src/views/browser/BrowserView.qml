@@ -524,7 +524,24 @@ Maui.Page
     Maui.InfoDialog
     {
         id: _siteSettingsDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: _siteSettingsDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + _siteSettingsDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: _siteSettingsDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         title: i18n("Site settings")
+        message: i18n("Permissions for this site.\n%1", siteName)
 
         property url siteOrigin: ""
         property string siteName: ""
@@ -565,47 +582,45 @@ Maui.Page
             siteName = ""
         }
 
-        Maui.SectionGroup
+        Repeater
         {
-            title: i18n("Permissions for this site.")
-            description: _siteSettingsDialog.siteName
+            model: _siteSettingsDialog.permissionDefinitions
 
-            Repeater
+            delegate: Maui.FlexSectionItem
             {
-                model: _siteSettingsDialog.permissionDefinitions
+                flat: true
+                leftPadding: 0
+                rightPadding: 0
+                label2.wrapMode: Text.WordWrap
+                required property var modelData
 
-                delegate: Maui.FlexSectionItem
+                label1.text: modelData.label
+                label2.text: modelData.description
+
+                Switch
                 {
-                    required property var modelData
-
-                    label1.text: modelData.label
-                    label2.text: modelData.description
-
-                    Switch
+                    Layout.fillHeight: true
+                    checkable: true
+                    enabled: _siteSettingsDialog.siteProfile !== null
+                    checked:
                     {
-                        Layout.fillHeight: true
-                        checkable: true
-                        enabled: _siteSettingsDialog.siteProfile !== null
-                        checked:
-                        {
-                            _siteSettingsDialog.permissionRevision
-                            const sitePermission = _siteSettingsDialog.permission(modelData.type)
-                            return sitePermission && sitePermission.isValid
-                                   && sitePermission.state === WebEnginePermission.Granted
-                        }
-                        onToggled:
-                        {
-                            const sitePermission = _siteSettingsDialog.permission(modelData.type)
-                            if (!sitePermission || !sitePermission.isValid)
-                                return
+                        _siteSettingsDialog.permissionRevision
+                        const sitePermission = _siteSettingsDialog.permission(modelData.type)
+                        return sitePermission && sitePermission.isValid
+                               && sitePermission.state === WebEnginePermission.Granted
+                    }
+                    onToggled:
+                    {
+                        const sitePermission = _siteSettingsDialog.permission(modelData.type)
+                        if (!sitePermission || !sitePermission.isValid)
+                            return
 
-                            if (checked)
-                                sitePermission.grant()
-                            else
-                                sitePermission.deny()
+                        if (checked)
+                            sitePermission.grant()
+                        else
+                            sitePermission.deny()
 
-                            _siteSettingsDialog.permissionRevision++
-                        }
+                        _siteSettingsDialog.permissionRevision++
                     }
                 }
             }
@@ -615,6 +630,22 @@ Maui.Page
     Maui.InfoDialog
     {
         id: _clearSiteDataDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: _clearSiteDataDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + _clearSiteDataDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: _clearSiteDataDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property var targetBrowser: null
         title: i18n("Clear Site Data")
         message: targetBrowser ? i18n("Clear cookies and site data for %1?", targetBrowser.url.toString()) : ""

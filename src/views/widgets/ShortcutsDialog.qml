@@ -1,3 +1,4 @@
+import QtQuick
 import QtQuick.Controls
 
 import org.mauikit.controls as Maui
@@ -5,15 +6,37 @@ import org.mauikit.controls as Maui
 Maui.InfoDialog
 {
     id: control
+    padding: 0
+    spacing: Maui.Style.space.small
+    width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+    height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+    Binding
+    {
+        target: control.contentItem
+        property: "rightPadding"
+        value: Maui.Style.contentMargins + control.contentItem.effectiveScrollBarWidth
+    }
+    Binding
+    {
+        target: control.footer
+        property: "padding"
+        value: Maui.Style.contentMargins
+    }
 
     title: i18n("Shortcuts")
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         title: i18n("Tabs")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Open Navigation")
 
             Maui.ToolActions
@@ -28,6 +51,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("New Tab")
 
             Maui.ToolActions
@@ -42,6 +68,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Close Tab")
 
             Maui.ToolActions
@@ -56,6 +85,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Reopen Closed Tab")
 
             Maui.ToolActions
@@ -71,6 +103,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Next Tab")
 
             Maui.ToolActions
@@ -85,6 +120,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Previous Tab")
 
             Maui.ToolActions
@@ -100,6 +138,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Jump to Tab")
 
             Maui.ToolActions
@@ -114,6 +155,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("New Window")
 
             Maui.ToolActions
@@ -128,6 +172,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Toggle Private Browsing")
 
             Maui.ToolActions
@@ -144,10 +191,16 @@ Maui.InfoDialog
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         title: i18n("Navigation")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Reload Page")
 
             Maui.ToolActions
@@ -162,6 +215,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Hard Reload")
 
             Maui.ToolActions
@@ -177,6 +233,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Stop Loading")
 
             Maui.ToolActions
@@ -190,6 +249,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Back")
 
             Maui.ToolActions
@@ -204,6 +266,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Forward")
 
             Maui.ToolActions
@@ -218,6 +283,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Find In Page")
 
             Maui.ToolActions
@@ -232,6 +300,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("View Page Source")
 
             Maui.ToolActions
@@ -247,10 +318,16 @@ Maui.InfoDialog
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         title: i18n("Page")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Bookmark Page")
 
             Maui.ToolActions
@@ -265,6 +342,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Downloads")
 
             Maui.ToolActions
@@ -279,6 +359,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("History")
 
             Maui.ToolActions
@@ -293,6 +376,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Save Page")
 
             Maui.ToolActions
@@ -307,6 +393,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Zoom In")
 
             Maui.ToolActions
@@ -321,6 +410,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Zoom Out")
 
             Maui.ToolActions
@@ -335,6 +427,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Reset Zoom")
 
             Maui.ToolActions
@@ -349,6 +444,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Toggle Full Screen")
 
             Maui.ToolActions

@@ -7,6 +7,22 @@ import org.maui.fiery as Fiery
 Maui.InfoDialog
 {
     id: control
+    padding: 0
+    spacing: Maui.Style.space.small
+    width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+    height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+    Binding
+    {
+        target: control.contentItem
+        property: "rightPadding"
+        value: Maui.Style.contentMargins + control.contentItem.effectiveScrollBarWidth
+    }
+    Binding
+    {
+        target: control.footer
+        property: "padding"
+        value: Maui.Style.contentMargins
+    }
 
     title: i18n("Enable DRM Playback")
 
@@ -25,7 +41,11 @@ Maui.InfoDialog
     Component.onCompleted:
     {
         var btn = standardButton(Dialog.Ok)
-        if (btn) btn.palette.buttonText = Maui.Theme.positiveTextColor
+        if (btn) {
+            btn.text = i18n("Install")
+            btn.Maui.Controls.status = Maui.Controls.Positive
+            btn.enabled = Qt.binding(() => !control._isActive)
+        }
     }
 
     Connections
@@ -33,9 +53,6 @@ Maui.InfoDialog
         target: Fiery.WidevineInstaller
         function onStateChanged()
         {
-            var btn = control.standardButton(Dialog.Ok)
-            if (btn) btn.enabled = !control._isActive
-
             if (Fiery.WidevineInstaller.state === Fiery.WidevineInstaller.Ready) {
                 control.alert(i18n("Installed. Restart Fiery to enable DRM."), 0)
                 Qt.callLater(function() { control.close() })
