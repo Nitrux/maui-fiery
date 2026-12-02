@@ -326,8 +326,8 @@ Maui.SplitViewItem
                 var host = ""
                 try { host = new URL(_webView.url.toString()).hostname } catch(e) {}
                 return host.length > 0
-                    ? i18n("%1 is now fullscreen · Press Esc to exit", host)
-                    : i18n("Page is now fullscreen · Press Esc to exit")
+                    ? i18n("%1 is now fullscreen • Press Esc to exit", host)
+                    : i18n("Page is now fullscreen • Press Esc to exit")
             }
         }
 
