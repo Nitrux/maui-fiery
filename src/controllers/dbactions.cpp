@@ -128,11 +128,6 @@ void DBActions::clearClosedTabs()
 
 DBActions::DBActions(QObject *parent) : DB(parent)
 {
-    connect(qApp, &QCoreApplication::aboutToQuit, []()
-    {
-        delete m_instance;
-        m_instance = nullptr;
-    });
 }
 
 const QVariantList DBActions::get(const QString &queryTxt, std::function<bool(QVariantMap &item)> modifier) const

@@ -6,17 +6,17 @@ BookMarksModel::BookMarksModel()
 {
     this->setList();
 
-    connect(DBActions::getInstance(), &DBActions::bookmarkInserted, [this](UrlData)
+    connect(DBActions::getInstance(), &DBActions::bookmarkInserted, this, [this](UrlData)
     {
         this->setList();
     });
 
-    connect(DBActions::getInstance(), &DBActions::bookmarkRemoved, [this](QUrl)
+    connect(DBActions::getInstance(), &DBActions::bookmarkRemoved, this, [this](QUrl)
     {
         this->setList();
     });
 
-    connect(DBActions::getInstance(), &DBActions::iconInserted, [this](QUrl url, QString icon)
+    connect(DBActions::getInstance(), &DBActions::iconInserted, this, [this](QUrl url, QString icon)
     {
         auto index = this->indexOf(FMH::MODEL_KEY::URL, url.toString());
         if (index > -1 && index < this->m_list.size()) {

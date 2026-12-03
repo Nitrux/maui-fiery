@@ -116,13 +116,17 @@ void DownloadsManager::removeAndDeleteFile(int index)
                                        + QDir::separator()
                                        + record->downloadFileName).canonicalFilePath();
 
-    if (dirPath.isEmpty() || filePath.isEmpty() || !filePath.startsWith(dirPath + QDir::separator()))
+    // A missing file has no canonical path; there is nothing left to delete.
+    if (!filePath.isEmpty())
     {
-        qWarning() << "DownloadsManager::removeAndDeleteFile: refusing to delete out-of-bounds path" << filePath;
-    }
-    else
-    {
-        QFile::remove(filePath);
+        if (dirPath.isEmpty() || !filePath.startsWith(dirPath + QDir::separator()))
+        {
+            qWarning() << "DownloadsManager::removeAndDeleteFile: refusing to delete out-of-bounds path" << filePath;
+        }
+        else
+        {
+            QFile::remove(filePath);
+        }
     }
 
     adjustPendingRetriesAfterRemoval(index);

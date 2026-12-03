@@ -5,6 +5,7 @@ import QtQuick.Layouts
 import QtWebEngine
 
 import org.mauikit.controls as Maui
+import org.mauikit.filebrowsing as FB
 
 import org.maui.fiery as Fiery
 
@@ -25,6 +26,7 @@ Maui.SideBarView
 
     sideBar.autoShow: false
     sideBar.autoHide: true
+    sideBar.animationDuration: _sideBarView.sideBar.position > 0 ? Maui.Style.units.longDuration : 0
     sideBar.collapsed: true
     sideBar.floats: true
     sideBar.resizeable: false
@@ -186,6 +188,13 @@ Maui.SideBarView
                             Qt.openUrlExternally(filePath)
                     }
 
+                    FB.DeleteDialog
+                    {
+                        id: _deleteDownloadDialog
+                        property int downloadIndex: -1
+                        onConfirmed: Fiery.DownloadsManager.removeAndDeleteFile(downloadIndex)
+                    }
+
                     // Shared context menu — populated with the tapped row's data
                     // before popup() is called, matching the pattern used in HomeView.
                     Maui.ContextualMenu
@@ -256,9 +265,14 @@ Maui.SideBarView
 
                         MenuItem
                         {
-                            text: i18n("Delete File")
+                            text: i18n("Delete")
                             icon.name: "edit-delete"
-                            onTriggered: Fiery.DownloadsManager.removeAndDeleteFile(_downloadMenu.rowIndex)
+                            onTriggered:
+                            {
+                                _deleteDownloadDialog.downloadIndex = _downloadMenu.rowIndex
+                                _deleteDownloadDialog.urls = [_downloadMenu.currentFilePath]
+                                _deleteDownloadDialog.open()
+                            }
                         }
                     }
 

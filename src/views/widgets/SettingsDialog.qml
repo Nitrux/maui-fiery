@@ -15,6 +15,15 @@ Maui.SettingsDialog
     Maui.InfoDialog
     {
         id: confirmationDialog
+        implicitWidth: Maui.Style.units.gridUnit * 22
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        Binding
+        {
+            target: confirmationDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -34,7 +43,7 @@ Maui.SettingsDialog
         property string url: ""
         property string displayUrl: ""
 
-        title: i18n("Reset downloads folder")
+        title: i18n("Reset Downloads Folder")
         message: i18n("Reset the downloads folder back to the default location?\n%1", displayUrl.length > 0 ? displayUrl : url)
         template.iconSource: "emblem-warning"
 
@@ -1045,6 +1054,12 @@ Maui.SettingsDialog
                     Maui.InfoDialog
                     {
                         id: _addCredentialsDialog
+                        Binding
+                        {
+                            target: _addCredentialsDialog.footer.contentItem
+                            property: "layoutDirection"
+                            value: Qt.RightToLeft
+                        }
                         padding: 0
                         spacing: Maui.Style.space.small
                         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -1154,7 +1169,7 @@ Maui.SettingsDialog
                                 id: _addPasswordField
                                 inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhHiddenText | Qt.ImhSensitiveData
                                 Layout.fillWidth: true
-                                placeholderText: i18n("Password")
+                                placeholderText: i18n("Enter the password to save")
                                 echoMode: TextInput.Password
                                 onTextChanged: _addCredentialsDialog.pendingPassword = text
                             }

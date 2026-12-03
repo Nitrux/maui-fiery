@@ -540,7 +540,7 @@ Maui.Page
             property: "padding"
             value: Maui.Style.contentMargins
         }
-        title: i18n("Site settings")
+        title: i18n("Site Settings")
         message: i18n("Permissions for this site.\n%1", siteName)
 
         property url siteOrigin: ""
@@ -630,6 +630,17 @@ Maui.Page
     Maui.InfoDialog
     {
         id: _clearSiteDataDialog
+        implicitWidth: Maui.Style.units.gridUnit * 22
+        template.iconSource: "edit-delete"
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        template.visible: true
+        Binding
+        {
+            target: _clearSiteDataDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -1353,6 +1364,13 @@ Maui.Page
             }
         ]
 
+        Binding
+        {
+            target: _publicOverviewButton.parent ? _publicOverviewButton.parent.parent : null
+            property: "visible"
+            value: root.isWide && _browserListView.count > 1
+        }
+
         tabBar.rightContent: [
             ToolSeparator
             {
@@ -1558,6 +1576,13 @@ Maui.Page
                 }
             ]
 
+            Binding
+            {
+                target: _privateOverviewButton.parent ? _privateOverviewButton.parent.parent : null
+                property: "visible"
+                value: root.isWide && _privateTabView.count > 1
+            }
+
             tabBar.rightContent: [
                 ToolSeparator
                 {
@@ -1744,13 +1769,23 @@ Maui.Page
 
             ToolButton
             {
-                id: _sidebarButton
-                icon.name: _sideBarView.sideBar.visible ? "sidebar-collapse" : "sidebar-expand"
+                id: _sidebarToggleButton
+                property bool sidebarOpen: _sideBarView.sideBar.visible
+
+                icon.name: sidebarOpen ? "sidebar-collapse" : "sidebar-expand"
                 onClicked:
                 {
                     _sideBarView.sideBar.toggle()
                 }
-                checked: _sideBarView.sideBar.visible
+                checked: sidebarOpen
+
+                Connections
+                {
+                    target: _sideBarView.sideBar
+                    function onOpened() { _sidebarToggleButton.sidebarOpen = true }
+                    function onClosed() { _sidebarToggleButton.sidebarOpen = false }
+                }
+
                 ToolTip.delay: 1000
                 ToolTip.timeout: 5000
                 ToolTip.visible: hovered

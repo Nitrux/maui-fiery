@@ -37,7 +37,7 @@ public:
         if (m_instance)
             return m_instance;
 
-        m_instance = new DBActions;
+        m_instance = new DBActions(qApp);
         return m_instance;
     }
 

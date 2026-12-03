@@ -7,6 +7,14 @@ import org.maui.fiery as Fiery
 Maui.InfoDialog
 {
     id: control
+    template.iconSizeHint: 32
+    template.iconVisible: true
+    Binding
+    {
+        target: control.footer.contentItem
+        property: "layoutDirection"
+        value: Qt.RightToLeft
+    }
     padding: 0
     spacing: Maui.Style.space.small
     width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
