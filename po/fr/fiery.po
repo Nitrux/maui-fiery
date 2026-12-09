@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-sol\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-fiery/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2024-04-27 14:50+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
@@ -13,595 +13,2671 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: TolkTolk\n"
 
-#: src/main.cpp:36
-#, kde-format
-msgid "Browse and organize the web."
-msgstr "Naviguer et organiser votre Internet."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1ec6c1d2ad445c63f583770034bc80adc18b4e75f67a5c600e87e9d1dfc9a4c8",
+# "contextual:66ef847a6361517d4491d6a65866f56bea4433fc01875713ffcb3bcf5ee605ee"]]
+#: src/views/browser/Browser.qml:329
+msgid "%1 is now fullscreen • Press Esc to exit"
+msgstr "„%1 est maintenant en plein écran • Appuyez sur Esc pour sortir“"
 
-#: src/main.cpp:41
-#, kde-format
-msgid "Developer"
-msgstr "Développeur"
-
-#: src/main.qml:94
-#, kde-format
-msgid "Open"
-msgstr "Ouvrir"
-
-#: src/main.qml:102
-#, kde-format
-msgid "Accept"
-msgstr "Accepter"
-
-#: src/main.qml:123
-#, kde-format
-msgid "Download Finished"
-msgstr "Téléchargement terminé"
-
-#: src/main.qml:123
-#, kde-format
-msgid "File has been saved."
-msgstr "Le fichier a été enregistré."
-
-#: src/main.qml:141
-#, kde-format
-msgid "Do you want to download and save this file?"
-msgstr "Voulez-vous télécharger ce fichier et l'enregistrer ?"
-
-#: src/views/AppView.qml:42
-#, kde-format
-msgid "Home"
-msgstr "Accueil"
-
-#: src/views/AppView.qml:50
-#, kde-format
-msgid "Recent"
-msgstr "Récent"
-
-#: src/views/AppView.qml:58 src/views/AppView.qml:98
-#: src/views/browser/BrowserView.qml:435
-#: src/views/widgets/SettingsDialog.qml:134
-#, kde-format
-msgid "Downloads"
-msgstr "Téléchargements"
-
-#: src/views/AppView.qml:99
-#, kde-format
-msgid "Your downloads will be listed in here."
-msgstr "Vos téléchargements seront listés ici."
-
-#: src/views/AppView.qml:121 src/views/browser/ActionsMenu.qml:200
-#, kde-format
-msgid "Pause"
-msgstr "Pause"
-
-#: src/views/AppView.qml:129
-#, kde-format
-msgid "Continue"
-msgstr "Continuer"
-
-#: src/views/browser/ActionsMenu.qml:43
-#, kde-format
-msgid "Paste"
-msgstr "Coller"
-
-#: src/views/browser/ActionsMenu.qml:56
-#, kde-format
-msgid "Translate"
-msgstr "Traduire"
-
-#: src/views/browser/ActionsMenu.qml:67
-#, kde-format
-msgid "Select all"
-msgstr "Tout sélectionner"
-
-#: src/views/browser/ActionsMenu.qml:79
-#, kde-format
-msgid "Copy Text"
-msgstr "Copier du texte"
-
-#: src/views/browser/ActionsMenu.qml:90
-#, kde-format
-msgid "Copy Link"
-msgstr "Copier un lien"
-
-#: src/views/browser/ActionsMenu.qml:101
-#, kde-format
-msgid "Open Link"
-msgstr "Ouvrir un lien"
-
-#: src/views/browser/ActionsMenu.qml:112
-#, kde-format
-msgid "Open Link in Split View"
-msgstr "Ouvrir un lien dans une vue scindée"
-
-#: src/views/browser/ActionsMenu.qml:123
-#, kde-format
-msgid "Open Link in New Window"
-msgstr "Ouvrir un lien dans une nouvelle fenêtre"
-
-#: src/views/browser/ActionsMenu.qml:152
-#, kde-format
-msgid "Save Video"
-msgstr "Enregistrer une vidéo"
-
-#: src/views/browser/ActionsMenu.qml:160
-#, kde-format
-msgid "Open Video"
-msgstr "Ouvrir une vidéo"
-
-#: src/views/browser/ActionsMenu.qml:160
-#, kde-format
-msgid "Open Audio"
-msgstr "Ouvrir un fichier audio"
-
-#: src/views/browser/ActionsMenu.qml:171
-#, kde-format
-msgid "Save Image"
-msgstr "Enregistrer une image"
-
-#: src/views/browser/ActionsMenu.qml:179
-#, kde-format
-msgid "Copy Image"
-msgstr "Copier une image"
-
-#: src/views/browser/ActionsMenu.qml:187
-#, kde-format
-msgid "Open Image"
-msgstr "Ouvrir une image"
-
-#: src/views/browser/ActionsMenu.qml:199
-#, kde-format
-msgid "Play"
-msgstr "Lire"
-
-#: src/views/browser/ActionsMenu.qml:209
-#, kde-format
-msgid "Unmute"
-msgstr "Remettre le son"
-
-#: src/views/browser/ActionsMenu.qml:210
-#, kde-format
-msgid "Mute"
-msgstr "Couper le son"
-
-#: src/views/browser/ActionsMenu.qml:223
-#, kde-format
-msgid "Speed"
-msgstr "Vitesse"
-
-#: src/views/browser/ActionsMenu.qml:249
-#, kde-format
-msgid "Loop"
-msgstr "En boucle"
-
-#: src/views/browser/ActionsMenu.qml:258
-#, kde-format
-msgid "Exit fullscreen"
-msgstr "Quitter le mode « Plein écran »"
-
-#: src/views/browser/ActionsMenu.qml:258
-#, kde-format
-msgid "Fullscreen"
-msgstr "Plein écran"
-
-#: src/views/browser/ActionsMenu.qml:273
-#, kde-format
-msgid "Hide controls"
-msgstr "Masquer les contrôles"
-
-#: src/views/browser/ActionsMenu.qml:274
-#, kde-format
-msgid "Show controls"
-msgstr "Afficher les contrôles"
-
-#: src/views/browser/Browser.qml:127
-#, kde-format
-msgid "Error"
-msgstr "Erreur"
-
-#: src/views/browser/Browser.qml:127 src/views/browser/BrowserView.qml:217
-#, kde-format
-msgid "Start Browsing"
-msgstr "Démarrer la navigation"
-
-#: src/views/browser/Browser.qml:128 src/views/browser/BrowserView.qml:218
-#, kde-format
-msgid "Enter a new URL or open a recent site."
-msgstr "Saisissez un nouvelle URL ou ouvrez un site récent."
-
-#: src/views/browser/BrowserView.qml:106
-#, kde-format
-msgid "Search or enter URL"
-msgstr "Recherchez ou saisissez une URL"
-
-#: src/views/browser/BrowserView.qml:149
-#, kde-format
-msgid "Search on default search engine"
-msgstr "Rechercher avec le moteur de recherche par défaut."
-
-#: src/views/browser/BrowserView.qml:165
-#, kde-format
-msgid "Search on page."
-msgstr "Rechercher sur la page"
-
-#: src/views/browser/BrowserView.qml:225
-#, kde-format
-msgid "Detach"
-msgstr "Détacher"
-
-#: src/views/browser/BrowserView.qml:294
-#, kde-format
-msgid "Toggle sidebar"
-msgstr "Afficher / Masquer la barre latérale"
-
-#: src/views/browser/BrowserView.qml:304
-#, kde-format
-msgid "Previous"
-msgstr "Précédent"
-
-#: src/views/browser/BrowserView.qml:311
-#, kde-format
-msgid "Next"
-msgstr "Suivant"
-
-#: src/views/browser/BrowserView.qml:364
-#, kde-format
-msgid "Share"
-msgstr "Partager"
-
-#: src/views/browser/BrowserView.qml:404
-#, kde-format
-msgid "New Tab"
-msgstr "Nouvel onglet"
-
-#: src/views/browser/BrowserView.qml:411
-#, kde-format
-msgid "Incognito Tab"
-msgstr "Onglet privé"
-
-#: src/views/browser/BrowserView.qml:420
-#, kde-format
-msgid "Bookmarks"
-msgstr "Signets"
-
-#: src/views/browser/BrowserView.qml:427
-#, kde-format
-msgid "History"
-msgstr "Historique"
-
-#: src/views/browser/BrowserView.qml:445
-#, kde-format
-msgid "Find In Page"
-msgstr "Chercher dans une page"
-
-#: src/views/browser/BrowserView.qml:455
-#, kde-format
-msgid "Settings"
-msgstr "Configuration"
-
-#: src/views/browser/BrowserView.qml:462
-#, kde-format
+#: src/views/browser/BrowserView.qml:2097
 msgid "About"
 msgstr "À propos"
 
-#: src/views/widgets/SettingsDialog.qml:13
-#, kde-format
-msgid "Navigation"
-msgstr "Navigation"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c6bdff55b82a9bda01bb86be67aa99d7cc1ff0d6b0e3b5dd92b69a5a18b0e01e",
+# "contextual:4d1a5c14a20572088001bff2d3340beecb3cf9c411f3a563675799e48c0ffd09"]]
+#: src/views/widgets/SettingsDialog.qml:639
+msgid "Ad Blocker"
+msgstr "bloqueur de publicités"
 
-#: src/views/widgets/SettingsDialog.qml:14
-#, kde-format
-msgid "Configure the app basic navigation features."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f1eb85450e66e8f306b650fed80365bfb148d2e12d52d8df4a53139ce0d29213",
+# "contextual:ca61cbc48ef5d316cb4e4c1ac88e2c8c80d06829ba48c4726d966b5abc36e720"]]
+#: src/views/widgets/SettingsDialog.qml:233
+msgid "Ad blocker, tracking, and data options."
+msgstr "options de blocage de publicités, de suivi et de gestion des données"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["da133db401aee6ede97948be82fea054e5754c3efec93632a25fe2bceb7abe78",
+# "contextual:67f7c7dc58c9261675087ec6e464c694b49a60d759547488b7113ba352aabc2c"]]
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Ad-Blocker Detection Bypass"
+msgstr "contournement du détecteur de bloqueurs de publicités"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["40067af33fade0e5c9bf1837cd5a7c9484dd9284e36ac70c29990acba0dce845",
+# "contextual:eef58dd40380a5c508c22877a4e097870e1483d1cdb73201fa6cedad787dd751"]]
+#: src/views/widgets/SettingsDialog.qml:1050
+msgid "Add"
+msgstr "ajouter"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dab432b85345c7955f4ce8ef215c78853182020f81fe1ebd050e0cb7554ecc0e",
+# "contextual:93bdd3b5464893fbcf66ea2e69ce4a8f38573e02e235505ca37a54f6408dfe74"]]
+#: src/views/widgets/SettingsDialog.qml:794
+msgid "Add Cookie Exception"
+msgstr "exception pour les cookies"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a2512dbb267f21ea2b632e980c1195a14062957de31aab187fad3fee5a8d6418",
+# "contextual:dfa0443db65218e725818399c08d1a005fc73732a62e9d5b59453fcfaa717166"]]
+#: src/views/widgets/SettingsDialog.qml:1045
+#: src/views/widgets/SettingsDialog.qml:1079
+msgid "Add Credentials"
+msgstr "ajouter des informations d'identification"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3d3a712afe76e18f82ee64a7b4901381facebffd99765f52c2446bf5e189798e",
+# "contextual:ee7b9d480b89726cfca912853b70a55f8531315385c8e672f7e8e1bef031d8f4"]]
+#: src/views/widgets/SettingsDialog.qml:757
+msgid "Add Site"
+msgstr "ajouter un site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["af2fc09199e8eb0d9d54dac6ba2317b8e773d25e479be8686ede32e2689cb9f5",
+# "contextual:a8307578c5e8af4b7ee5d80a47754a8522764de03dcd59c1f35416168e336cb5"]]
+#: src/views/widgets/SettingsDialog.qml:1046
+msgid "Add a credential manually when a site does not save it automatically."
 msgstr ""
-"Configurer les fonctionnalités basiques de navigation de l'application."
+"ajouter manuellement des informations d'identification lorsque le site ne "
+"les enregistre pas automatiquement"
 
-#: src/views/widgets/SettingsDialog.qml:19
-#, kde-format
-msgid "Restore Session"
-msgstr "Restaurer la session"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f26724e9328dc130c820292506537e3cb29d9daea65b2778c12ff66030fb1324",
+# "contextual:abaede7dc96b38d22e1ee4a5333aa157e4a9d8f467daacd3b1a846e123995678"]]
+#: src/views/browser/Browser.qml:476
+msgid "Alert"
+msgstr "Alerte"
 
-#: src/views/widgets/SettingsDialog.qml:20
-#, kde-format
-msgid "Open previous tabs."
-msgstr "Ouvrir les onglets précédents."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0241563279f58cf01fa85521e0a904085bd6908d4b96f304280e0aa770bb9dd7",
+# "contextual:e0ee96523dec9763e1421015601b1c7db503c297abeb31b9ffdbc8b80762b38a"]]
+#: src/views/widgets/SettingsDialog.qml:463
+msgid "Allow JavaScript to open new browser windows."
+msgstr "Permettre à JavaScript d'ouvrir de nouvelles fenêtres de navigateur."
 
-#: src/views/widgets/SettingsDialog.qml:33
-#, kde-format
-msgid "Switch to Tab"
-msgstr "Passer à l'onglet "
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["66b38831c87c5fa138e3d90439038cedb13cc8a9199faad564c41bf9cb3d996e",
+# "contextual:6e144cc07777eb9a61dfb82173032af08eb6ba45fa9eaad99681af04eb7e3d62"]]
+#: src/views/widgets/SettingsDialog.qml:449
+msgid "Allow JavaScript to read from and write to the clipboard."
+msgstr "Permettre à JavaScript de lire et d'écrire dans le presse-papier."
 
-#: src/views/widgets/SettingsDialog.qml:34
-#, kde-format
-msgid "When opening a new link jump to the new tab."
-msgstr "Lors de l'ouverture d'un nouveau lien, passer au prochain onglet."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3ea022f15872a2f8a68fc0cbcebe7199e3249027f42cb98cda8e3b5e76f6df0f",
+# "contextual:544284f0a69cf0ed914af4a740da5a89ad8698e18767a663a6c6ee7fb710c72c"]]
+#: src/views/browser/BrowserView.qml:553
+msgid "Allow this site to access your location."
+msgstr "Permettre à ce site d’accéder à votre localisation."
 
-#: src/views/widgets/SettingsDialog.qml:47
-#, kde-format
-msgid "Auto Load Images"
-msgstr "Charger automatiquement les images"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0443b6e77f58d77ab9faf7013a99c3905e54e7fa4ddad017e7cc3d3bb93ab9f8",
+# "contextual:12275872e44dc1e4d4c89f24af4114195a07b8df5c7fb12d9767bf749dcd2ad7"]]
+#: src/views/browser/BrowserView.qml:554
+msgid "Allow this site to read and write the clipboard."
+msgstr "Permettre à ce site de lire et écrire dans le presse-papiers."
 
-#: src/views/widgets/SettingsDialog.qml:48
-#, kde-format
-msgid "Automatically loads images on web pages."
-msgstr "Charge automatiquement les images des pages Internet."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d6a4b3de1f1e95d26dced204f8391e0559d72681caa63649bbc86e9d4a9a0d01",
+# "contextual:cfd8df20d332a126c0fec35c072adff44c543af3714fcfe6f2aab0ad07c7298f"]]
+#: src/views/browser/BrowserView.qml:552
+msgid "Allow this site to send notifications."
+msgstr "Permettre à ce site d’envoyer des notifications."
 
-#: src/views/widgets/SettingsDialog.qml:61
-#, kde-format
-msgid "Hyperlink Auditing"
-msgstr "Vérification des liens hypertextes"
-
-#: src/views/widgets/SettingsDialog.qml:62
-#, kde-format
-msgid "Enables support for the ping attribute for hyperlinks."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["450e815cc522b312354d12a9d4edce6b8a9c3aa9e4492a7ef0555baf1325a022",
+# "contextual:cd0efd2a5d84720928995e47b93de146a393e7cdd9db7a9916e6ba88d288cf4f"]]
+#: src/views/browser/BrowserView.qml:555
+msgid "Allow this site to use fonts installed on this device."
 msgstr ""
-"Active la prise en charge de l'attribut « ping » pour les liens hypertextes."
+"Permettre à ce site d’utiliser les polices installées sur cet appareil."
 
-#: src/views/widgets/SettingsDialog.qml:76
-#: src/views/widgets/SettingsDialog.qml:106
-#, kde-format
-msgid "General"
-msgstr "Général"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0b00b049675c891f9d448a2671fd6f9e5a703cccc902d7e9cc1479dee64d32ed",
+# "contextual:ec569c4d364fb3e694d92a6c09cb514b1eafabb2347d9d5c9e71925146f0587a"]]
+#: src/views/widgets/SettingsDialog.qml:287
+msgid "Allow web pages to request fullscreen mode."
+msgstr "Permettre aux pages web de demander le mode plein écran."
 
-#: src/views/widgets/SettingsDialog.qml:77
-#, kde-format
-msgid "Configure global preferences."
-msgstr "Configurer les préférences globales."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["da50b54702e97dcf1805103aaa7138c67109a8f2d09f02afdd05e34a2bc8b35e",
+# "contextual:5318d8bb9e23fd6e702afbcf4579a4d4758acae7702b2fc0c9c3340d77eb1458"]]
+#: src/views/widgets/SettingsDialog.qml:567
+msgid "Allow websites to access your camera."
+msgstr "Permettre aux sites web d'accéder à votre caméra."
 
-#: src/views/widgets/SettingsDialog.qml:89
-#: src/views/widgets/SettingsDialog.qml:173
-#, kde-format
-msgid "Features"
-msgstr "Fonctionnalités"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["73caac3204a2aeec7c4abe3bd53b59640579a48d7179c75017536dd98b38d36c",
+# "contextual:564c1f6b60a83c0dfc856d83b527e76acb9f4287b769cf5bc388b7b6307dbdff"]]
+#: src/views/widgets/SettingsDialog.qml:553
+msgid "Allow websites to access your microphone."
+msgstr "Permettre aux sites web d'accéder à votre microphone."
 
-#: src/views/widgets/SettingsDialog.qml:90
-#, kde-format
-msgid "Configure the browser plugins and features."
-msgstr "Configurer les modules externes et les fonctionnalités du navigateur."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e7ecf7bc307e82d76430d7af066a12d084731fce17fec152479ddb5f5f4d7849",
+# "contextual:7441fe7a1ce1567d5003ebe80005b7697262dc9c4d11f3fb5f37aa132791cd67"]]
+#: src/views/widgets/SettingsDialog.qml:595
+msgid "Allow websites to capture and hide the cursor (used in browser games)."
+msgstr ""
+"Permettre aux sites web de capturer et de cacher la souris (utilisé dans les"
+" jeux en ligne)."
 
-#: src/views/widgets/SettingsDialog.qml:110
-#, kde-format
-msgid "Home Page"
-msgstr "Page d'accueil"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["220a538d9088c8a8bd67f9c5b08eb318fc9c0e58b7aa4d2581d374a784ddd024",
+# "contextual:a592965f34891e37ee6b578ab9492e65cd368812c62a56beacf68be94c07d643"]]
+#: src/views/widgets/SettingsDialog.qml:581
+msgid "Allow websites to record your screen or desktop audio."
+msgstr ""
+"Permettre aux sites web d'enregistrer votre écran ou l'audio de votre "
+"bureau."
 
-#: src/views/widgets/SettingsDialog.qml:111
-#, kde-format
-msgid "Page to load initially and default."
-msgstr "Page à chargement initialement et par défaut"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5612bbc273b74fca3aa5aa27e7c2b84d488a32e169f388f281e0e488ac535548",
+# "contextual:53065ed032b3e0aef9d5a1234d370c707442db8a2ebdc58fe41e63d1790c5d30"]]
+#: src/views/widgets/SettingsDialog.qml:539
+msgid "Allow websites to request your geographic location."
+msgstr "Permettre aux sites web de demander votre emplacement géographique."
 
-#: src/views/widgets/SettingsDialog.qml:122
-#, kde-format
-msgid "Search Engine"
-msgstr "Moteur de recherche"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["26b8dacaed54e010958602a8e143d838dc2be75ccbf9fffb7fc4b40790b6a628",
+# "contextual:fd970fde7b53751efd25b91bcb7d97405dce6be8bea9aa939193da4e07d4e167"]]
+#: src/views/widgets/SettingsDialog.qml:525
+msgid "Allow websites to send desktop notifications."
+msgstr "Permettre aux sites Web d'envoyer des notifications sur le bureau."
 
-#: src/views/widgets/SettingsDialog.qml:123
-#, kde-format
-msgid "Engine to be use for default searching content."
-msgstr "Moteur à utiliser pour la recherche par défaut de contenu."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3905591e3bc744841d8b99dea58e8a2ad642bbaaca9061252f9c8a5e300abcfe",
+# "contextual:6555f4f2927d89354dca062c08e8538b55070f812467f6b183464a6773a33503"]]
+#: src/views/widgets/SettingsDialog.qml:900
+msgid "Allow websites to store data locally in the browser."
+msgstr ""
+"Permettre aux sites Web de stocker des données localement dans le "
+"navigateur."
 
-#: src/views/widgets/SettingsDialog.qml:138
-#, kde-format
-msgid "Downloads Path"
-msgstr "Emplacement des téléchargements"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["04140bf2a113078a15594f06779f2755762fb7b17c648c5d3713ef98b432f59c",
+# "contextual:7c170f1a82cb588bb5c9c9af20861e77bfa0b3e120ea42477f8ac51883015108"]]
+#: src/views/widgets/SettingsDialog.qml:343
+msgid "Appearance"
+msgstr "Apparence"
 
-#: src/views/widgets/SettingsDialog.qml:139
-#, kde-format
-msgid "Pick a path where files will be saved."
-msgstr "Sélectionner un emplacement où seront enregistrés les fichiers."
-
-#: src/views/widgets/SettingsDialog.qml:150
-#, kde-format
+#: src/views/widgets/SettingsDialog.qml:141
 msgid "Auto Save"
 msgstr "Enregistrer automatiquement"
 
-#: src/views/widgets/SettingsDialog.qml:151
-#, kde-format
-msgid "Download files without asking."
-msgstr "Télécharger des fichiers automatiquement."
-
-#: src/views/widgets/SettingsDialog.qml:179
-#, kde-format
-msgid "Accelerated 2D Canvas"
-msgstr "Canevas 2D accéléré"
-
-#: src/views/widgets/SettingsDialog.qml:180
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["42e3e85c2c895a0cca6ac153ef4b4d6b1cf55a2f39c9b3468996fec3df4ce898",
+# "contextual:3ea3b7dcd995001eeff51e076d772275362c0008d83c452140314750c815b609"]]
+#: src/views/widgets/SettingsDialog.qml:401
 msgid ""
-"Specifies whether the HTML 5 2D canvas should be an OpenGL framebuffer. This "
-"makes many painting operations faster, but slows down pixel access."
+"Automatically discard background tabs to free memory. The tab reloads when "
+"you switch back to it."
 msgstr ""
-"Spécifie si le canevas 2D « HTML5 » doit être un framebuffer « OpenGL ». "
-"Cela permet d'accélérer de nombreuses opérations de dessins mais ralentit "
-"l'accès aux pixels."
+"Supprimer automatiquement les onglets en arrière-plan pour libérer de la "
+"mémoire. L'onglet se recharge lorsque vous y revenez."
 
-#: src/views/widgets/SettingsDialog.qml:193
-#, kde-format
-msgid "PDF Viewer"
-msgstr "Afficheur PDF"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b4488f51e356f0fdce2057e53fed5bfaaf443417a01b7bfc73ad140aa4b106d1",
+# "contextual:6663407cace0f90f65cfc85229ce55e24b55cb87ddd0860c51eaf8fe90f8e42d"]]
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Automatically focus a tab when it is opened."
+msgstr "Focaliser automatiquement un onglet lorsqu'il est ouvert."
 
-#: src/views/widgets/SettingsDialog.qml:194
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["65aa8da3384980caadf7a8959fcffb0fdd1a0a1838b918b412e6e6f56a11c51f",
+# "contextual:ff35e048782574aa7e59fd05d12cd1d82c26cf13776ab485a0447bc89daf1928"]]
+#: src/views/widgets/SettingsDialog.qml:724
+msgid "Automatically remove cookie consent popups and GDPR banners."
+msgstr ""
+"Supprimer automatiquement les pop-up de consentement aux cookies et les "
+"bannières GDPR."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5e4bf84cdad145fb6a88e72fd34829ada2992c91fe77add28ad2d6216eded98a",
+# "contextual:20be0fee3ecff5ec6d71ee3bfdf084762067a728ebe9899cd10111523ec1ac46"]]
+#: src/views/widgets/SettingsDialog.qml:696
 msgid ""
-"PDF documents will be opened in the internal PDF viewer instead of being "
-"downloaded."
+"Automatically remove newsletter, subscription, and ad-blocker-detection "
+"overlays."
 msgstr ""
-"Les documents PDF seront ouverts avec l'afficheur interne PDF, plutôt que "
-"d'être téléchargés."
+"Supprimer automatiquement les surcharges liées aux newsletters, aux "
+"abonnements et à la détection des bloqueurs de publicité."
 
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b502ff28bc0681ee58c81e9cdba92fbeac8b1def153a796a3fb3f93114a09d75",
+# "contextual:982aab302bc9b852077032db3c00cb2057390fd1d6f06100eb669175009a30cd"]]
+#: src/views/widgets/SettingsDialog.qml:829
+msgid ""
+"Automatically upgrade all HTTP requests to HTTPS. Pages that do not support "
+"HTTPS will fail to load."
+msgstr ""
+"Mettre automatiquement à niveau toutes les demandes HTTP en HTTPS. Les pages"
+" qui ne prennent pas en charge HTTPS ne s'afficheront pas."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["572b6d3fca999c0ba90ac4615950f47e9c88f67810674ba00a8416a9bce89aa8",
+# "contextual:a62a7a6538f5d65853e4d7392bc625454bcecc447410037ad04c84a75a4259d3"]]
+#: src/views/browser/ActionsMenu.qml:45
+#: src/views/widgets/ShortcutsDialog.qml:255
+msgid "Back"
+msgstr "Retourner"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a383dbdde27ce4e720e41e9f779aae1af5dfa3048b4f7094e18e5cfe4b3ed2e9",
+# "contextual:b3967f2be46c3e2d9d246f9bd43b20cd016787748c528ddc2e30d49b81a24f54"]]
+#: src/views/widgets/SettingsDialog.qml:681
+msgid "Block AMP Links"
+msgstr "Bloquer les liens AMP"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e081428bdcbb7ae0d31caf3cf68b04769bfdd4bd1a4fcb30132f051c801ec922",
+# "contextual:f7a2b1c087fc8f4e962e4a5c6279e5348693d52281a9cea87f88a4d7e357316a"]]
+#: src/views/widgets/SettingsDialog.qml:381
+msgid "Block Autoplay"
+msgstr "Bloquer la lecture automatique"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["76722f57089c9b985d40560a2a45586e4ba1289ad55001e5e6918cb705d9caa2",
+# "contextual:c359400605d23fa4d951f614fc4d1e6c0cfc16335fd058a3be7ec7538b2ad88a"]]
+#: src/views/widgets/SettingsDialog.qml:737
+msgid "Block Third-Party Cookies"
+msgstr "Bloquer les cookies de tiers"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4e252a335a73fe4252a862bdd7e0364c0dd475741df95239b3ef364951175230",
+# "contextual:204b3eab4c88410fcc80cacf24bc1e9b048f0b62ee545244784d1c1e7ef85a8e"]]
+#: src/views/widgets/SettingsDialog.qml:640
+msgid ""
+"Block requests to known ad and tracker domains, and skip video ads. Changes "
+"take effect after reload."
+msgstr ""
+"Bloquer les demandes vers des domaines publicitaires connus et sauter les "
+"publicités vidéo. Les changements prennent effet après un nouvel affichage."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0a52e1919125f7801429ebb53c64dea2721af285b3aba8dcbb5be51591d40690",
+# "contextual:e1c5c65d71bc3ce187fca3c347a1a5dd38c28bbb2bd982276629acec6f2db038"]]
+#: src/views/widgets/ShortcutsDialog.qml:331
+msgid "Bookmark Page"
+msgstr "Sélectionner une page"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["850f92ff558b7a2b3b1bd748de3a4512cdec33ae489470d784ecb95ced3b316c",
+# "contextual:8c63d50858425b48ca14c29b6b703b9bedeecb8b8b5aaceae378578ffbd3bd91"]]
+#: src/views/home/HomeView.qml:31
+msgid "Bookmarked pages will appear here."
+msgstr "Les pages mises en favoris apparaîtront ici."
+
+#: src/views/AppView.qml:79 src/views/browser/BrowserView.qml:2043
+msgid "Bookmarks"
+msgstr "Signets"
+
+#: src/main.cpp:165
+msgid "Browse and organize the web."
+msgstr "Naviguer et organiser votre Internet."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ac417356b57247973d1c4ad5bba3fd6b2f249e1a5a7c6da588053dd6733de1d1",
+# "contextual:7da695e0b4200dcdd37a5e9be307a904164de0fa191e5e868a60e4b2db8aa30e"]]
+#: src/views/widgets/SettingsDialog.qml:918
+msgid "Browsing History"
+msgstr "Historique de navigation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fc919992c43ecb6019961bf043fd692ee791b3a80c43a3c4bddd4247e7340ac5",
+# "contextual:c57e02133ebc15bb340efe6529264bafecf4d83bf6115e464f44a5aee6d43674"]]
+#: src/views/widgets/SettingsDialog.qml:566
+msgid "Camera"
+msgstr "Caméra"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["46ad3916f6a0979841df9c4ba6f5310d34434d95024912df97b2eba644d0a60d",
+# "contextual:cc8034b23e25e0f82fb6f6793a974f34b96eeecef257002afc5c42e3507725db"]]
+#: src/main.qml:287
+msgid "Cancel"
+msgstr "Annuler"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["167d0024c073633033a81906bd3b2d5c0ff9212f80ded3bb481f8fcdcd2d4015",
+# "contextual:138c84f3e4e15f132c8a32f3f01097362b03c68448e23da56e44eb4d9022ece9"]]
+#: src/views/browser/BrowserView.qml:416
+msgid "Certificate warning: %1"
+msgstr "Avertissement de certificat : %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7a35caf2252fd2ae5292fc4582acbe3fd1f0c5460585e8865609c87456d57d87",
+# "contextual:bf87284fcf4602b115850650c117ee092c72b5004bb5589c8c250128f20b11c1"]]
+#: src/views/widgets/SettingsDialog.qml:183
+msgid "Change"
+msgstr "Changer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e4750da99f0f76658fcee437906b07386629bd6bd17f5821b94b8327086f399c",
+# "contextual:7a285512aa23a39952474588d109c62438555fabc2ebc065338487ad0b8d42a9"]]
+#: src/views/AppView.qml:147 src/views/browser/BrowserView.qml:664
+#: src/views/widgets/SettingsDialog.qml:923
+#: src/views/widgets/SettingsDialog.qml:936
+#: src/views/widgets/SettingsDialog.qml:949
+#: src/views/widgets/SettingsDialog.qml:995
+#: src/views/widgets/SettingsDialog.qml:1005
+msgid "Clear"
+msgstr "Effacer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0b729c8d86e3a9a5279d2d9ecf73ee174ec430f4fd8b2eb8abe9cd74275ee112",
+# "contextual:cf568760fce9a32a290dbd35c2b93d39b7bb4004f1a30c4a0a2e3b616aba6f5d"]]
+#: src/views/widgets/SettingsDialog.qml:1003
+msgid "Clear All Passwords?"
+msgstr "Effacer tous les mots de passe?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2fbfdbd2953f199372e101d3bcf517ea10d8d3e08c8f95f0e3a94885cd9188aa",
+# "contextual:853e563336881f6315c45bd6bd27fa3cbf2510da3229780e7db1ad377304f684"]]
+#: src/views/widgets/SettingsDialog.qml:914
+msgid "Clear Browsing Data"
+msgstr "Vider les données de navigation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["15ba744a050145bf007c5e432a82d060476283287dce9f1dfe6972e9a5993b61",
+# "contextual:8cb63edf75134cde68a05e92e71435ec50faa5f577e35e9159d6924844792b72"]]
+#: src/views/widgets/SettingsDialog.qml:986
+msgid "Clear Passwords"
+msgstr "Vider les mots de passe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cb557ad83a17d93ae35a0e08e3964d30ac068ed8b6015c2e8508786fdf748d02",
+# "contextual:77fc839f4db0c5187a9f2a9779d86a3ab0ffb3202b2590e27b57f68825fc932d"]]
+#: src/views/widgets/SettingsDialog.qml:957
+msgid "Clear Session on Exit"
+msgstr "Effacer la session à la fermeture"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1fb4dee4ce50dd495cd85872a1a619f13c5031cc1005abd5cfb28d9ac9fbd82f",
+# "contextual:fb8870a6bd4336e8cf3b6403866b769793ea23a9d08ecb9c4c89238de66cc622"]]
+#: src/views/browser/BrowserView.qml:661
+msgid "Clear Site Data"
+msgstr "Effacer les données du site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8daa6006c69be07bfe94b073d913b804603bcf17bf09ad111426457318424e76",
+# "contextual:2b0ceace78d42c987d715796bf79b5361907b168582a5d157a77236def4db651"]]
+#: src/views/widgets/SettingsDialog.qml:919
+msgid "Clear all visited URLs and page titles."
+msgstr "Supprimer toutes les adresses URL et les titres de page visitées"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fcc7f8db53f211cf4c08a7029624c11129be74b6b09807a04213470a024a8aac",
+# "contextual:639186c9fb7c88ad3a3e473c496889957e06d5e4cdb64916959b6558b0e06544"]]
+#: src/views/widgets/SettingsDialog.qml:932
+msgid "Clear cached images and files."
+msgstr "Supprimer les images et fichiers en cache"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["be6560cd4403ce8176b72ef2394f149e232c7364d8c61d94701e6ed39cde93e8",
+# "contextual:6b85eb8a7ccbfbde5a1a4b4fbe84489e0378f87b29762ced13851681e6c9eb69"]]
+#: src/views/browser/BrowserView.qml:490
+msgid "Clear cookies and site data"
+msgstr "Effacer les cookies et les données du site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["25de614182448d1bbe421d79253c78d974ae0b0cc179a09a44213cff5b909bfe",
+# "contextual:c0b6bebc1e3f9bca82816ebe22e14755500d9087c3814883b086cd1f35036990"]]
+#: src/views/browser/BrowserView.qml:662
+msgid "Clear cookies and site data for %1?"
+msgstr "Effacer les cookies et les données du site pour %1?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["82cddd91d716146a829a7a62cc471e1b2ee4f7ebcbb15ad6f9f0b1b33a9abf72",
+# "contextual:b30275a4e0c1f5b21d74f3286f76e4e95b76c160adf95fb487a99458cf8e587e"]]
+#: src/views/widgets/SettingsDialog.qml:945
+msgid "Clear cookies stored by websites."
+msgstr "Supprimer les cookies stockés par les sites web"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["285d69f0c5d1a00bb2eccde0cb4c93367b3e94955acff9fabd895f81a0c45c59",
+# "contextual:12275872e44dc1e4d4c89f24af4114195a07b8df5c7fb12d9767bf749dcd2ad7"]]
+#: src/views/browser/BrowserView.qml:554
+msgid "Clipboard"
+msgstr "Clipboard"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5a00f25163eca688debc2dc426e49a002236b3b277996e4b3a12981b3f0ee1a9",
+# "contextual:d484923e9858d35eb10574abf2ff4d7bd452dab034bee33fcb7b9c45eaf9e84a"]]
+#: src/views/widgets/SettingsDialog.qml:448
+msgid "Clipboard Access"
+msgstr "Accès au presse-papier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["711e5f2e198df1b61e6bece686ba026a4b06341e8d9590498d509cf943b2c115",
+# "contextual:bb8a692a297c3d206e3219bc036c377225af5d55d6b16bc252a7a43612fcd2e9"]]
+#: src/views/widgets/NavigationBar.qml:291
+msgid "Close"
+msgstr "Fermer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["365b23cff8d132c7f9bec244fa23a23409cf1b50526fb870fba9dcf57299a546",
+# "contextual:a384b0b351edccd544fb2804fc838e07c38d45b9e844d4de760cd89445f814af"]]
+#: src/views/browser/BrowserView.qml:2012
+msgid "Close Left Split"
+msgstr "Close Left Split"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["078cb23207d0c8b095811045374d6f85e030ea85e0a48b1f6c739022ec259f69",
+# "contextual:a384b0b351edccd544fb2804fc838e07c38d45b9e844d4de760cd89445f814af"]]
+#: src/views/browser/BrowserView.qml:2012
+msgid "Close Right Split"
+msgstr "Close Right Split"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["489874105325ac90bbb2cb095a44a895acdcb2450a6e4260a8b35ba5ccbc9458",
+# "contextual:bc1fca210ad1c6ae190e08d7312a4b330bae244fc7a494a7682b54ced424a5ba"]]
+#: src/views/widgets/ShortcutsDialog.qml:74
+msgid "Close Tab"
+msgstr "Fermer une onglet"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7b865a03ab7d15b791c74ffcf06351452c65a2f6092aec1f6643a7416ac0306d",
+# "contextual:e6534c9c3b619c25b433644e51047c9d0ec1d5669eac3d96675f64bcde941574"]]
 #: src/views/widgets/SettingsDialog.qml:207
-#, kde-format
-msgid "Plugins Enabled"
-msgstr "Modules externes activés"
-
-#: src/views/widgets/SettingsDialog.qml:208
-#, kde-format
-msgid "Enables support for Pepper plugins, such as the Flash player."
+msgid "Configure browser features and media behaviour."
 msgstr ""
-"Autorise la prise en charge de modules externes « Pepper », tels que le "
-"lecteur « Flash »."
+"Configurer les fonctionnalités du navigateur et le comportement des médias"
 
-#: src/views/widgets/SettingsDialog.qml:224
-#: src/views/widgets/SettingsDialog.qml:241
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d743070540a1268e32cc405c1d735593fdcd5349939773c0d64f197f4b762756",
+# "contextual:df700dbdbe09dafc4f491a82c5d60b069ae12b09a30413f0e1882e7e7315afef"]]
+#: src/views/browser/Browser.qml:478
+msgid "Confirmation"
+msgstr "Confirmation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["51aad580c7227c9d67a57183b7d73c10826e762eff68d51b378a52b81a561c83",
+# "contextual:7725e6aabed21e6ca38c87383841b86f36378b1eebd5dd05903c9d57ce7f1c35"]]
+#: src/views/widgets/SettingsDialog.qml:220
+msgid "Control which features websites are allowed to use."
+msgstr ""
+"Contrôler les fonctionnalités que les sites web sont autorisés à utiliser."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a8783c6a9498365e1ca4aae0f3acc72c71e8ec6c8abcfc337db34d195b29ee1b",
+# "contextual:40d3601c74f9e7f55606d3164416bbbc62e4c81c97908bce6b0f3069efd7571b"]]
+#: src/views/widgets/SettingsDialog.qml:723
+msgid "Cookie Banner Blocker"
+msgstr "Bloqueur de bannières de cookies"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1692de7e8cd5011751f4abccfd55d529aaf6524f834a4f7911608eb0d39fdc2e",
+# "contextual:875bf228f86d7315055f2c7ceed28c4d18517bd98d768c2039d2273fe3f3dfa9"]]
+#: src/views/widgets/SettingsDialog.qml:752
+msgid "Cookie Exceptions"
+msgstr "Exceptions aux cookies"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2489f21591e1e5f6c4f1d84574369c29c1cd68b445d1b2b694f2c570fc2efea3",
+# "contextual:3984d3950debdecb308815b52a171aec8424d68bf81b300a2f4712af51b688cb"]]
+#: src/views/widgets/SettingsDialog.qml:944
+msgid "Cookies and Site Data"
+msgstr "Cookies et données du site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["84b03702780e48589487b0f3c2a86cd2572cab42da525cfbd445d5fdccc7cd6e",
+# "contextual:bb79af5ff573e5a997d65303f0cb2ab4cef798380daea510e5a45efea08926f0"]]
+#: src/views/browser/ActionsMenu.qml:126
+msgid "Copy"
+msgstr "Copier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["18aa8d99fc5f86e81809d5368c8c95818b2718cae6ac656b200a8d9d463d280c",
+# "contextual:7d5f14ef8cf95502054f93638191a3fd85a855dad0a1a6025aff2b85c0e5defb"]]
+#: src/views/AppView.qml:251
+msgid "Copy Download URL"
+msgstr "Copier l'URL de téléchargement"
+
+#: src/views/browser/ActionsMenu.qml:240
+msgid "Copy Image"
+msgstr "Copier une image"
+
+#: src/views/browser/ActionsMenu.qml:140
+msgid "Copy Link"
+msgstr "Copier un lien"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c0be34aba1f3434ff76dece490c76220ce884cbc63e6198f887e27f13be53afc",
+# "contextual:569dc2901f6f4e4c887a65fd8f513351483d23db7d814e571076b8403afc2089"]]
+#: src/views/browser/ActionsMenu.qml:93
+msgid "Cut"
+msgstr "Couper"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["df2a6300b730ca5d95e10aa509635fd78ba846c625e2e223d789714fd5d0e422",
+# "contextual:8fc3c4f5eea67a1aaf203e222826a4efdf5408d5e9c2cf19db98eed07176392b"]]
+#: src/views/widgets/SettingsDialog.qml:885
+msgid "DNS Prefetch"
+msgstr "Préchargement DNS"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["318a68b9425d1b5fcd70688402ab16b29dba7d27c4947b81c54cfcf554804b5b",
+# "contextual:01f24304c44bc857c1ab97583632c915cd3f674ec08d30de3981df51a225faec"]]
+#: src/views/widgets/SettingsDialog.qml:842
+msgid "DNS over HTTPS"
+msgstr "DNS via HTTPS"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["22e784447ed53ad596284577203e6150b9589c78399965db443d6cdce3fa60b0",
+# "contextual:19d11afc8a7b36e8924d83e2ae7c10b641e7bd3c7d6ebbf5ab3a67a36a904c2d"]]
+#: src/views/browser/Browser.qml:1155
+msgid "DRM Content"
+msgstr "Contenu DRM"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bf55f0c0cbff40dbba6f30daf8c265c5faca7af70977648146ca5e7e9ec1dd69",
+# "contextual:12d4a0402c828413f716f50b16924a8f8dd9f7a0c939f672dfd5cfad9ea17158"]]
+#: src/views/widgets/SettingsDialog.qml:477
+msgid "DRM Management"
+msgstr "Gestion du DRM"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["edd937663dfab952b0f710bd567aea9e58bbed308454cc96210e8661087dac48",
+# "contextual:1f8c6064152f866408aa5cffd42af5c1dd5b2968e45f8ccfeecc869c170bd7ff"]]
+#: src/views/widgets/SettingsDialog.qml:314
+msgid "Dark Mode"
+msgstr "Mode sombre"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["291b4fc834dc08c6476873f6c062a43e3abb8d36220207002baf0a65490a3762",
+# "contextual:01fb3c086045fee88492bdfdb60044f6df42ed8c75ebac8a1a5b995b3f517359"]]
+#: src/views/widgets/SettingsDialog.qml:128
+msgid "Default"
+msgstr "Par défaut"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5e5d0216ce0b5b9ef8c015800730294a0ae3fb3f153f3015423b908dbe579d63",
+# "contextual:7bfabb2d6242324e7dfbfcee61d6997b95e8cba8e229cd50b6ca85602ab450ea"]]
+#: src/views/AppView.qml:268
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/views/browser/BrowserView.qml:1234
+#: src/views/browser/BrowserView.qml:1446
+#: src/views/widgets/NavigationBar.qml:240
+msgid "Detach"
+msgstr "Détacher"
+
+#: src/main.cpp:170 src/main.cpp:171
+msgid "Developer"
+msgstr "Développeur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7fe3b0e38f9546dfb1957f706694b8cc98e521b9542ab14436f91e54d1ed0cab",
+# "contextual:74f92a0bd23366f7e3d171f2e7ba476560082f04112ce613594b92912d913d7a"]]
+#: src/views/widgets/SettingsDialog.qml:1032
+msgid ""
+"Display the password actions, password field, and username in the list."
+msgstr ""
+"Afficher les actions relatives au mot de passe, le champ du mot de passe et "
+"le nom d’utilisateur dans la liste."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c192c7a0f413c71673cdb16127a201faef841e0fba447933d1b1fbcf689979a0",
+# "contextual:3507d8f57bd14aa20775f5895813877623052f0af095bcf5f9a1bf19596b66ac"]]
+#: src/views/widgets/SettingsDialog.qml:625
+msgid "Do Not Track"
+msgstr "Ne pas suivre"
+
+#: src/main.qml:353
+msgid "Do you want to download and save this file?"
+msgstr "Voulez-vous télécharger ce fichier et l'enregistrer ?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4977f25f225e8bdbd40b9db7f60880483cb87c03be088d5c92a4affa7d33e9f2",
+# "contextual:2cf2340b01a0e5f2d63fc22aa319962e9a364e39ccd15df1ce72f1274985f570"]]
+#: src/views/widgets/SettingsDialog.qml:857
+msgid "DoH Resolver URL"
+msgstr "URL du résolveur DoH"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9b0107ee09d45b66d93b03ffee433e23d39e998cbf039b8a324602a0e470b760",
+# "contextual:699e01fe7b6caea2c950eaa6bc48da40bc37f72ced5a143e95f2b64a665c9fd1"]]
+#: src/views/widgets/SettingsDialog.qml:1122
+msgid "Domain"
+msgstr "Domaine"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3cfaf7b73a21650c7ff215145b03d1039601b90a4453bdabeaf81be8fb846520",
+# "contextual:0264f5b825e4b57a7a8a5e227eab4e470bcc800f0407931f878038e620bc8093"]]
+#: src/views/widgets/SettingsDialog.qml:142
+msgid "Download files without asking each time."
+msgstr "Télécharger les fichiers sans avoir à demander chaque fois"
+
+#: src/views/AppView.qml:95 src/views/AppView.qml:285
+#: src/views/browser/BrowserView.qml:2055
+#: src/views/widgets/SettingsDialog.qml:137
+#: src/views/widgets/SettingsDialog.qml:164
+#: src/views/widgets/ShortcutsDialog.qml:348
+msgid "Downloads"
+msgstr "Téléchargements"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["77dac430dd3582c032cb7060ce8a38b0b02079d113cd783b5325cf4b1e1e0fe6",
+# "contextual:7f3fac82bc5d1fdc3b0f4c167f052709f1cb0b7a76a8c7477a865ea93edacb4c"]]
+#: src/views/browser/WidevinePrompt.qml:37
+msgid ""
+"Downloads the Widevine CDM (~8 MB).\n"
+"\n"
+msgstr ""
+"Téléchargez le CDM Widevine (~8 Mo).\n"
+"\n"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["42e37604b638b62790fde6210fe9af90567961220206ec36e2739e075c85a7ae",
+# "contextual:1a0fef9cd56dd166c7bfb887345d43a9aa3c1a9a673265e7539bab4cf157a839"]]
+#: src/views/widgets/SettingsDialog.qml:1258
+msgid "Edit"
+msgstr "Modifier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dc52fa5cf192baaf37b8dab70b85eab0e9993d183d4763d62f7c6cbcbe9ac762",
+# "contextual:8501b301881ae45c8f7eabbe8e33c8214df15d4d266b6a7103191a869d201ab4"]]
+#: src/views/browser/WidevinePrompt.qml:35
+msgid "Enable DRM Playback"
+msgstr "Activer la lecture DRM"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bf37b06608d2c0062ae4cf990f58328cd815973ce415cd3dc8ac3763e9fcbf8a",
+# "contextual:84b06acc4eda4b3af1868f76c4888d95f83c6b0c592029b4ac45c5e5817c68ce"]]
+#: src/views/widgets/SettingsDialog.qml:434
+msgid "Enable JavaScript"
+msgstr "Activer JavaScript"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["63f66e6afa179705e7e63dc30d6148d8e5949e06bc95a7a663fd4fee90ed65c8",
+# "contextual:e08e36cb0db3ed9f68021929cb29af5180f3638c65ca15c8a3816d2d31d51a3f"]]
+#: src/views/widgets/SettingsDialog.qml:273
+msgid "Enable hardware-accelerated 3D graphics."
+msgstr "Activer les graphiques 3D accélérés par l'hardware."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["566ef9eb48dc5f59fb5e1bb320ae85961a016aaee8fc5646700a6985b7fdaab3",
+# "contextual:9fb3ddf588bff7a15b33bb8c6f3b67ac3021bc55a748c25be66c6ca66fbc4572"]]
+#: src/views/widgets/SettingsDialog.qml:486
+msgid ""
+"Enable playback of DRM-protected content (Netflix, etc.). Downloads the "
+"Widevine CDM from Google on first use."
+msgstr ""
+"Activer la lecture de contenu protégé par DRM (Netflix, etc.). Le Widevine "
+"CDM est téléchargé depuis Google la première fois qu'il est utilisé."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e36160554ea0635531c53903b66c5476af5ccfe62d1dbdf9f2e8dd2d126defff",
+# "contextual:62aa8b64a8e03cd7931836f1fe743487f75e58effc037538d2557aa8519b6f8c"]]
+#: src/views/widgets/SettingsDialog.qml:843
+msgid ""
+"Encrypt DNS lookups to prevent snooping and tampering. Takes effect after "
+"restart."
+msgstr ""
+"Chiffrer les recherches DNS pour empêcher l'espionnage et les modifications."
+" Cela prend effet après redémarrage."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c5022322aba96ac1c7c4304d6d52a29c05881b6ec5d4f042f111288a6f0dc438",
+# "contextual:cb2a17ea109ada4e0761db666295784b08586c85e4547a62a63f01a8428d44b5"]]
+#: src/views/widgets/SettingsDialog.qml:110
+msgid "Engine used when entering a plain query."
+msgstr "L'engine utilisé lorsque vous saisissez une requête simple."
+
+#: src/views/browser/Browser.qml:1600 src/views/browser/BrowserView.qml:1212
+#: src/views/browser/BrowserView.qml:1428
+msgid "Enter a new URL or open a recent site."
+msgstr "Saisissez un nouvelle URL ou ouvrez un site récent."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["26ffe1fb236d1f481db3fea9090286532f1921b7c7bb147ab884b08bb909ab05",
+# "contextual:fab048d50d26c66a460541e046fb544a4d9ac8b95876d94d7947bf1bf0166b2d"]]
+#: src/views/widgets/SettingsDialog.qml:1151
+msgid "Enter the login name or email address."
+msgstr "Saisissez votre nom d'utilisateur ou votre adresse e-mail."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4279422a9093377572f5878fd030397d20d27e95b00d4b620839d820fecfcf31",
+# "contextual:7cdd5542397b905537568b188bfff69b714235bfd69b03c99fb9decea30eedfd"]]
+#: src/views/widgets/SettingsDialog.qml:1172
+msgid "Enter the password to save"
+msgstr "Saisissez le mot de passe pour effectuer l'enregistrement."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4b6fe59a4ffcf9b707122f5834d04c9cf945976d227327f877b0b0893beecc2b",
+# "contextual:11699291c24958c7d8a1e30c93686dc195f07fc04866afb40ea3a06afc955ea5"]]
+#: src/views/widgets/SettingsDialog.qml:1130
+msgid "Enter the site domain."
+msgstr "Saisissez le domaine du site."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d0727105c3b6d98374e2c7e7a076d0ad24b98d901dbd2ce9f33fa38550ad4963",
+# "contextual:0efd7355495dd294af43efeec8a21ebeb3da15558e06b36c5ff581021d40925e"]]
+#: src/views/widgets/SettingsDialog.qml:300
+msgid "Error Pages"
+msgstr ""
+"Afficher la page d'erreur intégrée du navigateur lorsque un site ne "
+"s'affiche pas en raison d'un problème de réseau."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b294daa775f6d468265f2401395a9af42ded025d626c18b8fde78b24e76ef8ba",
+# "contextual:a0a4062c4099234588bff456159fcb6aed4e736661451988afd829f53e4d2584"]]
+#: src/views/browser/Browser.qml:294
+msgid "Exit Full Screen"
+msgstr "Sortir du plein écran"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d80ffa281d5de13bda6701f4db67731c23982d39d3a5f5b445149d260c6ad8ee",
+# "contextual:9ed09be03dc5e957bc6ce321e88192930e3bc05c8bdab2839a6c4ec16f20c422"]]
+#: src/views/browser/BrowserView.qml:2028
+msgid "Exit Private Browsing"
+msgstr "Exit Private Browsing"
+
+#: src/views/browser/ActionsMenu.qml:334
+msgid "Exit fullscreen"
+msgstr "Quitter le mode « Plein écran »"
+
+#: src/views/widgets/SettingsDialog.qml:206
+#: src/views/widgets/SettingsDialog.qml:264
+msgid "Features"
+msgstr "Fonctionnalités"
+
+#: src/main.cpp:163
+msgid "Fiery"
+msgstr "Fiery"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9b655122ee672b699911f32749d96117fd58ad674c829ac4a2451d157d9eed71",
+# "contextual:4d9710e6d28463532428b887720d95d2501cd52d445554b54a0d7156e4f826b3"]]
+#: src/views/browser/Browser.qml:1433
+msgid "Fill"
+msgstr "Remplir"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1d5de371440419df382da6a1f5ad55fddbdaa4dff086c6631217a3d9aaf4e7da",
+# "contextual:54215e1c6462a0f9fc4c440cd5d074dc0b8ca9fafc142e9af0624244a9a66a45"]]
+#: src/views/browser/Browser.qml:262
+msgid "Fill credentials for %1?"
+msgstr "Remplir les informations pour %1 ?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0d6eab65a15687054cb282e5845016c2bd2bae53a15996703e5eae3c02968960",
+# "contextual:3ae1a4bfc3c74cb72deef90aac29d7f2d4244f7bb8c9cd93ecea6e618a00678f"]]
+#: src/views/widgets/SettingsDialog.qml:1182
+msgid "Filter saved credentials by domain."
+msgstr "Filtrer les informations d’identification enregistrées par domaine."
+
+#: src/views/browser/BrowserView.qml:2071
+#: src/views/widgets/ShortcutsDialog.qml:289
+msgid "Find In Page"
+msgstr "Chercher dans une page"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f02153d708fe19ce673603d5a97db3237e0a32e8ff3e1de79f07f9db277efa4",
+# "contextual:377b994c88c66eeb759c26d1c7b7e8132da022184e5c8484349cd6f63c6d2fe1"]]
+#: src/views/widgets/SettingsDialog.qml:958
+msgid "Forget the current session when the app closes."
+msgstr "Oublier la session actuelle lorsque l’application se ferme."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["df8c4dcb1b80d73cb37dc35f968da1a0a865f4dcebc0fdb432dcf5a87256ca10",
+# "contextual:6eb614a97560dfc2658a9bc7a36bc8a0bfebd12038bd5b4ec991e2de26a6b8be"]]
+#: src/views/browser/ActionsMenu.qml:54
+#: src/views/widgets/ShortcutsDialog.qml:272
+msgid "Forward"
+msgstr "Avancer"
+
+#: src/views/browser/ActionsMenu.qml:334
+#: src/views/widgets/SettingsDialog.qml:286
+msgid "Fullscreen"
+msgstr "Plein écran"
+
+#: src/views/widgets/SettingsDialog.qml:64
+msgid "General"
+msgstr "Général"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["594a414e5080210178a780304711a283052d84a41b07bd4e3e208b821c5e01bb",
+# "contextual:39b3c7a91e96b75f77a561916b320eb8e8d79bbf58026eedbb0e96d22d278041"]]
+#: src/views/widgets/SettingsDialog.qml:667
+msgid "Global Privacy Control"
+msgstr "Contrôle global de la confidentialité"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9eb82bb6390542d50cad3fcae500beaf1888b609a4d6b399fbc01869929750f8",
+# "contextual:f38b30f8becff367eb55f5a3675e11cc54dcab100793e14defc98d70cc60f472"]]
+#: src/views/widgets/SettingsDialog.qml:520
+msgid "Global Site Permissions"
+msgstr "Permissions globales pour les sites web"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4417ea07e00a14e4cc0149c309590179856091b184b5274e51b61cf3e8c2c25e",
+# "contextual:26cf53bda1e5240ff013e0fb2553e015c408316cc8fc5a9ae0ed425acaee66e7"]]
+#: src/views/widgets/SettingsDialog.qml:858
+msgid ""
+"HTTPS endpoint for the DNS resolver. Leave blank for Cloudflare (default)."
+msgstr ""
+"Adresse URL du résolveur DNS en HTTPS. Laissez vide pour Cloudflare (par "
+"défaut)."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["94447870ffe4888f9b2022254eea962734b24a323066d4cdc6c7050507ef0e07",
+# "contextual:dfc43b0e06d86d1e7260bcd15936649f447186a8bea3386b3305856841196d91"]]
+#: src/views/widgets/SettingsDialog.qml:828
+msgid "HTTPS-Only Mode"
+msgstr "Mode uniquement HTTPS"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b91f9b576db276f7dcd87ad077813d5948874d89cef98c9ad4924b0941e26595",
+# "contextual:9cdcea19ab97e0afceb4baef24f83c585f5ec7effed04dce483f576fac19e100"]]
+#: src/views/widgets/ShortcutsDialog.qml:221
+msgid "Hard Reload"
+msgstr "Relancer la page"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["306f0ddadf3e5bdb85d0953f7a9a33f152d46a1ccc822d869980a27993924982",
+# "contextual:8f587a6254fb5a602d216e96f53c0efa0780881ee2c8d46f8f81562fd583a6e8"]]
+#: src/views/widgets/SettingsDialog.qml:1282
+msgid "Hide"
+msgstr "Cacher"
+
+#: src/views/browser/ActionsMenu.qml:353
+msgid "Hide controls"
+msgstr "Masquer les contrôles"
+
+#: src/views/browser/BrowserView.qml:2049
+#: src/views/widgets/ShortcutsDialog.qml:365
+msgid "History"
+msgstr "Historique"
+
+#: src/views/browser/BrowserView.qml:749
+msgid "Home"
+msgstr "Accueil"
+
+#: src/views/widgets/SettingsDialog.qml:96
+msgid "Home Page"
+msgstr "Page d'accueil"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["201fc6adc1c719f1fbf314b467df7f8afd4980a30b6ee6b5f0b4d740e604ecb1",
+# "contextual:51c2783c0815a6fec1dd3e5f3ef97c97740e80dd388f1c2259e58be690a3da03"]]
+#: src/views/widgets/SettingsDialog.qml:416
+msgid "How long a tab must be inactive before it is put to sleep."
+msgstr ""
+"Durée pendant laquelle une onglet doit rester inactive avant d’être mise en "
+"veille"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8a83e88a3656c8ba0c660dd737f948ee5f08909a4cebe4d151eb4ee0ce27b93a",
+# "contextual:cea562e210a75daddc3441c877036a897fca900d8439d6261e36075d014bfe51"]]
+#: src/views/browser/WidevinePrompt.qml:53
+msgid "Install"
+msgstr "Installez"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["81f43715e0d38c99e421afb9f2d9521ee60efe727cb56deab792a524e87d96c9",
+# "contextual:dbb43611fb6ed42370219b76508d34a48a050176eab99b8a7cebdc8b68bbf216"]]
+#: src/views/browser/WidevinePrompt.qml:65
+msgid "Installed. Restart Fiery to enable DRM."
+msgstr ""
+"L'installation est terminée. Redémarrez Fiery pour activer la lecture DRM."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d646225f686319b26a3c2d447ad9a82377004a229bf6f3f34b9453df1c32b0b4",
+# "contextual:61bc2515c8744272f99f649bf3c3f6037213bbdc8d512a124e5dd46e5438a395"]]
+#: src/views/AppView.qml:368
+msgid "Interrupted"
+msgstr "Interruption"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6d398c482f2f18258d6e5a8f1254db9ec4aa91226054389f6fd92b7d4e97d472",
+# "contextual:d5d9bfef13c3389173927205eaf49011c1a08179f199768718fc1b0540ef399f"]]
+#: src/views/browser/BrowserView.qml:452
+msgid "Issuer: %1"
+msgstr "Issuer: %1"
+
+#: src/views/widgets/SettingsDialog.qml:430
 msgid "JavaScript"
 msgstr "JavaScript"
 
-#: src/views/widgets/SettingsDialog.qml:225
-#, kde-format
-msgid "Configure JavaScript behaviour."
-msgstr "Configurer le comportement de JavaScript."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f892d504d5a19f9d5a643dca12346dc2c15fff7e04d997014b889b4f206f4292",
+# "contextual:99d74371e85a85ad428dcfce90f4b47542affc772ecc3b0ec5657d7d55173b49"]]
+#: src/views/widgets/ShortcutsDialog.qml:144
+msgid "Jump to Tab"
+msgstr "Sauter à une onglet"
 
-#: src/views/widgets/SettingsDialog.qml:247
-#, kde-format
-msgid "Javascript Enabled"
-msgstr "JavaScript activé"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c88e45621958cd519bf1defd7fbcb103b4b5598249b0633f0a010d0c8cf0fddc",
+# "contextual:31e04424104ab412bf4c35519a7c96eef059a8403a5ccc15ea228fbb4ab3f354"]]
+#: src/views/browser/Browser.qml:482
+msgid "Leave This Page?"
+msgstr "Quitter cette page ?"
 
-#: src/views/widgets/SettingsDialog.qml:248
-#, kde-format
-msgid "Enables the running of JavaScript programs."
-msgstr "Active l'exécution de programmes JavaScript."
-
-#: src/views/widgets/SettingsDialog.qml:261
-#, kde-format
-msgid "Javascript Can Access Clipboard"
-msgstr "Javascript peut avoir accès au presse-papier."
-
-#: src/views/widgets/SettingsDialog.qml:262
-#, kde-format
-msgid "Allows JavaScript programs to read from or write to the clipboard."
-msgstr ""
-"Autorise les programmes JavaScript à lire ou à écrire dans le presse-papier."
-
-#: src/views/widgets/SettingsDialog.qml:275
-#, kde-format
-msgid "Javascript Can Paste"
-msgstr "Javascript peut faire des coller"
-
-#: src/views/widgets/SettingsDialog.qml:276
-#, kde-format
-msgid "Enables JavaScript execCommand(paste)."
-msgstr "Autorise la fonction « execCommand(paste) » de JavaScript."
-
-#: src/views/widgets/SettingsDialog.qml:289
-#, kde-format
-msgid "Allow Window Activation From JavaScript"
-msgstr "Autoriser l'activation de fenêtres à partir de JavaScript."
-
-#: src/views/widgets/SettingsDialog.qml:290
-#, kde-format
-msgid "Allows the window.focus() method in JavaScript."
-msgstr "Autorise la méthode « window.focus() » dans JavaScript."
-
-#: src/views/widgets/SettingsDialog.qml:307
-#: src/views/widgets/SettingsDialog.qml:323
-#, kde-format
-msgid "Security & Privacy"
-msgstr "Sécurité et confidentialité"
-
-#: src/views/widgets/SettingsDialog.qml:308
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["70518e852d3edee7cc72f6b11ca2956b880acd779a4a20366c0db25df7d643f0",
+# "contextual:e11618d6373e104fb81e5ce1f9a96da94989c0b41bdf842bb528ce1ac5eb791d"]]
+#: src/views/widgets/SettingsDialog.qml:872
 msgid ""
-"Configure the look and feel of the editor. The settings are applied globally"
+"Limit WebRTC to public IP addresses only, preventing local network IP leaks."
 msgstr ""
-"Configurer l'apparence et le comportement de l'éditeur. Les paramètres sont "
-"appliqué globalement."
+"Restreindre WebRTC uniquement aux adresses IP publiques pour éviter les "
+"fuites d'adresses IP du réseau local."
 
-#: src/views/widgets/SettingsDialog.qml:329
-#, kde-format
-msgid "Allow Geolocation On Insecure Origins"
-msgstr "Autoriser la géo-localisation pour des sources non sûres"
-
-#: src/views/widgets/SettingsDialog.qml:330
-#, kde-format
-msgid ""
-"Only secure origins such as HTTPS have been able to request Geolocation "
-"features."
-msgstr ""
-"Seules les sources sûres telles que HTTPS sont autorisées à faire des "
-"demandes de géo-localisation."
-
-#: src/views/widgets/SettingsDialog.qml:343
-#, kde-format
-msgid "Allow Running Insecure Content"
-msgstr "Autoriser l'exécution de contenu non sûr."
-
-#: src/views/widgets/SettingsDialog.qml:344
-#, kde-format
-msgid ""
-"By default, HTTPS pages cannot run JavaScript, CSS, plugins or web-sockets "
-"from HTTP URLs."
-msgstr ""
-"Par défaut, les pages HTTPS ne peuvent exécuter du JavaScript, du CSS, des "
-"modules externes ou des sockets Internet à partir d'URL HTTPS."
-
-#: src/views/widgets/SettingsDialog.qml:358
-#, kde-format
-msgid "DNS Prefetch Enabled"
-msgstr "Pré recherche DNS activé"
-
-#: src/views/widgets/SettingsDialog.qml:359
-#, kde-format
-msgid ""
-"Enables speculative prefetching of DNS records for HTML links before they "
-"are activated."
-msgstr ""
-"Autorise le préchargement spéculatif d'enregistrements DNS pour des liens "
-"HTML avant leurs activations."
-
-#: src/views/widgets/SettingsDialog.qml:372
-#, kde-format
-msgid "Local Content Can Access File Urls"
-msgstr "Le contenu local peut avoir accès à des URL de fichiers."
-
-#: src/views/widgets/SettingsDialog.qml:373
-#, kde-format
-msgid "Allows locally loaded documents to access other local URLs."
-msgstr ""
-"Autorise les documents chargés localement à avoir accès à d'autres URL "
-"locales."
-
-#: src/views/widgets/SettingsDialog.qml:386
-#, kde-format
-msgid "Local Content Can Access Remote Urls"
-msgstr "Le contenu local peut avoir accès à des URL distantes."
-
-#: src/views/widgets/SettingsDialog.qml:387
-#, kde-format
-msgid "Allows locally loaded documents to access remote URLs."
-msgstr ""
-"Autorise les documents chargés localement à avoir accès à des URL distantes."
-
-#: src/views/widgets/SettingsDialog.qml:400
-#, kde-format
+#: src/views/widgets/SettingsDialog.qml:899
 msgid "Local Storage"
 msgstr "Stockage local"
 
-#: src/views/widgets/SettingsDialog.qml:401
-#, kde-format
-msgid "Enables support for the HTML 5 local storage feature."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cdffbb0c7a71f1a0bc4b705008d9d7ef0b924d54ff680f616879c130dcccf874",
+# "contextual:cd0efd2a5d84720928995e47b93de146a393e7cdd9db7a9916e6ba88d288cf4f"]]
+#: src/views/browser/BrowserView.qml:555
+msgid "Local fonts"
+msgstr "Fichiers locaux"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["15b61974b2707a7b3d4201385e0f01f4ff5eb1f17c5639d98788ee5add2025cd",
+# "contextual:345ae76199bb541abd8f1dea36a1028475975b78985ffe3074c9bf8b0a2867b2"]]
+#: src/views/browser/BrowserView.qml:553
+#: src/views/widgets/SettingsDialog.qml:538
+msgid "Location"
+msgstr "Location"
+
+#: src/views/browser/ActionsMenu.qml:320
+msgid "Loop"
+msgstr "En boucle"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e7f121bea56934539a26853bb2c3e65a13fafe799e4ac9dcd21c57a1ab38714d",
+# "contextual:ecb33a25a076cbcd575b333ec5c6aeaac2d3a22e8d49afd74c412c655d4e8b26"]]
+#: src/views/widgets/SettingsDialog.qml:246
+msgid "Manage saved login credentials."
 msgstr ""
-"Active la prise en charge de la fonctionnalité de stockage local de HTML5."
+"Gérer les informations d'identification enregistrées pour le connexion."
 
-#: src/views/widgets/SettingsDialog.qml:414
-#, kde-format
-msgid "WebRTC Public Interfaces Only"
-msgstr "Uniquement les interfaces publiques WebRTC"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["22a194989dafaa023b1e9081585242c3d5cd843dd0fd07b38bdabf00da3e3fde",
+# "contextual:98dfef5b9fea4572946f7aee20fb486baa79cf8b2ed7339a4621d657f98c308f"]]
+#: src/views/widgets/SettingsDialog.qml:362
+msgid "Media Behavior"
+msgstr "Comportement multimédia"
 
-#: src/views/widgets/SettingsDialog.qml:415
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f77668a9dfbf8d5848b9eeb4a7145ca94c6ed9236e4a773f6dcafa5132b2f91",
+# "contextual:fdd2869475c1b648fc1b463ceb1e7765f8e268bfe49f9ba447c098bb4205f402"]]
+#: src/views/browser/Browser.qml:484
+msgid "Message"
+msgstr "Message"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["186352a881d0550e2da1f74e5c317770702bc2a0f9c3da69a10e27c14a217bac",
+# "contextual:34c0cd06c3434275275b9ebea5b4909b862441efd0ba18ca0bea234116d6fb04"]]
+#: src/views/widgets/SettingsDialog.qml:552
+msgid "Microphone"
+msgstr "Microphone"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["be65da0c5946c4498002634c278daca08af53b81c4f8e73c0e326fbb38286d29",
+# "contextual:76c0c4a869288996902f699f8f0640eb8822ce4cfb1c7b60f609cb33008be4a6"]]
+#: src/views/widgets/NavigationBar.qml:263
+msgid "Move Left"
+msgstr "Déplacer à gauche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1d76b7ac71d31becc1a7829ab67bb49e44a8f923620b2773eb61f06ed6a234b4",
+# "contextual:5897ce7a39c914959d329ff56d93ca52227c127e9ed9db0ea9b714f998a9cda1"]]
+#: src/views/widgets/NavigationBar.qml:273
+msgid "Move Right"
+msgstr "Déplacer à droite"
+
+#: src/views/browser/ActionsMenu.qml:272
+msgid "Mute"
+msgstr "Couper le son"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ad878e832a2776d24fee61ddb5b669a72268ebd4d7603def4cd1bbfcc6d02818",
+# "contextual:79e2ce9b6e64f8a50d85c8eaeddf615862651271778737d324d952080fac679b"]]
+#: src/views/widgets/NavigationBar.qml:283
+msgid "Mute Tab"
+msgstr "Muter la tabulation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1a66e36986c91f5b808b6fb02d9146d00f8535a2a66894d7db1bf1796766393a",
+# "contextual:bb0014b7a4119a8500f996c5b0257bc4f6ef894b1184cf2bd0e0b8e4c9e01468"]]
+#: src/views/widgets/NavigationBar.qml:122
+#: src/views/widgets/NavigationBar.qml:209
+msgid "Mute tab"
+msgstr "Démuter la tabulation"
+
+#: src/views/widgets/ShortcutsDialog.qml:197
+msgid "Navigation"
+msgstr "Navigation"
+
+#: src/views/widgets/ShortcutsDialog.qml:57
+msgid "New Tab"
+msgstr "Nouvel onglet"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dc06651eaa0eada55a9778557dede7ee553048e859772c709c299915ebae60aa",
+# "contextual:f77bb97f29558231e6c0aef8058fb2f1a336484714c1421e707d39394fe42755"]]
+#: src/views/widgets/ShortcutsDialog.qml:161
+msgid "New Window"
+msgstr "Ouvrir une nouvelle fenêtre"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["63ecaf84d5e489005189592aefc3e9fd782f74e703382f9e126acdd47ea88bc2",
+# "contextual:4da16e795ee802a051338c3482c96ff45a894419e4cd34a164e9c9e9303f5ead"]]
+#: src/views/browser/BrowserView.qml:1395
+#: src/views/browser/BrowserView.qml:1607
+msgid "New tab"
+msgstr "Nouvelle onglet"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f017eff4c9021f78d6b33cfb4329b45e0f068139c85c9ee65a961d43d1dd79f1",
+# "contextual:b8ff0a8241cb190dd16d94696490a7f32a34ab950a3d94fba72c7c91e9abbcb2"]]
+#: src/views/history/HistoryView.qml:34 src/views/history/HistoryView.qml:43
+msgid "Newest first"
+msgstr "Par ordre de réception"
+
+#: src/views/browser/BrowserView.qml:1824
+msgid "Next"
+msgstr "Suivant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a01ef4edf0deedcf70ee3fd1e3007396a958a66df7e09a2e57b535009ae9eb1d",
+# "contextual:932fe1b2b95758780712e02e197ac6ad9099c744ae68ba10c7b7cccce123ec41"]]
+#: src/views/widgets/ShortcutsDialog.qml:109
+msgid "Next Tab"
+msgstr "Passer à l'onglet suivant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["246be40bafdd0d935625a079531800f3065341894ef0e52867c440c6ba642229",
+# "contextual:813f29133930b409f29aabb986960f2d20bc23caa33222edf1012c0a8d5e3f16"]]
+#: src/views/home/HomeView.qml:30
+msgid "No Bookmarks"
+msgstr "Aucun favori sélectionné."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9e79a827a699805406e3b404a58119033ee0d6450892a14470380641308b0d71",
+# "contextual:527c1d89a398c2b1d4f991d60cde4ead7abe70fcd27821a353273276267cd062"]]
+#: src/views/browser/BrowserView.qml:417
+msgid "No certificate information is available."
+msgstr "Aucune information de certificat n’est disponible."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a9f889f2fdd223f9d0add255658a804ad58db85a189bf068937a93facbdb5414",
+# "contextual:6ec1b4f69040d64097504f26e95d25029d0cfd74d4a7df57bff85d11edf905f7"]]
+#: src/views/widgets/SettingsDialog.qml:1196
+msgid "No saved passwords"
+msgstr "Aucun mot de passe enregistré"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["66e938aa9d8f6db57eea4f0622431c0bd64b16c0c1102b5de323f41f06218b0d",
+# "contextual:ab006c1ebf05e0f0c00e00dbcc8ad34adee6a18588ad5d7ed006467ee9e45a7a"]]
+#: src/main.qml:304 src/views/browser/Browser.qml:1448
+msgid "Not Now"
+msgstr "Pas maintenant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["788011833a5a0f22db90c91e8eb7bd8e9f5cd423354ff5ef8c338e7895f44ba9",
+# "contextual:df1a501db921f6dc4ecdebccadf8df66d44ba05a799a7cbf7897a465eaf2d61f"]]
+#: src/views/browser/BrowserView.qml:552
+#: src/views/widgets/SettingsDialog.qml:524
+msgid "Notifications"
+msgstr "Notifications"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["49a4fcbb11a038f61423adf0a808ccb5cf71f369993a5f60a4fdc77f1d97f80b",
+# "contextual:e2ac7c482eff7a3a8ba989fb777c6e820334f77a4fcba1626d20c0f1d3339655"]]
+#: src/views/history/HistoryView.qml:34 src/views/history/HistoryView.qml:52
+msgid "Oldest first"
+msgstr "Par ordre de date d'ajout"
+
+#: src/controllers/fierywebprofile.cpp:123 src/views/AppView.qml:219
+#: src/views/home/HomeView.qml:82
+msgid "Open"
+msgstr "Ouvrir"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["025f5e3075a76782ec9fb07f91951fd393b76470eb151129fc9bcbd383349cc9",
+# "contextual:e4e6b39bc23680b5a2896c290b9c2578739ac1b7d277909df0a56ddd8a855108"]]
+#: src/views/AppView.qml:162
+msgid "Open Downloaded File?"
+msgstr "Ouvrir le fichier téléchargé ?"
+
+#: src/views/browser/ActionsMenu.qml:248
+msgid "Open Image"
+msgstr "Ouvrir une image"
+
+#: src/views/browser/ActionsMenu.qml:151
+msgid "Open Link"
+msgstr "Ouvrir un lien"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e426dea71bd19849c5ce6413b2e95edaa030f70434a480544d5f7d50ebbc4d83",
+# "contextual:dd5f9de8b2f9c698d30a4fa738ae4b9f6408b0bf015dfc29bac731762fc6fcfb"]]
+#: src/views/browser/ActionsMenu.qml:162
+msgid "Open Link in New Tab"
+msgstr "Ouvrir un lien dans une nouvelle fenêtre"
+
+#: src/views/browser/ActionsMenu.qml:184
+msgid "Open Link in New Window"
+msgstr "Ouvrir un lien dans une nouvelle fenêtre"
+
+#: src/views/browser/ActionsMenu.qml:173
+msgid "Open Link in Split View"
+msgstr "Ouvrir un lien dans une vue scindée"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7e059a2074028b890909dc5279d5b562b5c719784a9ce6d83f99aa04488eb60d",
+# "contextual:1c869fb475efba7b04d4caf7f6cb314f36aa49630d3516d370f250eaab973721"]]
+#: src/views/widgets/ShortcutsDialog.qml:40
+msgid "Open Navigation"
+msgstr "Ouvrir le menu de navigation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a81d1d23779716350548b299519e71643ab0d9f79a34da73bc8b617a64f26d12",
+# "contextual:1e6ae5c4401e40c63bbd87a6156e0ea6820efadc92de9b9f646e5b5d4799fab7"]]
+#: src/views/widgets/SettingsDialog.qml:462
+msgid "Open New Windows"
+msgstr "Permettre à JavaScript d'ouvrir de nouvelles fenêtres de navigateur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["00b68842e717479e0e892faa29d56da008971159615387f94e70ea20f5c1f73d",
+# "contextual:552e14acdff18a5552556ef6fe9d5d6dcfe225aa9ef5b8377ebbe4229732ddf5"]]
+#: src/views/widgets/SettingsDialog.qml:367
+msgid "Open PDF documents in the browser instead of downloading."
+msgstr ""
+"Ouvrir les documents PDF dans le navigateur plutôt que de les télécharger"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["350a66bbd8141df3a0d4a131b4aafb1fa2efcde2cd9f3c294a14695a1fe24c16",
+# "contextual:eb92c0f66d025aecacb2694c4aed9fca566ad1ea7138b86e2701bae72348656b"]]
+#: src/views/widgets/SettingsDialog.qml:69
+msgid "Open previous tabs on launch."
+msgstr "Ouvrir les onglets précédents au lancement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1e62d5d454bef3dedc5fcb163ba8eee2f8b267da84be7c0f9103337d1b622222",
+# "contextual:14dca5e6f92ac1f52c4a89ee9c89098b834869337929fb2caf3147e1be8269b2"]]
+#: src/views/widgets/SettingsDialog.qml:123
+msgid "Override the browser identity string sent to websites."
+msgstr "Souscrire la chaîne d'identité du navigateur envoyée aux sites web."
+
+#: src/views/widgets/SettingsDialog.qml:366
+msgid "PDF Viewer"
+msgstr "Afficheur PDF"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0a30a815d67d7dd2018fe18f4e995a26f3b753369cd4327e9b6034b50a2cd153",
+# "contextual:0630dc1a96455ce5760af250f2d73a7d0e6a166fdb053cc0e0dd6a67dc85c2e6"]]
+#: src/views/widgets/ShortcutsDialog.qml:324
+msgid "Page"
+msgstr "Page"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["99a3fd5781dc76b70c973b17a4bf8f91c0d6a505bbf25e488b6f13f6a827e992",
+# "contextual:c5c04224614dac8207526309a4e53e31eccde780a7fd1746dfef4ec57c07998a"]]
+#: src/views/browser/Browser.qml:330
+msgid "Page is now fullscreen • Press Esc to exit"
+msgstr "La page est maintenant en plein écran • Appuyez sur Esc pour sortir"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b60cf8b14adcad56fc75c8aa34e698bee9fca384c667a05ccebad04db6069679",
+# "contextual:03ac12cb47f05cd7605f1e25aa9fcec0aec35f978f2d7ca081c034747def761b"]]
+#: src/views/widgets/SettingsDialog.qml:97
+msgid "Page loaded on startup and for new tabs."
+msgstr ""
+"La page s'affiche au démarrage et dans de nouvelles fenêtres de navigation."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ff9c8b8c0677c3d05a018508b29783af6de561164b9f8ecd64a6cdbdcf3e48f5",
+# "contextual:331a2a7c2cc74614f5453b85e87d41992177e5fb25bde65fee50aec018e8ccf0"]]
+#: src/views/widgets/SettingsDialog.qml:1164
+msgid "Password"
+msgstr "Mot de passe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["57e2d86e1f5063565ec061f388f7253f2aef27da83cefce1d38c3396379cfc72",
+# "contextual:a49e8fa7c955a7675719be4a08fdfe51157cebab10ae9b84a04e8f95a9834353"]]
+#: src/views/widgets/SettingsDialog.qml:1027
+msgid "Password Management"
+msgstr "Gestion des mots de passe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ff9c8b8c0677c3d05a018508b29783af6de561164b9f8ecd64a6cdbdcf3e48f5",
+# "contextual:b42225f2c7e2fcd4dcc324606814bf7f78ba311491c826a43a67bd8064690c85"]]
+#: src/views/widgets/SettingsDialog.qml:245
+msgid "Passwords"
+msgstr "Mot de passe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7af3be7a784ba3b370f75cc92b29b1af60fdf4a581c9b2e2ab3104c2d96ab882",
+# "contextual:58e711d81629fb945165a44663fcbc15363fb0c11f8b5a0e97ce3d0c132965e3"]]
+#: src/views/widgets/SettingsDialog.qml:981
+msgid "Passwords and Autofill"
+msgstr "Mot de passe et remplissage automatique"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["711bec5f4b5c03b35dcdff771897838be414d198677c9454a678e173382074ae",
+# "contextual:55aa40b629ce3190b10ad4551ae4f0a13eb8aba9c489c32503b162f38208dddc"]]
+#: src/views/widgets/SettingsDialog.qml:1197
+msgid "Passwords are offered for saving when you sign in to a site."
+msgstr ""
+"Des mots de passe sont proposés pour être enregistrés lorsque vous vous "
+"connectez à un site."
+
+#: src/views/browser/ActionsMenu.qml:101
+msgid "Paste"
+msgstr "Coller"
+
+#: src/views/AppView.qml:228 src/views/browser/ActionsMenu.qml:261
+msgid "Pause"
+msgstr "Pause"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a4254065cb9df88fa0c8c01a9d3adbdac97fe2b43ec35f06fd6c66fefb482a48",
+# "contextual:de62d7778f30ee07111ae0e6b38f7e9679e0552bc6cfbf3414f98878ed573521"]]
+#: src/views/AppView.qml:370
+msgid "Paused"
+msgstr "Arrêt"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cad48066e3d8f5c43a3a82c3f24e40546eb5467f99e4db73c2fbdb35b708d1ae",
+# "contextual:a1ba823eac3e3421f6353d7aa674d72affde5a96a7d6614e53cb211335faa6d3"]]
+#: src/views/widgets/SettingsDialog.qml:991
+msgid "Permanently delete all stored credentials."
+msgstr ""
+"Supprimer définitivement toutes les informations d'identification "
+"enregistrées."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d888c7a8977baa681ec7f5bc9aaa6617d53826f6af01a637da85de48e4da5942",
+# "contextual:6611dc852dfb213f91d59ee5f3191642cad715b173edef676c04fede1c6ec271"]]
+#: src/views/widgets/SettingsDialog.qml:219
+#: src/views/widgets/SettingsDialog.qml:516
+msgid "Permissions"
+msgstr "Droits d'accès"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f067d0f6ce56f1103aa563e8908fc7f3167be9ebcfb2eb5c8e4f17f8843a7f1c",
+# "contextual:620a87cc1f39c20792a46a38c89ee2f542ca62550aad4521c0774870b4be9b93"]]
+#: src/views/browser/BrowserView.qml:544
 msgid ""
-"Limits WebRTC to public IP addresses only. When disabled WebRTC may also use "
-"local network IP addresses, but remote hosts can also see your local network "
-"IP address."
+"Permissions for this site.\n"
+"%1"
 msgstr ""
-"Limite WebRTC aux seules adresses IP publiques. Lorsqu'il est désactivé, "
-"WebRTC peut également utiliser les adresses IP du réseau local, mais les "
-"hôtes distants peuvent également voir votre adresse IP du réseau local."
+"Droits d'accès à ce site.\n"
+"%1"
 
-#~ msgid "Fiery"
-#~ msgstr "Fiery"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1047df983b987b90e780899da139fd552c47abbaea5dfaa7df598cc805ee56ba",
+# "contextual:2ec6f1abe0dc87565b426c839f998f684f649efa4f4d27fff4ee2a37069cc875"]]
+#: src/views/browser/BrowserView.qml:1245
+#: src/views/browser/BrowserView.qml:1457
+#: src/views/widgets/NavigationBar.qml:252
+msgid "Pin"
+msgstr "Pinner"
+
+#: src/views/browser/ActionsMenu.qml:260
+msgid "Play"
+msgstr "Lire"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b3ecb758cf4deae38c76aebe0927d63c48b53d6276cc89453298d67e63b2e1de",
+# "contextual:19ede7d6f6e02153d2a7298904442afbd35e1ac881688074fd3e1ce2c1d1b48b"]]
+#: src/views/widgets/SettingsDialog.qml:594
+msgid "Pointer Lock"
+msgstr "Verrouillage du pointeur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["af7116beffb618dbd0eeb368b05652ccb2a0e0b0589d1f514b80310e52a79b4c",
+# "contextual:b1cd5f360c2f573b1b3e0e442d3c96d86e64bb1b80079ba32121a09f77e777c0"]]
+#: src/views/widgets/SettingsDialog.qml:886
+msgid "Pre-resolve DNS for links on the page to speed up navigation."
+msgstr "Pré-résolution des DNS pour accélérer la navigation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7854c0465dcfa09a2b11d135b17a0c16fde7d76766de2f4d361d9c9b998afc8c",
+# "contextual:deaf4db295014ffa4329a25c6b8298e0b9a60ca31cb1defb45ea73dbee3442f6"]]
+#: src/views/widgets/SettingsDialog.qml:738
+msgid ""
+"Prevent sites from setting cookies on behalf of domains other than the one "
+"you are visiting. Breaks some login flows on sites that delegate "
+"authentication to a third party."
+msgstr ""
+"Empêcher les sites de mettre des cookies au nom de domaines autres que celui"
+" que vous visitez. Cela peut perturber certains processus de connexion sur "
+"les sites qui déléguent l'authentification à un tiers."
+
+#: src/views/browser/BrowserView.qml:1813
+msgid "Previous"
+msgstr "Précédent"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1e61ad78ab48235e76b255bc2b080e31d693d08bd7264cfc11173a6e1d2b52e7",
+# "contextual:f1ff3f0a8838535458cdb61a5fe8d155a46d35745c0fd19a0bc2b1b000d7f302"]]
+#: src/views/widgets/ShortcutsDialog.qml:126
+msgid "Previous Tab"
+msgstr "Faire défiler vers la page précédente"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2fd651534ef0ed31c90603f7695484820f4206c1467593a357a3e8bcaade5202",
+# "contextual:46afdd38863686c852df2c952d5c2ff3e0df986ab9a6b39b6516c7286e6eb301"]]
+#: src/views/widgets/SettingsDialog.qml:232
+#: src/views/widgets/SettingsDialog.qml:617
+msgid "Privacy and Security"
+msgstr "Confidentialité et sécurité"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["00057d1f08d8130e6be777bb5e1125c5887c8f9007a4c9da8f2125eb6b1e5ed1",
+# "contextual:9ed09be03dc5e957bc6ce321e88192930e3bc05c8bdab2839a6c4ec16f20c422"]]
+#: src/views/browser/BrowserView.qml:2028
+msgid "Private Browsing"
+msgstr "Fenêtre privée"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c39123805ffb4e2f01ba096f17a5b18afb43c4f223afa4ba2d5a3f31cf74e09",
+# "contextual:9fd2b332d96b4923962e2e12d70669324e0ffe06aa2cf3dc6052469070223de4"]]
+#: src/views/browser/Browser.qml:480
+msgid "Prompt"
+msgstr "Prompt"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["141042038f7793db38e7d9d51eb495790da8d1f9481f4e3be05ad601cadb8f0e",
+# "contextual:60b4e694011283b70525736717d7af4841304dfef7f97a7837b4f4e1cf8c4fc5"]]
+#: src/views/browser/BrowserView.qml:2063
+msgid "Reader View"
+msgstr "Mode lecteur"
+
+#: src/views/AppView.qml:87
+msgid "Recent"
+msgstr "Récent"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["870b95b430265897af9696b5f8c6dee0e348a5e6cfdc01d2848f98e68aa4f6b1",
+# "contextual:a7508098d1aaca75915fd9948fe3a18a1ce211e50129502cb8b98a54b236a966"]]
+#: src/views/widgets/SettingsDialog.qml:682
+msgid ""
+"Redirect Google AMP pages to the original publisher URL, preventing Google "
+"from tracking your reading habits."
+msgstr ""
+"Rediriger les pages AMP de Google vers l'URL de l'éditeur original, afin "
+"d'éviter que Google ne suive vos habitudes de lecture."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["94f7428616b55a26fc4b463d2d831ae0b252811a9a507b60fc2a17dbf16e78bd",
+# "contextual:60d504a755ca31bfeba86031adfbd6de0cc4f18441623e402f603f1cdde0764e"]]
+#: src/views/browser/ActionsMenu.qml:85
+msgid "Redo"
+msgstr "Refaire"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9fdf118bbd395a8a5da203b46db87dfb86f57b542aed04cba82e6f7066467fca",
+# "contextual:2482895380a60ee51e875d3f61bf0892a2a3d383d02864fd7525e9797b607ffb"]]
+#: src/views/browser/ActionsMenu.qml:63
+msgid "Reload"
+msgstr "Récharger"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b91f9b576db276f7dcd87ad077813d5948874d89cef98c9ad4924b0941e26595",
+# "contextual:87c37a08158270a39bb55ba7563f1d3657a0b050b1c220e3073a0f895bbee2d4"]]
+#: src/views/browser/BrowserView.qml:1994
+#: src/views/widgets/ShortcutsDialog.qml:204
+msgid "Reload Page"
+msgstr "Relancer la page"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5e5d0216ce0b5b9ef8c015800730294a0ae3fb3f153f3015423b908dbe579d63",
+# "contextual:3e7c490b8da9f2e90c3ff697415540c94e847b7f11e702c4c73d2448fc8dd509"]]
+#: src/views/widgets/SettingsDialog.qml:1293
+msgid "Remove"
+msgstr "Supprimer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2e78174ec4a6b5feff22d0c7dc09f86f52cd66d7fca93dae751c8b04c714c9bb",
+# "contextual:2bfdb3cdeaf0d502a07c4965cc6e0d4c5d8cdb7d1067bae85a84e76e12fe08f1"]]
+#: src/views/home/HomeView.qml:90
+msgid "Remove Bookmark"
+msgstr "Supprimer un favori"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cf2f29d3c9c697a4462c92ca5467f506d1c6ce6c3d6948382e0b81edd66872f2",
+# "contextual:335057e30251d08c97e48f2bd06a38d916a45beed1b0d05d083c07a16d03ec6c"]]
+#: src/views/widgets/SettingsDialog.qml:990
+msgid "Remove Saved Credentials"
+msgstr "Supprimer les données d'identification enregistrées"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0a29e75357a2dbebdb80dcac29f3dd27e14b830fc3183ac72323f2a9922e6a13",
+# "contextual:70135d56d05a27841e7de1e3db6c0ac2e835943f53064cbc689be48364a4d98c"]]
+#: src/views/widgets/SettingsDialog.qml:654
+msgid ""
+"Remove UTM, fbclid, gclid, and other tracking tokens from URLs before the "
+"request is sent."
+msgstr ""
+"Supprimer les UTM, fbclid, gclid et autres tokens de suivi des URL avant "
+"l’envoi de la demande."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["03f6e1e45039a9cd5699c99b53d71c89ac6e09fdad2964c286bf2149414537a5",
+# "contextual:8e703575fbb96af2866787435cb69974a5f0574d6d999eba5aafe4ffae20dc35"]]
+#: src/views/AppView.qml:261
+msgid "Remove from Downloads"
+msgstr "Supprimer de la liste de téléchargements"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c25b2255d86dfee447ec50ed6d695c79bca2cfd74fb001f3e753869810a0a96b",
+# "contextual:3c1b2f009ca527e01aea843dd2f880011527e429f0df57acc4ff11df93c89dc9"]]
+#: src/views/widgets/ShortcutsDialog.qml:91
+msgid "Reopen Closed Tab"
+msgstr "Rouvrir une tabulation fermée"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d7cdb103c94ad4fc0518db847a5501440c6e1ff539ebb87cf0d56c45277d76fd",
+# "contextual:fd889c27daec96b4deddbd54e7c12071414f243d2760ddd9a4e675cfb4300e96"]]
+#: src/views/widgets/SettingsDialog.qml:382
+msgid "Require a user gesture before media starts playing."
+msgstr ""
+"Exiger un geste de l’utilisateur avant que la média ne commence à jouer."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5b35e0e35591b44cfee15d60de1b8e56669163890da5296496872815e43ee8ed",
+# "contextual:49e271953fc70563c1fc3b89add3f01cb40a11ca260bf6f5f1f2e40b3575ab91"]]
+#: src/views/widgets/SettingsDialog.qml:51
+msgid "Reset"
+msgstr "Réinitialiser"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d5a8a371c7e7ad0ba9d1a98a4f0de27223933893e23a132309717d23921313f8",
+# "contextual:6a05283553adbb2c37cfdc0339f0ffd5d0e7d56d69488f0a4f4adf4cf5821f17"]]
+#: src/views/widgets/SettingsDialog.qml:46
+msgid "Reset Downloads Folder"
+msgstr "Réinitialiser le dossier des téléchargements"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5a30617ba72cfe924c893ddaa9c4c1c17b560781abcf62c5f5566b1c70e1400f",
+# "contextual:f1cb159c08f8ba7922c05e1dbf40b2549427aac7fcc3593728690901ce5ac5fa"]]
+#: src/views/widgets/ShortcutsDialog.qml:433
+msgid "Reset Zoom"
+msgstr "Réinitialiser la mise à l’échelle"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["303a4683b825d17527d0e2ab9aaa54dde3165380b5f3ba687fa62aa9dc59e9a2",
+# "contextual:be8e8d97d1fe5f8bf68444b36938f751aae996be23617149fcbf7045343003d1"]]
+#: src/views/widgets/SettingsDialog.qml:47
+msgid ""
+"Reset the downloads folder back to the default location?\n"
+"%1"
+msgstr ""
+"Récupérez le dossier de téléchargements dans son emplacement par défaut ?\n"
+"%1"
+
+#: src/views/widgets/SettingsDialog.qml:68
+msgid "Restore Session"
+msgstr "Restaurer la session"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ddd913203fe2d9939f3e7841db2a2dd215eff3d80eac5d090fef344c16ee54e7",
+# "contextual:9f259668b3edbcfdf153b8ae1c5f2d57edef334ed3459b5becac651048314227"]]
+#: src/views/AppView.qml:228
+msgid "Resume"
+msgstr "Reprendre"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0e85a9e9c2d5834b1d53e3035e754ce60bfbe5ab2298e469a9d527bdd40dca05",
+# "contextual:f9da04681e537232c2ed4e57aa8741a32d78331334f93040d00e3c903c70a171"]]
+#: src/views/browser/BrowserView.qml:414
+msgid "Retrieving certificate information…"
+msgstr "Récupération des informations de certificat…"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["af273d956b5bec8dce62f9ad74dd744ded027486ea69dbb724e246fa9aabe692",
+# "contextual:78da06d5f3250e7fe016be540d9b061acad8078bbd13512cebbcbf627b501125"]]
+#: src/views/AppView.qml:242
+msgid "Retry"
+msgstr "Réessayer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["161b8f157d3e74f00eb339e2b1468fd9803c6e2854ff901c3ed425591ef21e10",
+# "contextual:95aa35e4708f21467a09b1960ac690da259a1143637654e6f596787843b27f7a"]]
+#: src/views/widgets/SettingsDialog.qml:435
+msgid "Run JavaScript on web pages. Disabling this will break most sites."
+msgstr ""
+"Exécuter le JavaScript sur les pages web. Désactiver cette fonctionnalité "
+"peut endommager la plupart des sites."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2711b491aa582dcb8a9ca86ec395ba821286d0beca1b3358c860eb311466aa74",
+# "contextual:9a9679fc4242d7bce5e8d1205a6b0d68705db2e75fb00e7ddcfaba48dada10e1"]]
+#: src/views/browser/BrowserView.qml:480
+msgid "SHA-256 fingerprint: %1"
+msgstr "Fingerprint SHA-256 : %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["71dc74873e23107dfda512ec806b4cf4b98270b4937e2bcc4202b8a79359d6b5",
+# "contextual:5d82ceccc497b14505acb69e8006d5e6d1e3067e38bebdfcd996004f52e7a788"]]
+#: src/main.qml:279 src/main.qml:297 src/views/widgets/SettingsDialog.qml:1084
+#: src/views/widgets/SettingsDialog.qml:1258
+msgid "Save"
+msgstr "Enregistrer"
+
+#: src/views/browser/ActionsMenu.qml:232
+msgid "Save Image"
+msgstr "Enregistrer une image"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1b28226cae3394e298c10682d2cc35decf9230fa3b4f08f2bab2600e3b2ce371",
+# "contextual:6c7099fb09064592bded41ad1537ec9ec6e6e1cd7f121539a45ad70a38bf0fed"]]
+#: src/views/widgets/ShortcutsDialog.qml:382
+msgid "Save Page"
+msgstr "Enregistrer la page"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ffcf5e6789b643ce25abf12e042bdf2288d8aef9710b0f91848e1099efacd528",
+# "contextual:dd7d199b45d939a2dc5a57dcb3bd76160c88114e01a39c681c23ed407a21324d"]]
+#: src/main.qml:315
+msgid "Save Password?"
+msgstr "Enregistrer le mot de passe?"
+
+#: src/views/browser/ActionsMenu.qml:224
+msgid "Save Video"
+msgstr "Enregistrer une vidéo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["22ba4fb35b8fb4594fc047d6b2476a38543bc4004c75e6e30350b02972498ea4",
+# "contextual:ac1bfaa93a710c8356cab4eabd547de694efc29fbd7b10f2d6cadd0d94f41f39"]]
+#: src/main.qml:316
+msgid "Save credentials for %1?"
+msgstr "Enregistrer les données d'identification pour %1?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["321e85ca656afe3037126507530c1f1004ac43298dda951a0d73d7625a6a8937",
+# "contextual:64b5a08f0d61e655e475fec06d245016b0358ac4baf26b5bce62b2c697f3a563"]]
+#: src/views/browser/Browser.qml:261
+msgid "Saved Password"
+msgstr "Saved Password"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b4e27b41df52f4a58c94885bdd661fb005890d41a136e644261494b8f53de237",
+# "contextual:840ebd94facb29974075fe7972bd65b6ef9cac9d45a96a715a6737c26a43401b"]]
+#: src/views/widgets/SettingsDialog.qml:580
+msgid "Screen Capture"
+msgstr "Capture d’écran"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fb82f0eb95e05cd4ec4476bcf73e9022f80f988e592ae2326361f65ac8b3395d",
+# "contextual:68656d17924a3be69905591bd756d445b23cccce56064e50228a30e3581c455b"]]
+#: src/views/widgets/SettingsDialog.qml:328
+msgid "Scroll Bars"
+msgstr "Barres de défilement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["733d1c742675f53792b10c780b3584b2197101e56f892ca382c35133ca6dce55",
+# "contextual:e415d3a6ff17a2f7abe37a6064d19f9a97e2056e39a8f64f3b73fa9ddb6a9309"]]
+#: src/views/widgets/SettingsDialog.qml:1181
+msgid "Search"
+msgstr "Rechercher"
+
+#: src/views/widgets/SettingsDialog.qml:109
+msgid "Search Engine"
+msgstr "Moteur de recherche"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4c6908f02140b66dbf1064af0b53e01a234c1b814766d150be5ada97cc14b9e8",
+# "contextual:64d11d938c6e597472324d5b60dc113f2719965e662e2b817121d536ce3a85eb"]]
+#: src/views/home/HomeView.qml:20
+msgid "Search bookmarks"
+msgstr "Rechercher des favoris"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fe48c817ec339fe84784e94dc602f92949bfb7da2740245103223079cb56bdd1",
+# "contextual:8226ee310de1e5b1647779b9bff2bc89fed2fb1c426c42259b1791733157c904"]]
+#: src/views/AppView.qml:134
+msgid "Search downloads"
+msgstr "Rechercher des téléchargements"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["308cbba150d8cbe06d9efee194819c7c27e3986352a52488ef95bc0f272bcaad",
+# "contextual:d3a39823095ca03eff34ff8c007d989bd164852909a2671d8d82f68e74e45a37"]]
+#: src/views/history/HistoryView.qml:21
+msgid "Search history"
+msgstr "Rechercher dans l'historique"
+
+#: src/views/browser/BrowserView.qml:1138
+msgid "Search on default search engine"
+msgstr "Rechercher avec le moteur de recherche par défaut."
+
+#: src/views/browser/BrowserView.qml:305 src/views/browser/BrowserView.qml:334
+#: src/views/browser/BrowserView.qml:1035
+msgid "Search or enter URL"
+msgstr "Recherchez ou saisissez une URL"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e20a865a1fd31714c7c4895b51a8543027dfbca0f313293c70890534854c81cb",
+# "contextual:917e461268798e8313134b9d9dcf7fb92c785cf0beb00d92dbdb9ff6fa2cf7f1"]]
+#: src/views/widgets/SettingsDialog.qml:824
+msgid "Security"
+msgstr "Sécurité"
+
+#: src/views/browser/ActionsMenu.qml:114
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5f4ea6f21beb7f4d22c5477863b9c28acc71f679437abeca109d483bd0e2d25d",
+# "contextual:77fa6b9ac90dbdb0c60e81ee056637b93faa8b0935bc25ebd16488b2d65771a9"]]
+#: src/views/widgets/SettingsDialog.qml:626
+msgid ""
+"Send a DNT header asking sites not to track you. Compliance is voluntary."
+msgstr ""
+"Envoyer une en-tête DNT pour demander aux sites de ne pas vous suivre. La "
+"conformité est volontaire."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1b94b2d24d38f87c8ed1781ad9fc71c5b57b237097a9a6c0627bb1d4d508a6a0",
+# "contextual:480ac45f1ce7547b41e95999b686e6b59128bcee1d1f02f9c6a39078dba03953"]]
+#: src/views/widgets/SettingsDialog.qml:668
+msgid ""
+"Send a Sec-GPC header asking sites not to sell or share your data. Legally "
+"binding in some jurisdictions."
+msgstr ""
+"Envoyer une en-tête Sec-GPC pour demander aux sites de ne pas vendre ou "
+"partager vos données. Cela est juridiquement contraignant dans certains "
+"pays."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["13a8a4aa015d5f2c66138bd51f7578f827b32bd8bdbb90d2e34a8c3568218687",
+# "contextual:1d9b0ed90e9b07ac4a42783cde92fecc204b7a4a4fd9fd75941225887e6f8828"]]
+#: src/views/browser/BrowserView.qml:473
+msgid "Serial number: %1"
+msgstr "Numéro de série : %1"
+
+#: src/views/browser/BrowserView.qml:2091
+msgid "Settings"
+msgstr "Configuration"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1224a1cc563d17bd7a8da7ee70504ce6fac17008c5ce30b50e260b6440b61eab",
+# "contextual:f360bbd53ed48e3886fe309aa5221d48e9bd14a2facfd23b62af9451c3069678"]]
+#: src/views/browser/BrowserView.qml:2080
+#: src/views/widgets/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr "Raccourcis"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e5adbe81e8aaa15dccf9e7084377db68fcfe2d80f3919bc9fde2431dddb839f4",
+# "contextual:8f587a6254fb5a602d216e96f53c0efa0780881ee2c8d46f8f81562fd583a6e8"]]
+#: src/views/widgets/SettingsDialog.qml:1282
+msgid "Show"
+msgstr "Afficher"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a5f9ad8ceb32c651e8013bbc8a54c818a5daca78ad9e1361c59461977281d668",
+# "contextual:75986ac0c260eff37c9a6dc9a84d0e083ce7bd438afff572ebfe078065bf13c3"]]
+#: src/views/widgets/SettingsDialog.qml:1031
+msgid "Show Password Details"
+msgstr "Afficher les détails du mot de passe"
+
+#: src/views/browser/ActionsMenu.qml:354
+msgid "Show controls"
+msgstr "Afficher les contrôles"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bec62ba0c65234fe8b367a0c5cf1144bb0a3f880e3ca9111fb08f665d77b5ecc",
+# "contextual:ea6c68d4c4cef3195bdf2f34c7ef5ec5a055c935d5c515a1b54b74d4bcff45eb"]]
+#: src/views/widgets/SettingsDialog.qml:329
+msgid "Show scroll bars on web pages."
+msgstr "Afficher les barres de défilement sur les pages web."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bcad708abad3369d84553af30ee231436a9ead14823e338af84b643980d7a1cd",
+# "contextual:31377d22204d0adb2402151c775a41a3840e735f9963599a289f55467f155672"]]
+#: src/views/browser/BrowserView.qml:1352
+#: src/views/browser/BrowserView.qml:1564
+#: src/views/browser/BrowserView.qml:1979
+msgid "Show tabs"
+msgstr "Afficher les onglets"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["900295b7f53fa917769d4aa8d59cf911ce12655b83faed92a75e8309f6aa54f9",
+# "contextual:0acbe37a6d48100a9dcec3e9bc2e7d259dda7e3e47af0b54ca561e43ec7f2046"]]
+#: src/views/widgets/SettingsDialog.qml:301
+msgid ""
+"Show the browser's built-in error page when a site fails to load due to a "
+"network error."
+msgstr ""
+"Afficher la page d'erreur intégrée du navigateur lorsque un site ne s'ouvre "
+"pas en raison d'un problème de réseau."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["33907a6e6bb8ad17964280aeb7700144bc4eac4052cae01193c3410cea60b71c",
+# "contextual:82990b372ac289a20d5a71ff7257e853d54b3278c34c60d85a0793fffba1ef66"]]
+#: src/views/widgets/SettingsDialog.qml:315
+msgid ""
+"Signal a dark color scheme preference to web pages. Sites that support dark "
+"mode will switch automatically."
+msgstr ""
+"Indiquez votre préférence pour un thème sombre sur les pages web. Les sites "
+"qui prennent en charge ce mode passeront automatiquement en mode sombre."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bf20e23c99bb2a4e84de3428dbfe598f4dc6dfcd71ef73fabaf1565aceebd5bf",
+# "contextual:1117e99b3ac728fc71e819513b8bea4e1d38a418b7b95d67faf42b2bb16c6bf9"]]
+#: src/views/widgets/SettingsDialog.qml:268
+msgid "Site Behavior"
+msgstr "Comportement du site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a2e35d844096ceff72b46ba0d9f526fd76f337789b710bc8029a00bfff150632",
+# "contextual:7e64c433cb8243099f6ebf019d7231cfc851b1a9b105b09198704fc0b0f3c5ff"]]
+#: src/views/widgets/SettingsDialog.qml:931
+msgid "Site Cache"
+msgstr "Mémoire cache du site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0605e10116367c39ef48b1b9327d5ad8b6cdc01c061c57d20752d8966e823eba",
+# "contextual:db4b348fa70acb3524946a4df700cad41705aff73c935e8be44553527bfbabe7"]]
+#: src/views/browser/BrowserView.qml:543
+msgid "Site Settings"
+msgstr "Paramètres du site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["086eb4acd80354f04b50f17d6c509ba1da1df8fb3c8da24e17e3ad6f1648ef43",
+# "contextual:fbc6cd06791e81447fc232171c8a89b7ff94f42dea4e2c31632d709405496d31"]]
+#: src/views/browser/BrowserView.qml:367
+msgid "Site controls"
+msgstr "Contrôles du site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0605e10116367c39ef48b1b9327d5ad8b6cdc01c061c57d20752d8966e823eba",
+# "contextual:84e9c76c6227537aec599216fb23401616e50e50af391556659046327cfb6a6c"]]
+#: src/views/browser/BrowserView.qml:503
+msgid "Site settings"
+msgstr "Paramètres du site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1991aff3509424f935f142e06040b599c3883ac57634a9a3a989330a26b46faa",
+# "contextual:97906ffd50a9607c48d8c6d9f828621e2d1864ff84a0c76550795bc4ebec1dbf"]]
+#: src/views/widgets/SettingsDialog.qml:753
+msgid ""
+"Sites listed here may set third-party cookies even when blocking is enabled."
+" Enter the domain only (e.g. accounts.google.com)."
+msgstr ""
+"Les sites listés ici peuvent installer des cookies de tiers même si la "
+"fonction de blocage est activée. Entrez uniquement le domaine (par exemple, "
+"accounts.google.com)."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d264aba1edf27923b5265d50e75261525868d5dcfc4117d297b397e1f39a46dc",
+# "contextual:0ed95364d1ae26276348b71bdea161024ee47ede39eb22ce6a03e42a1acef889"]]
+#: src/views/history/HistoryView.qml:39
+msgid "Sort history: %1"
+msgstr "Trier l'historique : %1"
+
+#: src/views/browser/ActionsMenu.qml:291
+msgid "Speed"
+msgstr "Vitesse"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3cfcd5fa667eea47c2a343766a50919e07ec7c19e0fc6c9974758aa5a45cf503",
+# "contextual:4a97735a1d016fdc3e83c427e568c816849a6b69a1a0cbf3521df9a74e04328a"]]
+#: src/views/browser/BrowserView.qml:2013
+msgid "Split View"
+msgstr "Diviser la vue"
+
+#: src/views/browser/Browser.qml:1599 src/views/browser/BrowserView.qml:1211
+#: src/views/browser/BrowserView.qml:1427
+msgid "Start Browsing"
+msgstr "Démarrer la navigation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c96ea1bc7a6c8ef2ca8c73d3087be1734139f0e732e351a550191e304a6b7a72",
+# "contextual:d9e1795ac5f958d33b5a87a0859fb901847b1319ebec2982112af37944dbfa53"]]
+#: src/views/widgets/ShortcutsDialog.qml:239
+msgid "Stop Loading"
+msgstr "Arrêter le chargement"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c8fb3e6478bc3073f012d0cf3c6e53625bfd2113a459637ce38b0e26212ae1a",
+# "contextual:04d692d305e8e84406286b38784ab6e078296a1fd729e16fd966370d38f0ffd3"]]
+#: src/views/widgets/SettingsDialog.qml:653
+msgid "Strip Tracking Parameters"
+msgstr "Supprimer les paramètres de suivi"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5b3b184aadf73a8b8fc03c9f281adb81e2af023534ba79a31199e4307810e37d",
+# "contextual:48fd908b1861e49a03a7a4d7ae966659bf44e55ca8a902464b082f900246d4e4"]]
+#: src/views/browser/BrowserView.qml:445
+msgid "Subject: %1"
+msgstr "Sujet : %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["05d7db5ebd52b08682198f57fe77ca6c546b5ab364ed73e3781bc10dee2e4847",
+# "contextual:80b134f90106e6db391bc6373ee2b2af0be35edd30584c43bc2dba768e6beb11"]]
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Subscribe and Ad-Block Popup Blocker"
+msgstr "Abonnement et bloqueur de publicités pop-up"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8a628ca1cb9228ccceca00fbb1bbb9fb9a8b69672eca8942ee334a940c07d9e6",
+# "contextual:6971753175301db177d89ac147e6aebdeffe04208672cbbb6598608d4ca54a0f"]]
+#: src/views/widgets/SettingsDialog.qml:710
+msgid ""
+"Suppress \"please disable your ad blocker\" walls by spoofing ad-presence "
+"signals and removing detection overlays."
+msgstr "Supprimez les messages indiquant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4383ab6d0a0c970044690de8325cfc2dabbff6a2c8d4a7033b7e968fcf038101",
+# "contextual:395a6b3ae99c835ca306d5a3eba81a0ab89fdecbc545ca31c63dcf647eafd365"]]
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Switch to New Tab"
+msgstr "Passer à une nouvelle fenêtre"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fa3aa6cee459dcf02f8c4b933015936f652c45eb0c21143e6acdb0d3e0ffe206",
+# "contextual:559ccdd018cebae6ac6ee1bd4282479757fc8a0faa00907ec0d8ff3d35f8a373"]]
+#: src/views/widgets/SettingsDialog.qml:396
+msgid "Tab Behavior"
+msgstr "Comportement des onglets"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f3411572acd1214e626f5175e7b802ad1ff27210cdf1a0814fcbe99e4dfab099",
+# "contextual:07bf7b41d82423e3bc1da4b4ef9c42dd52e205ec2e45ca78b8a5967a0640a9cc"]]
+#: src/views/widgets/SettingsDialog.qml:400
+msgid "Tab Discard"
+msgstr "Effacement des onglets"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9cd64524d03e55d11ebe3fc93fe5840c002211cda4c607ba4b2f08cb376e53fd",
+# "contextual:7a6cb1162829574d37a8852e9149cedbe37b3bde9e84c7597e3a7995914b262e"]]
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Tab Sleep (minutes)"
+msgstr "Sommeil des onglets (en minutes)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["16931f7912bcf8bea52a43f2f068da95f48e662c6f039f3f3cf22ebff91d124e",
+# "contextual:cb4df2644cf53822f65c7c17d7bcc168e3d0dd070301f71bc324c18e1999c7b1"]]
+#: src/views/widgets/NavigationBar.qml:89
+msgid "Tab is sleeping"
+msgstr "La tabulation est en veille"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["572f67be3db60600ce528fa58a7276e3f1e19e81c7866bacdf37d290a2f69e2a",
+# "contextual:38ddeb9e0aac7427425b8288dcc0ae6c0ecbddd7d7a7076c888d16dbd9268731"]]
+#: src/views/widgets/ShortcutsDialog.qml:33
+msgid "Tabs"
+msgstr "Tabulations"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2ddae3c6e4f3030d7b039e645010563acef5a91623f7a6622e6e1708d415e189",
+# "contextual:514f7dfd3c55eddd79e5e87befe77f921d542d29b39e460d0a907c01d97cedf8"]]
+#: src/views/widgets/SettingsDialog.qml:1144
+msgid "The login name or email address."
+msgstr "Nom d'utilisateur ou adresse e-mail"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5676caaae1a3dd3012b3b7d529d3128f3bea717ceb1e9688725c543665ef4496",
+# "contextual:8840ade0eca6dd29189ae66cb8cb74f23b00470c3f9e1d4f0c8cbdaccc5f6b09"]]
+#: src/views/widgets/SettingsDialog.qml:1165
+msgid "The password to store for this site."
+msgstr "Mot de passe à utiliser pour ce site"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ac4ce2bf77c62b8718eabd64ecba129501c57c83aa2147fbe589aad6625ff406",
+# "contextual:c9dd915fb33ae70419edb5dbcfda6ec8c4910257da980bba99e458123aa775f8"]]
+#: src/views/widgets/SettingsDialog.qml:1123
+msgid "The site where the credential is used."
+msgstr "Site où les données d'identification sont utilisées"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["07619b83f45da8c40e1ccdca55b9576483c94637dfa160e83e663b22cf9ee64d",
+# "contextual:69a0f8aed0bc0fb1bc17dcf218be5fcfe0286198e7631606d2eb5db6a82d2a49"]]
+#: src/views/AppView.qml:171
+msgid ""
+"This file may be executable. Opening it could run code on your system. Are "
+"you sure you want to open it?"
+msgstr ""
+"Ce fichier peut être exécutable. L'ouvrir pourrait faire exécuter du code "
+"sur votre système. Êtes-vous sûr de vouloir l'ouvrir?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ab47a576b0f29edaf79c1310e7025ef8b544da2d3a5e0dde7a42db1afd70856f",
+# "contextual:18d5eba7df250f36a049eb08c9cfe54bddde5e2a5dee723524e49ce3645ba557"]]
+#: src/views/browser/Browser.qml:1156
+msgid "This page requires Widevine DRM. Enable it in Settings → Features."
+msgstr ""
+"Cette page nécessite le DRM Widevine. Activez-le dans les Paramètres → "
+"Fonctionnalités."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8f1fa0e27f2b34bdeeb9dfb21aad203388e9426af4fc7d2d38876fdd721ed2b0",
+# "contextual:ac84b7d448ce7d53030d9c3c6a3449f7a9e6d70db5e9a186490a0e37e579899c"]]
+#: src/views/widgets/SettingsDialog.qml:1012
+msgid ""
+"This will permanently delete all saved credentials. This cannot be undone."
+msgstr ""
+"Cette action supprimera définitivement toutes les données d'identification "
+"enregistrées. Cette opération est irréversible."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ea45596117ba2b066d6624b4c8584af3995c714d2086b9d2a55915771e46ef22",
+# "contextual:161c5008d44b80110f2d9f231a935517b85e9309b8746b64d33fd399dea8bd1a"]]
+#: src/views/widgets/SettingsDialog.qml:347
+msgid "Tint Header Bar"
+msgstr "Teinture de la barre de titre"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bcfd8300b1c8f6a00f3cff6917d1c93083ecdf3460f5706a201bc3476c53b3f5",
+# "contextual:c17face3e59f44907589b376e36d5a7939f52f71eebd9d36e60f5c1a456cd2e5"]]
+#: src/views/widgets/ShortcutsDialog.qml:450
+msgid "Toggle Full Screen"
+msgstr "Activer/ désactiver l’écran plein"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c0d4d3da50209deea4f5a25602daaf00a4639ebeef9d0d3304c15f435ed8bc47",
+# "contextual:805b04f117de9fdfb6459fbc2801b67ff41e1f6c411eac1b0caba899de90aa11"]]
+#: src/views/widgets/ShortcutsDialog.qml:178
+msgid "Toggle Private Browsing"
+msgstr "Activer/ désactiver le navigateur privé"
+
+#: src/views/browser/BrowserView.qml:1792
+msgid "Toggle sidebar"
+msgstr "Afficher / Masquer la barre latérale"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cef5a786a8681dc6a098f1fe4ab8a5a9ab9c40d747e88d89c1d1afc4f11e65e8",
+# "contextual:15f393c853deffcbd75c3c5d9abca1c8c7b97cc314771601dd8b38cd4457b45a"]]
+#: src/views/widgets/SettingsDialog.qml:621
+msgid "Tracking and Ads"
+msgstr "Suivi et publicités"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ef22c4cd569468ece585173ec0eea3db5b588c2dc6250a1f19d87dd178bfe175",
+# "contextual:a9dfc03ce7d59d983af5da2a7c14094ac5e0a1f9e5ba6be932132d7b196799f1"]]
+#: src/main.cpp:212
+msgid "URL to open"
+msgstr "URL à ouvrir"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["46ad3916f6a0979841df9c4ba6f5310d34434d95024912df97b2eba644d0a60d",
+# "contextual:ef4c207a928c539cf0f9afe611a822f2531d07a7cd18b06cbb80c4867a0f0e24"]]
+#: src/views/browser/ActionsMenu.qml:77
+msgid "Undo"
+msgstr "Annuler"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["911120395bd33399dc8af72836107c4f8b2bbef9da2cda68e5bba13efb969063",
+# "contextual:2864baff5297604cac25b3fc599c25dd4098d8aea5de1f465c82e03f23b660c5"]]
+#: src/views/history/HistoryView.qml:75 src/views/history/HistoryView.qml:97
+msgid "Unknown date"
+msgstr "Date inconnue"
+
+#: src/views/browser/ActionsMenu.qml:271
+msgid "Unmute"
+msgstr "Remettre le son"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1a66e36986c91f5b808b6fb02d9146d00f8535a2a66894d7db1bf1796766393a",
+# "contextual:79e2ce9b6e64f8a50d85c8eaeddf615862651271778737d324d952080fac679b"]]
+#: src/views/widgets/NavigationBar.qml:283
+msgid "Unmute Tab"
+msgstr "Démuter la tabulation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1a66e36986c91f5b808b6fb02d9146d00f8535a2a66894d7db1bf1796766393a",
+# "contextual:bb0014b7a4119a8500f996c5b0257bc4f6ef894b1184cf2bd0e0b8e4c9e01468"]]
+#: src/views/widgets/NavigationBar.qml:122
+#: src/views/widgets/NavigationBar.qml:209
+msgid "Unmute tab"
+msgstr "Démuter la tabulation"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["156948f98eaeefba2ad3b22832fef95f5c48f619dae1513baa4537453ad1c3a5",
+# "contextual:56b02ec6a616dfa73de387279a5e3997d582465e4c7374e97b0fb3f59ca9da5e"]]
+#: src/views/widgets/NavigationBar.qml:252
+msgid "Unpin"
+msgstr "Dépin"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["be02066e2d30f60990b3b70aea6c12ee5bb94a39bbd99d1a528b511840e44107",
+# "contextual:e251df64d23a1313c536b7a81f97bc099fe528e6c24a704723c3340b29317a79"]]
+#: src/views/widgets/SettingsDialog.qml:348
+msgid "Use the current page favicon to tint the browser header bar."
+msgstr ""
+"Utilisez le favicon de la page actuelle pour teinter la barre de titre du "
+"navigateur."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9f2f3d41b32eeda77d5a42d731fcbc0cec77afaf949e4a461417ba3dc57e4e57",
+# "contextual:4fcbdbaa4e4b914d51878bbaefd873d0430afe8153d5a7616b02013a60a68c68"]]
+#: src/views/widgets/SettingsDialog.qml:122
+msgid "User Agent"
+msgstr "Agent utilisateur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8517645f88520a8bfa112f740665e09de642fab7016fc6c6d360838332caf89f",
+# "contextual:4e9bd3027efa0577713f943d2b0ade7418333563c8e90a0376c3099dbe523369"]]
+#: src/views/widgets/SettingsDialog.qml:1143
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ae686ca2d3ced5a4a72202e39b821cd90dadcf67ef31853f378ae87556d57b14",
+# "contextual:2ea32f6fbae85e95b181816d56cb9728cfd3c63900a820751d03e5079d8abcf2"]]
+#: src/views/browser/BrowserView.qml:459
+msgid "Valid from: %1"
+msgstr "Valide à partir du : %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f554be7536462bd27d9e3c3f287bdff62d68f1ff65a1d2527cf958eaf9a6fcf7",
+# "contextual:b15daad71bd4fcfe2755cbab7925f8c3c1a677a5307be44715a6dfeabec2ba15"]]
+#: src/views/browser/BrowserView.qml:466
+msgid "Valid until: %1"
+msgstr "Valide jusqu'au : %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f67b473c6baa26affced2630f15710c5daf9850966d344269b7114b96f3419d8",
+# "contextual:5d0b3d342115f8aa5c1f69500500663624b94dfcee9ea7c5a814dd484e9ae4de"]]
+#: src/views/widgets/ShortcutsDialog.qml:306
+msgid "View Page Source"
+msgstr "Afficher l’origine de la page"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6654cc5402edad10bf186e086dfd8ffaba79dd511bc853c69af3413c8b0a94e0",
+# "contextual:14f019ff52eb523e1bb50ad2f0d9422f16ba9007710c492fd7c7f8af2fde116b"]]
+#: src/views/widgets/SettingsDialog.qml:272
+msgid "WebGL"
+msgstr "WebGL"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b9d51a07fbf7e42ed499f1b5901e5fddc9e0fb9cf0eb7145c735f4554882cfdb",
+# "contextual:bfcc0fd13ef1d4096570cc83af87fa37b16302832a6cbba1e0174527a043abd5"]]
+#: src/views/widgets/SettingsDialog.qml:871
+msgid "WebRTC IP Protection"
+msgstr "Protection IP WebRTC"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8d0c66aaf2918441a30e738b0fddc32a95795ab7d57c05d9b56ecf6040df5519",
+# "contextual:78207ecdb7306ed0e7d055faac26d5f701857d96a54fd8a7ff4f87b926a07f93"]]
+#: src/views/widgets/SettingsDialog.qml:483
+msgid ""
+"Widevine CDM version %1 is installed and active. DRM-protected content is "
+"available."
+msgstr ""
+"La version %1 du CDM Widevine est installée et activée. Le contenu protégé "
+"par DRM est disponible."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["66f721ab1cb1bff482820fd6faaf5549dec5ca3732a8b68ceee8b3eae9647d45",
+# "contextual:3a1716d0ab6902d3892122b321ce538101036bb93d7009cb2e2b67f7eb966a13"]]
+#: src/views/widgets/SettingsDialog.qml:485
+msgid ""
+"Widevine CDM version %1 is installed. Enable to allow DRM-protected content."
+msgstr ""
+"La version %1 du CDM Widevine est installée. Activer cette option pour "
+"permettre la lecture de contenu protégé par DRM."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3e688e2d91ad999aec6d2d8a199b901bdf85a57634f9bd9c08fc4364e1786fbe",
+# "contextual:e05bfd330263bb827cc12d42e99e7ee0027a98d4eb143e12b8a4d1b20704cf95"]]
+#: src/views/widgets/SettingsDialog.qml:481
+msgid "Widevine DRM"
+msgstr "DRM Management"
+
+#: src/views/AppView.qml:286
+msgid "Your downloads will be listed in here."
+msgstr "Vos téléchargements seront listés ici."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["07bf27587099a7fb6812c59cb9d2fc0fa0448a2bc24bde2538a874798a140ec6",
+# "contextual:aaabd9b87aa4bcf29880c9661ac4720e4e55b21a8f9ad320f39fcca56affba95"]]
+#: src/views/widgets/ShortcutsDialog.qml:399
+msgid "Zoom In"
+msgstr "Agrandir l’écran"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["21e7820302a91c429e7e4ab79815f05e6d58f77df4e64180e0c9efc2e994cb92",
+# "contextual:ba05460a3001816945c4bff3ed2b954745952b0aa08707a9033867179c4ffd79"]]
+#: src/views/widgets/ShortcutsDialog.qml:416
+msgid "Zoom Out"
+msgstr "Réduire l’écran"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d5b7f78a77e704ed2d3ec3780a2cc255c3f8cf182a784d8b03a61033638941fd",
+# "contextual:3a1716d0ab6902d3892122b321ce538101036bb93d7009cb2e2b67f7eb966a13"]]
+#: src/views/widgets/SettingsDialog.qml:483
+#: src/views/widgets/SettingsDialog.qml:485
+msgid "unknown"
+msgstr "inconnu"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["58888b99b892cc1ef327952f9c2e2abd23ecc69af7d0173ae6599a34d6b11c91",
+# "contextual:508de4d03826b3da340b6e583cbf25192176849f39499822f36ef9906d1c702b"]]
+#: src/main.cpp:167
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Créé par Nitrux | Construit avec MauiKit"
+
+#, kde-format
+#~ msgid "Accept"
+#~ msgstr "Accepter"
+
+#, kde-format
+#~ msgid "Download Finished"
+#~ msgstr "Téléchargement terminé"
+
+#, kde-format
+#~ msgid "File has been saved."
+#~ msgstr "Le fichier a été enregistré."
+
+#, kde-format
+#~ msgid "Continue"
+#~ msgstr "Continuer"
+
+#, kde-format
+#~ msgid "Translate"
+#~ msgstr "Traduire"
+
+#, kde-format
+#~ msgid "Copy Text"
+#~ msgstr "Copier du texte"
+
+#, kde-format
+#~ msgid "Open Video"
+#~ msgstr "Ouvrir une vidéo"
+
+#, kde-format
+#~ msgid "Open Audio"
+#~ msgstr "Ouvrir un fichier audio"
+
+#, kde-format
+#~ msgid "Error"
+#~ msgstr "Erreur"
+
+#, kde-format
+#~ msgid "Search on page."
+#~ msgstr "Rechercher sur la page"
+
+#, kde-format
+#~ msgid "Share"
+#~ msgstr "Partager"
+
+#, kde-format
+#~ msgid "Incognito Tab"
+#~ msgstr "Onglet privé"
+
+#, kde-format
+#~ msgid "Configure the app basic navigation features."
+#~ msgstr ""
+#~ "Configurer les fonctionnalités basiques de navigation de l'application."
+
+#, kde-format
+#~ msgid "Open previous tabs."
+#~ msgstr "Ouvrir les onglets précédents."
+
+#, kde-format
+#~ msgid "Switch to Tab"
+#~ msgstr "Passer à l'onglet "
+
+#, kde-format
+#~ msgid "When opening a new link jump to the new tab."
+#~ msgstr "Lors de l'ouverture d'un nouveau lien, passer au prochain onglet."
+
+#, kde-format
+#~ msgid "Auto Load Images"
+#~ msgstr "Charger automatiquement les images"
+
+#, kde-format
+#~ msgid "Automatically loads images on web pages."
+#~ msgstr "Charge automatiquement les images des pages Internet."
+
+#, kde-format
+#~ msgid "Hyperlink Auditing"
+#~ msgstr "Vérification des liens hypertextes"
+
+#, kde-format
+#~ msgid "Enables support for the ping attribute for hyperlinks."
+#~ msgstr ""
+#~ "Active la prise en charge de l'attribut « ping » pour les liens hypertextes."
+
+#, kde-format
+#~ msgid "Configure global preferences."
+#~ msgstr "Configurer les préférences globales."
+
+#, kde-format
+#~ msgid "Configure the browser plugins and features."
+#~ msgstr "Configurer les modules externes et les fonctionnalités du navigateur."
+
+#, kde-format
+#~ msgid "Page to load initially and default."
+#~ msgstr "Page à chargement initialement et par défaut"
+
+#, kde-format
+#~ msgid "Engine to be use for default searching content."
+#~ msgstr "Moteur à utiliser pour la recherche par défaut de contenu."
+
+#, kde-format
+#~ msgid "Downloads Path"
+#~ msgstr "Emplacement des téléchargements"
+
+#, kde-format
+#~ msgid "Pick a path where files will be saved."
+#~ msgstr "Sélectionner un emplacement où seront enregistrés les fichiers."
+
+#, kde-format
+#~ msgid "Download files without asking."
+#~ msgstr "Télécharger des fichiers automatiquement."
+
+#, kde-format
+#~ msgid "Accelerated 2D Canvas"
+#~ msgstr "Canevas 2D accéléré"
+
+#, kde-format
+#~ msgid ""
+#~ "Specifies whether the HTML 5 2D canvas should be an OpenGL framebuffer. This"
+#~ " makes many painting operations faster, but slows down pixel access."
+#~ msgstr ""
+#~ "Spécifie si le canevas 2D « HTML5 » doit être un framebuffer « OpenGL ». "
+#~ "Cela permet d'accélérer de nombreuses opérations de dessins mais ralentit "
+#~ "l'accès aux pixels."
+
+#, kde-format
+#~ msgid ""
+#~ "PDF documents will be opened in the internal PDF viewer instead of being "
+#~ "downloaded."
+#~ msgstr ""
+#~ "Les documents PDF seront ouverts avec l'afficheur interne PDF, plutôt que "
+#~ "d'être téléchargés."
+
+#, kde-format
+#~ msgid "Plugins Enabled"
+#~ msgstr "Modules externes activés"
+
+#, kde-format
+#~ msgid "Enables support for Pepper plugins, such as the Flash player."
+#~ msgstr ""
+#~ "Autorise la prise en charge de modules externes « Pepper », tels que le "
+#~ "lecteur « Flash »."
+
+#, kde-format
+#~ msgid "Configure JavaScript behaviour."
+#~ msgstr "Configurer le comportement de JavaScript."
+
+#, kde-format
+#~ msgid "Javascript Enabled"
+#~ msgstr "JavaScript activé"
+
+#, kde-format
+#~ msgid "Enables the running of JavaScript programs."
+#~ msgstr "Active l'exécution de programmes JavaScript."
+
+#, kde-format
+#~ msgid "Javascript Can Access Clipboard"
+#~ msgstr "Javascript peut avoir accès au presse-papier."
+
+#, kde-format
+#~ msgid "Allows JavaScript programs to read from or write to the clipboard."
+#~ msgstr ""
+#~ "Autorise les programmes JavaScript à lire ou à écrire dans le presse-papier."
+
+#, kde-format
+#~ msgid "Javascript Can Paste"
+#~ msgstr "Javascript peut faire des coller"
+
+#, kde-format
+#~ msgid "Enables JavaScript execCommand(paste)."
+#~ msgstr "Autorise la fonction « execCommand(paste) » de JavaScript."
+
+#, kde-format
+#~ msgid "Allow Window Activation From JavaScript"
+#~ msgstr "Autoriser l'activation de fenêtres à partir de JavaScript."
+
+#, kde-format
+#~ msgid "Allows the window.focus() method in JavaScript."
+#~ msgstr "Autorise la méthode « window.focus() » dans JavaScript."
+
+#, kde-format
+#~ msgid "Security & Privacy"
+#~ msgstr "Sécurité et confidentialité"
+
+#, kde-format
+#~ msgid ""
+#~ "Configure the look and feel of the editor. The settings are applied globally"
+#~ msgstr ""
+#~ "Configurer l'apparence et le comportement de l'éditeur. Les paramètres sont "
+#~ "appliqué globalement."
+
+#, kde-format
+#~ msgid "Allow Geolocation On Insecure Origins"
+#~ msgstr "Autoriser la géo-localisation pour des sources non sûres"
+
+#, kde-format
+#~ msgid ""
+#~ "Only secure origins such as HTTPS have been able to request Geolocation "
+#~ "features."
+#~ msgstr ""
+#~ "Seules les sources sûres telles que HTTPS sont autorisées à faire des "
+#~ "demandes de géo-localisation."
+
+#, kde-format
+#~ msgid "Allow Running Insecure Content"
+#~ msgstr "Autoriser l'exécution de contenu non sûr."
+
+#, kde-format
+#~ msgid ""
+#~ "By default, HTTPS pages cannot run JavaScript, CSS, plugins or web-sockets "
+#~ "from HTTP URLs."
+#~ msgstr ""
+#~ "Par défaut, les pages HTTPS ne peuvent exécuter du JavaScript, du CSS, des "
+#~ "modules externes ou des sockets Internet à partir d'URL HTTPS."
+
+#, kde-format
+#~ msgid "DNS Prefetch Enabled"
+#~ msgstr "Pré recherche DNS activé"
+
+#, kde-format
+#~ msgid ""
+#~ "Enables speculative prefetching of DNS records for HTML links before they "
+#~ "are activated."
+#~ msgstr ""
+#~ "Autorise le préchargement spéculatif d'enregistrements DNS pour des liens "
+#~ "HTML avant leurs activations."
+
+#, kde-format
+#~ msgid "Local Content Can Access File Urls"
+#~ msgstr "Le contenu local peut avoir accès à des URL de fichiers."
+
+#, kde-format
+#~ msgid "Allows locally loaded documents to access other local URLs."
+#~ msgstr ""
+#~ "Autorise les documents chargés localement à avoir accès à d'autres URL "
+#~ "locales."
+
+#, kde-format
+#~ msgid "Local Content Can Access Remote Urls"
+#~ msgstr "Le contenu local peut avoir accès à des URL distantes."
+
+#, kde-format
+#~ msgid "Allows locally loaded documents to access remote URLs."
+#~ msgstr ""
+#~ "Autorise les documents chargés localement à avoir accès à des URL distantes."
+
+#, kde-format
+#~ msgid "Enables support for the HTML 5 local storage feature."
+#~ msgstr ""
+#~ "Active la prise en charge de la fonctionnalité de stockage local de HTML5."
+
+#, kde-format
+#~ msgid "WebRTC Public Interfaces Only"
+#~ msgstr "Uniquement les interfaces publiques WebRTC"
+
+#, kde-format
+#~ msgid ""
+#~ "Limits WebRTC to public IP addresses only. When disabled WebRTC may also use"
+#~ " local network IP addresses, but remote hosts can also see your local "
+#~ "network IP address."
+#~ msgstr ""
+#~ "Limite WebRTC aux seules adresses IP publiques. Lorsqu'il est désactivé, "
+#~ "WebRTC peut également utiliser les adresses IP du réseau local, mais les "
+#~ "hôtes distants peuvent également voir votre adresse IP du réseau local."
 
 #~ msgid "© 2020-%1 Maui Development Team"
 #~ msgstr "© 2020 - %1 L'équipe de développement de Maui"

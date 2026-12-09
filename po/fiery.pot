@@ -1,0 +1,1323 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-fiery package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-fiery\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-fiery/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/views/browser/Browser.qml:329
+msgid "%1 is now fullscreen • Press Esc to exit"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2097
+msgid "About"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:639
+msgid "Ad Blocker"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:233
+msgid "Ad blocker, tracking, and data options."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Ad-Blocker Detection Bypass"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1050
+msgid "Add"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:794
+msgid "Add Cookie Exception"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1045
+#: src/views/widgets/SettingsDialog.qml:1079
+msgid "Add Credentials"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:757
+msgid "Add Site"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1046
+msgid "Add a credential manually when a site does not save it automatically."
+msgstr ""
+
+#: src/views/browser/Browser.qml:476
+msgid "Alert"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:463
+msgid "Allow JavaScript to open new browser windows."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:449
+msgid "Allow JavaScript to read from and write to the clipboard."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:553
+msgid "Allow this site to access your location."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:554
+msgid "Allow this site to read and write the clipboard."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:552
+msgid "Allow this site to send notifications."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:555
+msgid "Allow this site to use fonts installed on this device."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:287
+msgid "Allow web pages to request fullscreen mode."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:567
+msgid "Allow websites to access your camera."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:553
+msgid "Allow websites to access your microphone."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:595
+msgid "Allow websites to capture and hide the cursor (used in browser games)."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:581
+msgid "Allow websites to record your screen or desktop audio."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:539
+msgid "Allow websites to request your geographic location."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:525
+msgid "Allow websites to send desktop notifications."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:900
+msgid "Allow websites to store data locally in the browser."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:343
+msgid "Appearance"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:141
+msgid "Auto Save"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:401
+msgid ""
+"Automatically discard background tabs to free memory. The tab reloads when "
+"you switch back to it."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Automatically focus a tab when it is opened."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:724
+msgid "Automatically remove cookie consent popups and GDPR banners."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:696
+msgid ""
+"Automatically remove newsletter, subscription, and ad-blocker-detection "
+"overlays."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:829
+msgid ""
+"Automatically upgrade all HTTP requests to HTTPS. Pages that do not support "
+"HTTPS will fail to load."
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:45
+#: src/views/widgets/ShortcutsDialog.qml:255
+msgid "Back"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:681
+msgid "Block AMP Links"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:381
+msgid "Block Autoplay"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:737
+msgid "Block Third-Party Cookies"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:640
+msgid ""
+"Block requests to known ad and tracker domains, and skip video ads. Changes "
+"take effect after reload."
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:331
+msgid "Bookmark Page"
+msgstr ""
+
+#: src/views/home/HomeView.qml:31
+msgid "Bookmarked pages will appear here."
+msgstr ""
+
+#: src/views/AppView.qml:79 src/views/browser/BrowserView.qml:2043
+msgid "Bookmarks"
+msgstr ""
+
+#: src/main.cpp:165
+msgid "Browse and organize the web."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:918
+msgid "Browsing History"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:566
+msgid "Camera"
+msgstr ""
+
+#: src/main.qml:287
+msgid "Cancel"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:416
+msgid "Certificate warning: %1"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:183
+msgid "Change"
+msgstr ""
+
+#: src/views/AppView.qml:147 src/views/browser/BrowserView.qml:664
+#: src/views/widgets/SettingsDialog.qml:923
+#: src/views/widgets/SettingsDialog.qml:936
+#: src/views/widgets/SettingsDialog.qml:949
+#: src/views/widgets/SettingsDialog.qml:995
+#: src/views/widgets/SettingsDialog.qml:1005
+msgid "Clear"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1003
+msgid "Clear All Passwords?"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:914
+msgid "Clear Browsing Data"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:986
+msgid "Clear Passwords"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:957
+msgid "Clear Session on Exit"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:661
+msgid "Clear Site Data"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:919
+msgid "Clear all visited URLs and page titles."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:932
+msgid "Clear cached images and files."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:490
+msgid "Clear cookies and site data"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:662
+msgid "Clear cookies and site data for %1?"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:945
+msgid "Clear cookies stored by websites."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:554
+msgid "Clipboard"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:448
+msgid "Clipboard Access"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:291
+msgid "Close"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2012
+msgid "Close Left Split"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2012
+msgid "Close Right Split"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:74
+msgid "Close Tab"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:207
+msgid "Configure browser features and media behaviour."
+msgstr ""
+
+#: src/views/browser/Browser.qml:478
+msgid "Confirmation"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:220
+msgid "Control which features websites are allowed to use."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:723
+msgid "Cookie Banner Blocker"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:752
+msgid "Cookie Exceptions"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:944
+msgid "Cookies and Site Data"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:126
+msgid "Copy"
+msgstr ""
+
+#: src/views/AppView.qml:251
+msgid "Copy Download URL"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:240
+msgid "Copy Image"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:140
+msgid "Copy Link"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:93
+msgid "Cut"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:885
+msgid "DNS Prefetch"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:842
+msgid "DNS over HTTPS"
+msgstr ""
+
+#: src/views/browser/Browser.qml:1155
+msgid "DRM Content"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:477
+msgid "DRM Management"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:314
+msgid "Dark Mode"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:128
+msgid "Default"
+msgstr ""
+
+#: src/views/AppView.qml:268
+msgid "Delete"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1234
+#: src/views/browser/BrowserView.qml:1446
+#: src/views/widgets/NavigationBar.qml:240
+msgid "Detach"
+msgstr ""
+
+#: src/main.cpp:170 src/main.cpp:171
+msgid "Developer"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1032
+msgid ""
+"Display the password actions, password field, and username in the list."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:625
+msgid "Do Not Track"
+msgstr ""
+
+#: src/main.qml:353
+msgid "Do you want to download and save this file?"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:857
+msgid "DoH Resolver URL"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1122
+msgid "Domain"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:142
+msgid "Download files without asking each time."
+msgstr ""
+
+#: src/views/AppView.qml:95 src/views/AppView.qml:285
+#: src/views/browser/BrowserView.qml:2055
+#: src/views/widgets/SettingsDialog.qml:137
+#: src/views/widgets/SettingsDialog.qml:164
+#: src/views/widgets/ShortcutsDialog.qml:348
+msgid "Downloads"
+msgstr ""
+
+#: src/views/browser/WidevinePrompt.qml:37
+msgid ""
+"Downloads the Widevine CDM (~8 MB).\n"
+"\n"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1258
+msgid "Edit"
+msgstr ""
+
+#: src/views/browser/WidevinePrompt.qml:35
+msgid "Enable DRM Playback"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:434
+msgid "Enable JavaScript"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:273
+msgid "Enable hardware-accelerated 3D graphics."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:486
+msgid ""
+"Enable playback of DRM-protected content (Netflix, etc.). Downloads the "
+"Widevine CDM from Google on first use."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:843
+msgid ""
+"Encrypt DNS lookups to prevent snooping and tampering. Takes effect after "
+"restart."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:110
+msgid "Engine used when entering a plain query."
+msgstr ""
+
+#: src/views/browser/Browser.qml:1600 src/views/browser/BrowserView.qml:1212
+#: src/views/browser/BrowserView.qml:1428
+msgid "Enter a new URL or open a recent site."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1151
+msgid "Enter the login name or email address."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1172
+msgid "Enter the password to save"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1130
+msgid "Enter the site domain."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:300
+msgid "Error Pages"
+msgstr ""
+
+#: src/views/browser/Browser.qml:294
+msgid "Exit Full Screen"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2028
+msgid "Exit Private Browsing"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:334
+msgid "Exit fullscreen"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:206
+#: src/views/widgets/SettingsDialog.qml:264
+msgid "Features"
+msgstr ""
+
+#: src/main.cpp:163
+msgid "Fiery"
+msgstr ""
+
+#: src/views/browser/Browser.qml:1433
+msgid "Fill"
+msgstr ""
+
+#: src/views/browser/Browser.qml:262
+msgid "Fill credentials for %1?"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1182
+msgid "Filter saved credentials by domain."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2071
+#: src/views/widgets/ShortcutsDialog.qml:289
+msgid "Find In Page"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:958
+msgid "Forget the current session when the app closes."
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:54
+#: src/views/widgets/ShortcutsDialog.qml:272
+msgid "Forward"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:334
+#: src/views/widgets/SettingsDialog.qml:286
+msgid "Fullscreen"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:64
+msgid "General"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:667
+msgid "Global Privacy Control"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:520
+msgid "Global Site Permissions"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:858
+msgid ""
+"HTTPS endpoint for the DNS resolver. Leave blank for Cloudflare (default)."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:828
+msgid "HTTPS-Only Mode"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:221
+msgid "Hard Reload"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1282
+msgid "Hide"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:353
+msgid "Hide controls"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2049
+#: src/views/widgets/ShortcutsDialog.qml:365
+msgid "History"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:749
+msgid "Home"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:96
+msgid "Home Page"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:416
+msgid "How long a tab must be inactive before it is put to sleep."
+msgstr ""
+
+#: src/views/browser/WidevinePrompt.qml:53
+msgid "Install"
+msgstr ""
+
+#: src/views/browser/WidevinePrompt.qml:65
+msgid "Installed. Restart Fiery to enable DRM."
+msgstr ""
+
+#: src/views/AppView.qml:368
+msgid "Interrupted"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:452
+msgid "Issuer: %1"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:430
+msgid "JavaScript"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:144
+msgid "Jump to Tab"
+msgstr ""
+
+#: src/views/browser/Browser.qml:482
+msgid "Leave This Page?"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:872
+msgid ""
+"Limit WebRTC to public IP addresses only, preventing local network IP leaks."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:899
+msgid "Local Storage"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:555
+msgid "Local fonts"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:553
+#: src/views/widgets/SettingsDialog.qml:538
+msgid "Location"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:320
+msgid "Loop"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:246
+msgid "Manage saved login credentials."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:362
+msgid "Media Behavior"
+msgstr ""
+
+#: src/views/browser/Browser.qml:484
+msgid "Message"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:552
+msgid "Microphone"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:263
+msgid "Move Left"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:273
+msgid "Move Right"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:272
+msgid "Mute"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:283
+msgid "Mute Tab"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:122
+#: src/views/widgets/NavigationBar.qml:209
+msgid "Mute tab"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:197
+msgid "Navigation"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:57
+msgid "New Tab"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:161
+msgid "New Window"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1395
+#: src/views/browser/BrowserView.qml:1607
+msgid "New tab"
+msgstr ""
+
+#: src/views/history/HistoryView.qml:34 src/views/history/HistoryView.qml:43
+msgid "Newest first"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1824
+msgid "Next"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:109
+msgid "Next Tab"
+msgstr ""
+
+#: src/views/home/HomeView.qml:30
+msgid "No Bookmarks"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:417
+msgid "No certificate information is available."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1196
+msgid "No saved passwords"
+msgstr ""
+
+#: src/main.qml:304 src/views/browser/Browser.qml:1448
+msgid "Not Now"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:552
+#: src/views/widgets/SettingsDialog.qml:524
+msgid "Notifications"
+msgstr ""
+
+#: src/views/history/HistoryView.qml:34 src/views/history/HistoryView.qml:52
+msgid "Oldest first"
+msgstr ""
+
+#: src/controllers/fierywebprofile.cpp:123 src/views/AppView.qml:219
+#: src/views/home/HomeView.qml:82
+msgid "Open"
+msgstr ""
+
+#: src/views/AppView.qml:162
+msgid "Open Downloaded File?"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:248
+msgid "Open Image"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:151
+msgid "Open Link"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:162
+msgid "Open Link in New Tab"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:184
+msgid "Open Link in New Window"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:173
+msgid "Open Link in Split View"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:40
+msgid "Open Navigation"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:462
+msgid "Open New Windows"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:367
+msgid "Open PDF documents in the browser instead of downloading."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:69
+msgid "Open previous tabs on launch."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:123
+msgid "Override the browser identity string sent to websites."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:366
+msgid "PDF Viewer"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:324
+msgid "Page"
+msgstr ""
+
+#: src/views/browser/Browser.qml:330
+msgid "Page is now fullscreen • Press Esc to exit"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:97
+msgid "Page loaded on startup and for new tabs."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1164
+msgid "Password"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1027
+msgid "Password Management"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:245
+msgid "Passwords"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:981
+msgid "Passwords and Autofill"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1197
+msgid "Passwords are offered for saving when you sign in to a site."
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:101
+msgid "Paste"
+msgstr ""
+
+#: src/views/AppView.qml:228 src/views/browser/ActionsMenu.qml:261
+msgid "Pause"
+msgstr ""
+
+#: src/views/AppView.qml:370
+msgid "Paused"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:991
+msgid "Permanently delete all stored credentials."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:219
+#: src/views/widgets/SettingsDialog.qml:516
+msgid "Permissions"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:544
+msgid ""
+"Permissions for this site.\n"
+"%1"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1245
+#: src/views/browser/BrowserView.qml:1457
+#: src/views/widgets/NavigationBar.qml:252
+msgid "Pin"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:260
+msgid "Play"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:594
+msgid "Pointer Lock"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:886
+msgid "Pre-resolve DNS for links on the page to speed up navigation."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:738
+msgid ""
+"Prevent sites from setting cookies on behalf of domains other than the one "
+"you are visiting. Breaks some login flows on sites that delegate "
+"authentication to a third party."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1813
+msgid "Previous"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:126
+msgid "Previous Tab"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:232
+#: src/views/widgets/SettingsDialog.qml:617
+msgid "Privacy and Security"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2028
+msgid "Private Browsing"
+msgstr ""
+
+#: src/views/browser/Browser.qml:480
+msgid "Prompt"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2063
+msgid "Reader View"
+msgstr ""
+
+#: src/views/AppView.qml:87
+msgid "Recent"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:682
+msgid ""
+"Redirect Google AMP pages to the original publisher URL, preventing Google "
+"from tracking your reading habits."
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:85
+msgid "Redo"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:63
+msgid "Reload"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1994
+#: src/views/widgets/ShortcutsDialog.qml:204
+msgid "Reload Page"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1293
+msgid "Remove"
+msgstr ""
+
+#: src/views/home/HomeView.qml:90
+msgid "Remove Bookmark"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:990
+msgid "Remove Saved Credentials"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:654
+msgid ""
+"Remove UTM, fbclid, gclid, and other tracking tokens from URLs before the "
+"request is sent."
+msgstr ""
+
+#: src/views/AppView.qml:261
+msgid "Remove from Downloads"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:91
+msgid "Reopen Closed Tab"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:382
+msgid "Require a user gesture before media starts playing."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:51
+msgid "Reset"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:46
+msgid "Reset Downloads Folder"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:433
+msgid "Reset Zoom"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:47
+msgid ""
+"Reset the downloads folder back to the default location?\n"
+"%1"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:68
+msgid "Restore Session"
+msgstr ""
+
+#: src/views/AppView.qml:228
+msgid "Resume"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:414
+msgid "Retrieving certificate information…"
+msgstr ""
+
+#: src/views/AppView.qml:242
+msgid "Retry"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:435
+msgid "Run JavaScript on web pages. Disabling this will break most sites."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:480
+msgid "SHA-256 fingerprint: %1"
+msgstr ""
+
+#: src/main.qml:279 src/main.qml:297 src/views/widgets/SettingsDialog.qml:1084
+#: src/views/widgets/SettingsDialog.qml:1258
+msgid "Save"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:232
+msgid "Save Image"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:382
+msgid "Save Page"
+msgstr ""
+
+#: src/main.qml:315
+msgid "Save Password?"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:224
+msgid "Save Video"
+msgstr ""
+
+#: src/main.qml:316
+msgid "Save credentials for %1?"
+msgstr ""
+
+#: src/views/browser/Browser.qml:261
+msgid "Saved Password"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:580
+msgid "Screen Capture"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:328
+msgid "Scroll Bars"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1181
+msgid "Search"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:109
+msgid "Search Engine"
+msgstr ""
+
+#: src/views/home/HomeView.qml:20
+msgid "Search bookmarks"
+msgstr ""
+
+#: src/views/AppView.qml:134
+msgid "Search downloads"
+msgstr ""
+
+#: src/views/history/HistoryView.qml:21
+msgid "Search history"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1138
+msgid "Search on default search engine"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:305 src/views/browser/BrowserView.qml:334
+#: src/views/browser/BrowserView.qml:1035
+msgid "Search or enter URL"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:824
+msgid "Security"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:114
+msgid "Select all"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:626
+msgid ""
+"Send a DNT header asking sites not to track you. Compliance is voluntary."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:668
+msgid ""
+"Send a Sec-GPC header asking sites not to sell or share your data. Legally "
+"binding in some jurisdictions."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:473
+msgid "Serial number: %1"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2091
+msgid "Settings"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2080
+#: src/views/widgets/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1282
+msgid "Show"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1031
+msgid "Show Password Details"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:354
+msgid "Show controls"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:329
+msgid "Show scroll bars on web pages."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1352
+#: src/views/browser/BrowserView.qml:1564
+#: src/views/browser/BrowserView.qml:1979
+msgid "Show tabs"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:301
+msgid ""
+"Show the browser's built-in error page when a site fails to load due to a "
+"network error."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:315
+msgid ""
+"Signal a dark color scheme preference to web pages. Sites that support dark "
+"mode will switch automatically."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:268
+msgid "Site Behavior"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:931
+msgid "Site Cache"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:543
+msgid "Site Settings"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:367
+msgid "Site controls"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:503
+msgid "Site settings"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:753
+msgid ""
+"Sites listed here may set third-party cookies even when blocking is enabled."
+" Enter the domain only (e.g. accounts.google.com)."
+msgstr ""
+
+#: src/views/history/HistoryView.qml:39
+msgid "Sort history: %1"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:291
+msgid "Speed"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:2013
+msgid "Split View"
+msgstr ""
+
+#: src/views/browser/Browser.qml:1599 src/views/browser/BrowserView.qml:1211
+#: src/views/browser/BrowserView.qml:1427
+msgid "Start Browsing"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:239
+msgid "Stop Loading"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:653
+msgid "Strip Tracking Parameters"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:445
+msgid "Subject: %1"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Subscribe and Ad-Block Popup Blocker"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid ""
+"Suppress \"please disable your ad blocker\" walls by spoofing ad-presence "
+"signals and removing detection overlays."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Switch to New Tab"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:396
+msgid "Tab Behavior"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:400
+msgid "Tab Discard"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Tab Sleep (minutes)"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:89
+msgid "Tab is sleeping"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:33
+msgid "Tabs"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1144
+msgid "The login name or email address."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1165
+msgid "The password to store for this site."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1123
+msgid "The site where the credential is used."
+msgstr ""
+
+#: src/views/AppView.qml:171
+msgid ""
+"This file may be executable. Opening it could run code on your system. Are "
+"you sure you want to open it?"
+msgstr ""
+
+#: src/views/browser/Browser.qml:1156
+msgid "This page requires Widevine DRM. Enable it in Settings → Features."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1012
+msgid ""
+"This will permanently delete all saved credentials. This cannot be undone."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:347
+msgid "Tint Header Bar"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:450
+msgid "Toggle Full Screen"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:178
+msgid "Toggle Private Browsing"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:1792
+msgid "Toggle sidebar"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:621
+msgid "Tracking and Ads"
+msgstr ""
+
+#: src/main.cpp:212
+msgid "URL to open"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:77
+msgid "Undo"
+msgstr ""
+
+#: src/views/history/HistoryView.qml:75 src/views/history/HistoryView.qml:97
+msgid "Unknown date"
+msgstr ""
+
+#: src/views/browser/ActionsMenu.qml:271
+msgid "Unmute"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:283
+msgid "Unmute Tab"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:122
+#: src/views/widgets/NavigationBar.qml:209
+msgid "Unmute tab"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:252
+msgid "Unpin"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:348
+msgid "Use the current page favicon to tint the browser header bar."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:122
+msgid "User Agent"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:1143
+msgid "Username"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:459
+msgid "Valid from: %1"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:466
+msgid "Valid until: %1"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:306
+msgid "View Page Source"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:272
+msgid "WebGL"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:871
+msgid "WebRTC IP Protection"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:483
+msgid ""
+"Widevine CDM version %1 is installed and active. DRM-protected content is "
+"available."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:485
+msgid ""
+"Widevine CDM version %1 is installed. Enable to allow DRM-protected content."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:481
+msgid "Widevine DRM"
+msgstr ""
+
+#: src/views/AppView.qml:286
+msgid "Your downloads will be listed in here."
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:399
+msgid "Zoom In"
+msgstr ""
+
+#: src/views/widgets/ShortcutsDialog.qml:416
+msgid "Zoom Out"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:483
+#: src/views/widgets/SettingsDialog.qml:485
+msgid "unknown"
+msgstr ""
+
+#: src/main.cpp:167
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""
