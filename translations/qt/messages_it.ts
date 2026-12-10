@@ -5,55 +5,55 @@
         <message>
             <source>Cancelled.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4f838477627bd1a1140ba5c64c432c861580357adcbbba94636f140f11601321", "contextual:1b60d765dd0a73bb0aa3ed50a4ec9805b3c9eeb0112020e6a2ae2a14da04f51f"]]</translatorcomment>
+TolkTolk records: [["4f838477627bd1a1140ba5c64c432c861580357adcbbba94636f140f11601321", "contextual:d07fd1633a5a36aa87219a996ebe8572ac1786aa18daaa29da3f507e9f4df4bb"]]</translatorcomment>
             <translation>Annullato.</translation>
         </message>
         <message>
             <source>Downloading Widevine CDM…</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c3904866ef44f55bffcdb42e33fc79b4e87198ca701c5c977bb5a89981538f1a", "contextual:781dc3bfec8d85afa448800ccb08446a83c616e7a8db4fdb7092f93cba6059d0"]]</translatorcomment>
-            <translation>Scaricando Widevine CDM…</translation>
+TolkTolk records: [["232c3f8c0625ec919a6e1036d958069e98d2d4d80a05965bdfd664176639492c", "contextual:cfbbf1de040db1063c0b28bf4c8db532ad7e37770543e888550b88b84afadf52"]]</translatorcomment>
+            <translation>Caricando Widevine CDM…</translation>
         </message>
         <message>
             <source>Download failed (HTTP %1).</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["58e2631aba109d7810d74364cbacd0e88f17378d9b08037aa6e4b16075d390b8", "contextual:e281b3feb49573180f03f17d605842b45d638905120c3b0ab8e2aa3be5415e82"]]</translatorcomment>
-            <translation>Scarica fallita (HTTP %1).</translation>
+TolkTolk records: [["ea0e8eeded127dda7ec3d2647c629dae62c4588d53068c02619c4bf57d653c73", "contextual:16fefb46382dc8116c01d0d7793477f477fdd974b47628ac21e300721e505f29"]]</translatorcomment>
+            <translation>Download non riuscito (HTTP %1).</translation>
         </message>
         <message>
             <source>Download produced an empty file.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d651539d240614d9ad3c41e9eeef4724e5d821e234b8c802231f8ce37212490d", "contextual:343f20760ed31f5962d31132f0248f529958723eb4044e15049d26ece344892a"]]</translatorcomment>
-            <translation>La scarica ha prodotto un file vuoto.</translation>
+TolkTolk records: [["bac287e66ebcb443f2dfd4ba8e3146d6886d49c0060f5889e5ad646f61a3ecf6", "contextual:dc8258351a72f323c69b06d0370e7f514ddf13ab6cade187b6acc3a98436de8a"]]</translatorcomment>
+            <translation>Il download ha prodotto un file vuoto.</translation>
         </message>
         <message>
             <source>Cannot write temp file: %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8647a151ea01f3bbfe3422012f9be792296493fad3e0d21120a85ebe8f2429cd", "contextual:18bc07625facbceba6e9d45a43ad8c1c2764e607191dc22f7de0143132c40f5d"]]</translatorcomment>
-            <translation>Impossibile scrivere nel file temporaneo: %1</translation>
+TolkTolk records: [["b6c61c01ac1c6f7ce55f2981dff24947d78814351f373cf5917b0e9c9deed657", "contextual:0727055c6dcd0f5fb95e2f900935f68ad6b873ea5d95b94c039a5689108fa1bf"]]</translatorcomment>
+            <translation>Non è possibile scrivere nel file temporaneo: %1</translation>
         </message>
         <message>
             <source>Extracting Widevine CDM…</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["851ed6db5a4caf64d353123de8aca5b911f243378c96db89529cb517b34d91a7", "contextual:99669e37f765a97b79f963e85a2b4221a2a44fd104e585a06f2280d23df297b3"]]</translatorcomment>
-            <translation>Estrazione di Widevine CDM…</translation>
+TolkTolk records: [["0c2ca9e803c7862e870a18692a233eadf5ecd8ffac1f4f74356d4b1ec0002f17", "contextual:49aea6de53b82e833131be57c55d646f1c2025666811e28b7d3715f18b2a036e"]]</translatorcomment>
+            <translation>Estraiendo il CDM di Widevine…</translation>
         </message>
         <message>
             <source>Extraction failed (exit %1).</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["616d6eff9319b00820d3a6bc8f67abed338ad6f2f6d8600c6753245b21a1cc0a", "contextual:8c1d4048c37313356bc0b6bf136208a35105b9674c6504e091cf7156edb101a4"]]</translatorcomment>
+TolkTolk records: [["616d6eff9319b00820d3a6bc8f67abed338ad6f2f6d8600c6753245b21a1cc0a", "contextual:948c8381183a1e35a442f3689af88dce5ec3296cf5877f60d2c5d1a998f8c937"]]</translatorcomment>
             <translation>Estrazione fallita (codice di uscita %1).</translation>
         </message>
         <message>
             <source>libwidevinecdm.so not found after extraction.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["40b37d196ca31c9dda1a52c808edcfbb8a5c2fd5985109885a0657451fe97204", "contextual:ddc03b9d8a76f29c4afdfdeb13901d18fd5a40ec9d665df3fab36c9f13a69c7b"]]</translatorcomment>
-            <translation>libwidevinecdm.so non trovato dopo l’estrazione.</translation>
+TolkTolk records: [["9f387bbb4c3fd5b59b12d6ad56e9a7ba87ef8b6fcc790bd40afaf2827d758bc8", "contextual:92767eebd76f61f7da96938956398ab123d1babc409f24102f53d75bade5447c"]]</translatorcomment>
+            <translation>Non è stato trovato il file libwidevinecdm.so dopo l’estrazione.</translation>
         </message>
         <message>
             <source>Widevine CDM installed. Restart Fiery to enable DRM.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3f1ab13ff83284f16d4de8eaa0adc2379fae695da3487e2836656ee3a8015504", "contextual:300be03c1b8d134d3433b67524fe0dd217e2e4024c4df3707dc0349895aa4af8"]]</translatorcomment>
+TolkTolk records: [["3f1ab13ff83284f16d4de8eaa0adc2379fae695da3487e2836656ee3a8015504", "contextual:ce4bbc70c25ffc993e101465aab559f573fa42f6d0926d70071de813c6cdd0c7"]]</translatorcomment>
             <translation>Il CDM Widevine è stato installato. Riavviare Fiery per abilitare il supporto DRM.</translation>
         </message>
     </context>
