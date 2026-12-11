@@ -2015,16 +2015,16 @@ msgstr "Einstellungen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["373a2c5dbd74d02a94d2448bb1b84873b210b062f0375a29a6010a34b0cb3359",
+# [["b9c4f7012fb302f17e6551faf7e64c9552ff6c5650d02d7a115f5b0d06dbcad7",
 # "contextual:b72a727c96e64d9855115173a385867085154fcc13726d85dc08200f0ba3c8ad"]]
 #: src/views/widgets/SettingsDialog.qml:753
-#, fuzzy
 msgid ""
 "Sites listed here may set third-party cookies even when blocking is enabled."
 " Enter the domain only (e.g. accounts.google.com)."
 msgstr ""
-"Sites listed here may set third-party cookies even when blocking is enabled."
-" Enter the domain only (e.g. accounts.google.com)."
+"Hier aufgeführte Websites können auch dann Drittanbieter-Cookies setzen, "
+"wenn die Blockierung aktiviert ist. Geben Sie nur die Domain ein (z. B. "
+"accounts.google.com)."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
