@@ -440,7 +440,7 @@ msgstr ""
 #: src/views/widgets/SettingsDialog.qml:241
 #, kde-format
 msgid "JavaScript"
-msgstr ""
+msgstr "JavaScript"
 
 #: src/views/widgets/SettingsDialog.qml:225
 #, kde-format
@@ -577,3 +577,141 @@ msgid ""
 "local network IP addresses, but remote hosts can also see your local network "
 "IP address."
 msgstr ""
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Scoir d’amharc an léitheora"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Luchtú cluaisíní ar éileamh"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Ná luchtaigh cluaisíní athchóirithe go dtí go roghnaíonn tú iad."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Coinnigh cluaisíní pionnáilte luchtaithe"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Níor aimsíodh aon alt ar an leathanach seo."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Ná díluchtaigh cluaisíní pionnáilte chun cuimhne a shaoradh."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Athluchtaigh an leathanach chun triail eile a bhaint as."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Thuairteáil an cluaisín seo"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Bain triail as amharc an léitheora"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Cló"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Díluchtaigh an cluaisín"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Scagadh cosmaideach"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Folaigh coimeádáin fógraí agus spásanna bána tar éis an leathanach a athluchtú."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Nuashonruithe uathoibríocha ar scagairí"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Seiceáil gach lá an bhfuil nuashonruithe ar fáil do EasyList agus EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Liostaí scagairí"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Íoslódáil na scagairí is déanaí ó EasyList agus EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Nuashonraigh"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Bac ar ábhar"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Cuir an bacaire fógraí i bhfeidhm ar an suíomh seo tar éis athluchtaithe."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Fianáin tríú páirtí"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Sáraigh polasaí fianán an bhrabhsálaí don suíomh seo."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Lig don suíomh seo scripteanna a rith tar éis athluchtaithe."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Éiligh mód dorcha"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Taispeáin an suíomh seo sa mhód dorcha tar éis athluchtaithe."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Ar siúl"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Múchta"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Athraigh an ceanntásc HTTP User-Agent. Fág bán é chun an luach réamhshocraithe a úsáid."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Sonraí an tsuímh"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Fianáin atá le feiceáil ag an leathanach: %1 · Iontrálacha stórála áitiúla: %2 · Iontrálacha seisiúin: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Réamhshocrú"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Gníomhaire úsáideora"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Glan"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "nóim. léitheoireachta"

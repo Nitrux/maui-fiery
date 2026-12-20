@@ -547,12 +547,16 @@ Maui.Page
         property string siteName: ""
         property var siteProfile: null
         property int permissionRevision: 0
+        property string siteKey: ""
+        property string storageSummary: ""
+        readonly property var rule: root.siteRules[siteKey] || {}
+        readonly property bool canCustomize: !!siteProfile && !siteProfile.offTheRecord && !!siteKey
 
         readonly property var permissionDefinitions: [
-            { type: WebEnginePermission.Notifications, label: i18n("Notifications"), description: i18n("Allow this site to send notifications.") },
-            { type: WebEnginePermission.Geolocation, label: i18n("Location"), description: i18n("Allow this site to access your location.") },
-            { type: WebEnginePermission.ClipboardReadWrite, label: i18n("Clipboard"), description: i18n("Allow this site to read and write the clipboard.") },
-            { type: WebEnginePermission.LocalFontsAccess, label: i18n("Local fonts"), description: i18n("Allow this site to use fonts installed on this device.") }
+            { type: WebEnginePermission.PermissionType.Notifications, label: i18n("Notifications"), description: i18n("Allow this site to send notifications.") },
+            { type: WebEnginePermission.PermissionType.Geolocation, label: i18n("Location"), description: i18n("Allow this site to access your location.") },
+            { type: WebEnginePermission.PermissionType.ClipboardReadWrite, label: i18n("Clipboard"), description: i18n("Allow this site to read and write the clipboard.") },
+            { type: WebEnginePermission.PermissionType.LocalFontsAccess, label: i18n("Local fonts"), description: i18n("Allow this site to use fonts installed on this device.") }
         ]
 
         function openForCurrentSite()
@@ -561,23 +565,43 @@ Maui.Page
                 return
 
             siteOrigin = control.currentBrowser.url
-            siteName = control.currentSiteDomain
+            siteKey = _requestInterceptor.siteKey(siteOrigin)
+            siteName = siteKey.slice(1)
             siteProfile = control.currentBrowser.profile
+            _siteAgent.text = rule.agent || ""
+            storageSummary = ""
+            const revision = permissionRevision + 1
+            control.currentBrowser.runJavaScript(`(() => {
+                try {
+                    return [document.cookie ? document.cookie.split(";").length : 0,
+                            localStorage.length, sessionStorage.length];
+                } catch { return null; }
+            })()`, WebEngineScript.ApplicationWorld, function(counts) {
+                if (counts && revision === _siteSettingsDialog.permissionRevision)
+                    _siteSettingsDialog.storageSummary = i18n("Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3",
+                                                              counts[0], counts[1], counts[2])
+            })
             permissionRevision++
             open()
         }
 
-        function permission(permissionType)
+        function permission(definition)
         {
             if (!siteProfile || siteOrigin.toString().length === 0)
                 return null
 
-            return siteProfile.queryPermission(siteOrigin, permissionType)
+            const permissionType = definition.type
+            const sitePermission = siteProfile.queryPermission(siteOrigin, permissionType)
+            if (!sitePermission || !sitePermission.isValid)
+                console.warn("[Fiery Site Settings] Invalid permission for", definition.label, "with permission type", permissionType)
+
+            return sitePermission
         }
 
         onClosed:
         {
             siteProfile = null
+            siteKey = ""
             siteOrigin = ""
             siteName = ""
         }
@@ -605,13 +629,13 @@ Maui.Page
                     checked:
                     {
                         _siteSettingsDialog.permissionRevision
-                        const sitePermission = _siteSettingsDialog.permission(modelData.type)
+                        const sitePermission = _siteSettingsDialog.permission(modelData)
                         return sitePermission && sitePermission.isValid
-                               && sitePermission.state === WebEnginePermission.Granted
+                               && sitePermission.state === WebEnginePermission.State.Granted
                     }
                     onToggled:
                     {
-                        const sitePermission = _siteSettingsDialog.permission(modelData.type)
+                        const sitePermission = _siteSettingsDialog.permission(modelData)
                         if (!sitePermission || !sitePermission.isValid)
                             return
 
@@ -622,6 +646,84 @@ Maui.Page
 
                         _siteSettingsDialog.permissionRevision++
                     }
+                }
+            }
+        }
+
+        Maui.FlexSectionItem
+        {
+            flat: true
+            horizontalPadding: _siteSettingsDialog.padding
+            visible: _siteSettingsDialog.canCustomize
+            label1.text: i18n("Content Blocking")
+            label2.text: i18n("Apply the ad blocker to this site after reloading.")
+            label2.wrapMode: Text.WordWrap
+            Switch
+            {
+                enabled: appSettings.adBlockEnabled
+                checked: enabled && !_siteSettingsDialog.rule.allowAds
+                onToggled: root.setSiteRule(_siteSettingsDialog.siteKey, "allowAds", checked ? undefined : true)
+            }
+        }
+
+        Repeater
+        {
+            model: _siteSettingsDialog.canCustomize ? [
+                {key: "cookies", label: i18n("Third-Party Cookies"), description: i18n("Override the browser’s cookie policy for this site.")},
+                {key: "javascript", label: i18n("JavaScript"), description: i18n("Allow this site to run scripts after reloading.")},
+                {key: "dark", label: i18n("Force Dark Mode"), description: i18n("Display this site in dark mode after reloading.")}
+            ] : []
+            delegate: Maui.FlexSectionItem
+            {
+                required property var modelData
+                flat: true
+                horizontalPadding: _siteSettingsDialog.padding
+                label1.text: modelData.label
+                label2.text: modelData.description
+                label2.wrapMode: Text.WordWrap
+                ComboBox
+                {
+                    model: [i18n("Default"), i18n("On"), i18n("Off")]
+                    readonly property var overrideValue: _siteSettingsDialog.rule[modelData.key]
+                    currentIndex: overrideValue === undefined ? 0 : overrideValue ? 1 : 2
+                    onActivated: index => root.setSiteRule(_siteSettingsDialog.siteKey, modelData.key,
+                                                           index === 0 ? undefined : index === 1)
+                }
+            }
+        }
+
+        Maui.FlexSectionItem
+        {
+            flat: true
+            horizontalPadding: _siteSettingsDialog.padding
+            visible: _siteSettingsDialog.canCustomize
+            label1.text: i18n("User Agent")
+            label2.text: i18n("Override the HTTP User-Agent header. Leave empty to use the default.")
+            label2.wrapMode: Text.WordWrap
+            Maui.TextField
+            {
+                id: _siteAgent
+                Layout.fillWidth: true
+                placeholderText: i18n("Default")
+                onEditingFinished: root.setSiteRule(_siteSettingsDialog.siteKey, "agent", text.trim() || undefined)
+            }
+        }
+
+        Maui.FlexSectionItem
+        {
+            flat: true
+            horizontalPadding: _siteSettingsDialog.padding
+            label1.text: i18n("Site Data")
+            label2.text: _siteSettingsDialog.storageSummary
+            label2.wrapMode: Text.WordWrap
+            Button
+            {
+                text: i18n("Clear")
+                enabled: !!control.currentBrowser && control.currentBrowser.url === _siteSettingsDialog.siteOrigin
+                onClicked: {
+                    _clearSiteDataDialog.targetBrowser = control.currentBrowser
+                    _siteSettingsDialog.close()
+                    _clearSiteDataDialog.open()
                 }
             }
         }
@@ -794,15 +896,7 @@ Maui.Page
     {
         sequence: "Ctrl+W"
         enabled: activeView.count > 0
-        onActivated:
-        {
-            // Don't persist private-mode URLs to the closed-tabs DB.
-            if (currentTab && !privateMode)
-                Fiery.DBActions.pushClosedTab(
-                    currentTab.urls.map(function(u) { return u.toString() })
-                                   .filter(function(s) { return s.length > 0 && s !== "about:blank" }))
-            activeView.closeTab(activeView.currentIndex)
-        }
+        onActivated: activeView.closeTabClicked(activeView.currentIndex)
     }
 
     Shortcut
@@ -832,12 +926,16 @@ Maui.Page
         sequence: "Ctrl+Shift+T"
         onActivated:
         {
-            var urls = Fiery.DBActions.popClosedTab()
-            if (urls.length > 0)
-            {
-                openTab(urls[0])
-                if (urls.length > 1)
-                    Qt.callLater(function() { openSplit(urls[1]) })
+            const urls = Fiery.DBActions.popClosedTab()
+            if (!urls.length)
+                return
+            const tab = activeView.addTab(privateMode ? _privateBrowserComponent : _browserComponent, {}, false)
+            if (urls.length > 1)
+                tab.split("")
+            for (let i = 0; i < tab.count; ++i) {
+                const pane = tab.model.get(i)
+                if (privateMode || !Fiery.DBActions.restoreClosedPane(i, pane.webView.history))
+                    pane.url = urls[i]
             }
         }
     }
@@ -1216,17 +1314,10 @@ Maui.Page
         onCountChanged: control._scheduleSessionPersistence()
         onCurrentIndexChanged:
         {
+            control._scheduleSessionPersistence()
             _schedulePopupGeometryRefresh()
         }
-        onCloseTabClicked: (index) =>
-        {
-            var tab = _browserListView.tabAt(index)
-            if (tab)
-                Fiery.DBActions.pushClosedTab(
-                    tab.urls.map(function(u) { return u.toString() })
-                              .filter(function(s) { return s.length > 0 && s !== "about:blank" }))
-            _browserListView.closeTab(index)
-        }
+        onCloseTabClicked: index => control.closeBrowserTab(_browserListView, index)
 
         menuActions: [
             Action
@@ -1433,12 +1524,7 @@ Maui.Page
             {
                 _schedulePopupGeometryRefresh()
             }
-            onCloseTabClicked: (index) =>
-            {
-                // Private tab URLs must NOT be added to the restore stack:
-                // restoring them via Ctrl+Shift+T would leak private browsing history.
-                _privateTabView.closeTab(index)
-            }
+            onCloseTabClicked: index => control.closeBrowserTab(_privateTabView, index)
 
             menuActions: [
                 Action
@@ -1672,60 +1758,50 @@ Maui.Page
     Component.onCompleted:
     {
         _incognitoProfile = _incognitoProfilePrototype.instance()
+        if (_incognitoProfile) {
+            root.installTabGuard(_incognitoProfile)
+            _requestInterceptor.attachToProfile(_incognitoProfile)
+        }
         _syncOverviewHeadBar()
 
         const launchUrls = control === root.browserView ? fieryLaunchUrls : []
-        if (appSettings.sessionUrlsJson.length > 0)
-        {
-            var entries = root.decodeSessionUrlsJson(appSettings.sessionUrlsJson)
-            if (entries.length > 0)
-            {
-                // Cap at 50 tabs to prevent a crafted session from opening hundreds of tabs.
-                var slice = entries.slice(0, 50)
-                var opened = 0
-                slice.forEach(function(entry) {
-                    if (!entry) return
-                    // Format v2: {urls: [...], pinned}  — one entry per tab, split included.
-                    // Format v1: {url, pinned}          — one entry per pane (legacy).
-                    // Format v0: plain string           — bare URL (oldest).
-                    var urls, pinned
-                    if (typeof entry === "string") {
-                        urls   = [entry]
-                        pinned = false
-                    } else if (Array.isArray(entry.urls)) {
-                        urls   = entry.urls
-                        pinned = entry.pinned === true
-                    } else {
-                        urls   = [entry.url || ""]
-                        pinned = entry.pinned === true
-                    }
-                    var primary = urls[0]
-                    if (typeof primary !== "string" || primary.length === 0 || primary.length > 2048) return
-                    if (!appSettings.restoreSession && !pinned)
-                        return
-
-                    openTab(primary)
-                    opened++
-
-                    if (pinned) {
-                        var tab = _browserListView.contentModel.get(_browserListView.count - 1)
-                        if (tab) tab.pinned = true
-                    }
-                    // Restore split-view pane if one was saved.
-                    var secondary = urls[1]
-                    if (typeof secondary === "string" && secondary.length > 0 && secondary.length <= 2048)
-                        openSplit(secondary)
-                })
-                if (opened > 0 && launchUrls.length === 0)
-                    return
+        const primaryWindow = control === root.browserView && !privateMode
+        if (primaryWindow && !appSettings.clearSessionOnExit) {
+            const entries = root.decodeSessionUrlsJson(appSettings.sessionUrlsJson)
+            let selected = 0
+            for (const entry of entries.slice(0, 50)) {
+                if (!entry)
+                    continue
+                const pinned = entry.pinned === true
+                if (!appSettings.restoreSession && !pinned)
+                    continue
+                // Accept legacy bare URLs and single-pane records.
+                const paths = Array.isArray(entry.urls) ? entry.urls : [entry.url || entry]
+                const urls = paths.slice(0, 2).filter(u => typeof u === "string"
+                    && u.length <= 2048 && /^(?:https?:|file:|view-source:https?:)\/\//i.test(u))
+                if (!urls.length)
+                    continue
+                if (entry.selected === true)
+                    selected = _browserListView.count
+                const tab = _browserListView.addTab(_browserComponent, {
+                    pendingUrls: urls, pinned: pinned,
+                    pendingPane: urls.length === 2 && entry.pane === 1 ? 1 : 0
+                }, true)
+                if (!appSettings.lazyTabLoading)
+                    tab.loadPending(true)
             }
+            if (_browserListView.count && !launchUrls.length)
+                _browserListView.setCurrentIndex(selected)
         }
 
-        if (launchUrls.length === 0)
-            openTab(appSettings.homePage)
-        else
+        if (launchUrls.length) {
             for (const url of launchUrls)
                 openTab(url, null, true)
+        } else if (!_browserListView.count) {
+            openTab(appSettings.homePage)
+        }
+        if (primaryWindow && currentTab)
+            currentTab.loadPending()
     }
 
     Component
@@ -1735,6 +1811,10 @@ Maui.Page
         BrowserLayout
         {
             id: browserLayout
+            ownerView: control
+            onUrlsChanged: control._scheduleSessionPersistence()
+            onSessionPaneChanged: control._scheduleSessionPersistence()
+            onPinnedChanged: control._scheduleSessionPersistence()
             tabSelected: control.activeView.currentItem === browserLayout
             faviconRenderingEnabled: control._faviconRenderingEnabled
             popupGeometryNudge: control._popupGeometryNudge
@@ -1749,6 +1829,7 @@ Maui.Page
         BrowserLayout
         {
             id: privateBrowserLayout
+            ownerView: control
             tabSelected: control.activeView.currentItem === privateBrowserLayout
             browserProfile: _incognitoProfile
             faviconRenderingEnabled: control._faviconRenderingEnabled
@@ -1832,92 +1913,6 @@ Maui.Page
             }
         }
     }
-
-    // Inline article extraction script for Reader Mode.
-    // Searches semantic landmarks for the main content, then overlays the page
-    // with a clean, distraction-free reading view.  A close button restores
-    // the original page.  Subsequent calls toggle the overlay off.
-    //
-    // Fixes applied vs. first version:
-    //   - body overflow hidden while active (eliminates the double scrollbar)
-    //   - scoped CSS resets element colors, backgrounds, and image sizing
-    //   - column uses min(90vw, 1200px) so it fills wider viewports too
-    readonly property string _readerScript: "(function(){" +
-        "var ex=document.getElementById('fiery-reader');" +
-        "if(ex){" +
-            "ex.remove();" +
-            "document.documentElement.style.overflow='';" +
-            "document.body.style.overflow='';" +
-            "return;" +
-        "}" +
-        "var sel=['article','[role=\"main\"]','main','.post-content','.article-content'," +
-            "'.entry-content','.post-body','.article-body','.content-body','#content','#main'];" +
-        "var el=null;" +
-        "for(var i=0;i<sel.length;i++){el=document.querySelector(sel[i]);if(el)break;}" +
-        "if(!el)el=document.body;" +
-        "var dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches;" +
-        "var bg=dark?'#1a1a1a':'#f8f6f1';" +
-        "var fg=dark?'#e0e0e0':'#1e1e1e';" +
-        "var link=dark?'#7ab8ff':'#0055cc';" +
-        "var ov=document.createElement('div');" +
-        "ov.id='fiery-reader';" +
-        "ov.style.cssText='position:fixed;inset:0;z-index:2147483647;overflow-y:scroll;" +
-            "background:'+bg+';color:'+fg+';';" +
-        "var css=document.createElement('style');" +
-        // Base typography and scrollbar
-        "css.textContent=" +
-            "'#fiery-reader{font-family:Georgia,\"Times New Roman\",serif;line-height:1.8;font-size:18px;}'" +
-            // Constrain and centre the inner column with generous padding
-            "+'#fiery-reader-body{" +
-                "max-width:min(92vw,1200px);width:100%;margin:0 auto;" +
-                "padding:56px 40px 100px;box-sizing:border-box;}'" +
-            // Force all text to reader colours — defeats inherited site stylesheets
-            "+'#fiery-reader *{color:'+fg+'!important;background:transparent!important;" +
-                "border-color:rgba(128,128,128,0.3)!important;}'" +
-            // Headings: reset size, weight, and spacing so site CSS can't interfere
-            "+'#fiery-reader h1{font-size:1.9em;line-height:1.25;margin:0 0 0.75em;}'" +
-            "+'#fiery-reader h2{font-size:1.45em;line-height:1.3;margin:1.8em 0 0.5em;}'" +
-            "+'#fiery-reader h3{font-size:1.2em;line-height:1.35;margin:1.5em 0 0.4em;}'" +
-            "+'#fiery-reader h4,#fiery-reader h5,#fiery-reader h6{font-size:1em;margin:1.2em 0 0.4em;}'" +
-            // Paragraph and list spacing
-            "+'#fiery-reader p{margin:0 0 1.1em;}'" +
-            "+'#fiery-reader ul,#fiery-reader ol{margin:0 0 1.1em;padding-left:1.8em;}'" +
-            "+'#fiery-reader li{margin-bottom:0.3em;}'" +
-            // Images: fill the column, never overflow
-            "+'#fiery-reader img{max-width:100%!important;width:auto!important;" +
-                "height:auto!important;display:block;margin:1.4em auto;}'" +
-            // Links
-            "+'#fiery-reader a{color:'+link+'!important;text-decoration:underline;}'" +
-            // Blockquote
-            "+'#fiery-reader blockquote{margin:1.2em 0;padding:0.6em 1.2em;" +
-                "border-left:3px solid rgba(128,128,128,0.4);font-style:italic;}'" +
-            // Tables
-            "+'#fiery-reader table{width:100%;border-collapse:collapse;margin:1em 0;}'" +
-            "+'#fiery-reader td,#fiery-reader th{padding:0.5em;text-align:left;" +
-                "border:1px solid rgba(128,128,128,0.3);}'; " +
-        "ov.appendChild(css);" +
-        "var body=document.createElement('div');" +
-        "body.id='fiery-reader-body';" +
-        "body.innerHTML='<h1>'+document.title+'</h1>'+el.innerHTML;" +
-        "var btn=document.createElement('button');" +
-        "btn.textContent='\u2715  Exit Reader View';" +
-        "btn.style.cssText='display:block;margin:40px auto 0;padding:10px 24px;" +
-            "background:transparent!important;border:1px solid rgba(128,128,128,0.5)!important;" +
-            "border-radius:6px;font:inherit;cursor:pointer;opacity:0.65;';" +
-        "btn.onclick=function(){" +
-            "ov.remove();" +
-            "document.documentElement.style.overflow='';" +
-            "document.body.style.overflow='';" +
-        "};" +
-        "body.appendChild(btn);" +
-        "ov.appendChild(body);" +
-        "document.body.appendChild(ov);" +
-        // Hide scrollbar on BOTH html and body — Chromium uses <html> for the
-        // browser-chrome-level scrollbar; hiding only <body> leaves one behind.
-        "document.documentElement.style.overflow='hidden';" +
-        "document.body.style.overflow='hidden';" +
-        "ov.scrollTo(0,0);" +
-        "})();"
 
     Component
     {
@@ -2060,10 +2055,23 @@ Maui.Page
 
                 MenuItem
                 {
-                    text: i18n("Reader View")
+                    readonly property var pane: control.currentTab ? control.currentTab.currentItem : null
+                    visible: !!pane && (pane.inPip || pane.videoPlaying) && !control.webFullScreen
+                    height: visible || !menu ? implicitHeight : -menu.spacing
+                    text: pane && pane.inPip ? i18n("Return to Tab") : i18n("Picture-in-Picture")
+                    onTriggered: pane.inPip ? pane.returnVideo() : pane.togglePip("")
+                }
+
+                MenuItem
+                {
+                    text: currentBrowser && control.currentTab.currentItem.readerActive
+                          ? i18n("Exit Reader View")
+                          : currentBrowser && control.currentTab.currentItem.readerAvailable
+                            ? i18n("Reader View") : i18n("Try Reader View")
                     icon.name: "view-readermode"
-                    enabled: currentBrowser !== null && currentBrowser.url.toString() !== "" && currentBrowser.url.toString() !== "about:blank"
-                    onTriggered: currentBrowser.runJavaScript(_readerScript)
+                    enabled: currentBrowser && !currentBrowser.loading && control.currentPageUrl !== ""
+                             && control.currentPageUrl !== "about:blank"
+                    onTriggered: control.currentTab.currentItem.toggleReader()
                 }
 
                 MenuItem
@@ -2124,6 +2132,7 @@ Maui.Page
             activeView.currentIndex = index[0]
 
             var tab = control.model.get(index[0])
+            tab.loadPending()
             tab.currentIndex = index[1]
             return true;
         }
@@ -2141,10 +2150,9 @@ Maui.Page
         for(var i = 0; i < control.count; i++)
         {
             const tab =  control.model.get(i)
-            for(var j = 0; j < tab.count; j++)
+            for(var j = 0; j < tab.urls.length; j++)
             {
-                const browser = tab.model.get(j)
-                if(browser.url.toString() === path)
+                if(tab.urls[j].toString() === path)
                 {
                     return [i, j]
                 }
@@ -2153,7 +2161,60 @@ Maui.Page
         return [-1,-1]
     }
 
-    function openTab(path, profile, foreground = false)
+    function tabIndex(view, tab)
+    {
+        for (let i = 0; i < view.count; ++i)
+            if (view.contentModel.get(i) === tab)
+                return i
+        return -1
+    }
+
+    function closeBrowserTab(view, index)
+    {
+        const tab = view.contentModel.get(index)
+        if (!tab)
+            return
+        const opener = tab === view.currentItem ? tab.openerTab : null
+        if (view === _browserListView && !tab.browserProfile.offTheRecord) {
+            const urls = [], histories = []
+            for (let i = 0; i < tab.urls.length; ++i) {
+                const url = tab.urls[i].toString()
+                if (!url || url === "about:blank")
+                    continue
+                urls.push(url)
+                histories.push(tab.deferred ? null : tab.model.get(i).webView.history)
+            }
+            Fiery.DBActions.pushClosedTabWithHistory(urls, histories)
+        }
+        view.closeTab(index)
+        const parentIndex = opener ? tabIndex(view, opener) : -1
+        if (parentIndex >= 0)
+            view.setCurrentIndex(parentIndex)
+    }
+
+    function closeDuplicates(view, keep)
+    {
+        const urls = keep.urls.map(String)
+        if (!urls[0] || urls[0] === "about:blank")
+            return
+        for (let i = view.count - 1; i >= 0; --i) {
+            const tab = view.contentModel.get(i)
+            if (tab === keep || tab.pinned || tab.capturing || tab.urls.length !== urls.length)
+                continue
+            if (!tab.urls.every((url, j) => url.toString() === urls[j]))
+                continue
+            let busy = false
+            for (let j = 0; j < tab.count; ++j) {
+                const pane = tab.model.get(j)
+                if (pane._edited || pane.inPip || pane._mediaPlaying || pane.webView.recentlyAudible)
+                    busy = true
+            }
+            if (!busy)
+                closeBrowserTab(view, i)
+        }
+    }
+
+    function openTab(path, profile, foreground = false, opener = null)
     {
         if(findTab(path))
             return;
@@ -2173,8 +2234,18 @@ Maui.Page
         if(profile)
             props["browserProfile"] = profile
 
-        activeView.addTab(privateMode ? _privateBrowserComponent : _browserComponent,
-                          props, !foreground && !appSettings.switchToTab && path.length > 0);
+        const quiet = !foreground && !appSettings.switchToTab && path.length > 0
+        const view = activeView
+        const previous = view.currentItem
+        const parentIndex = opener ? tabIndex(view, opener) : -1
+        if (parentIndex >= 0)
+            props.openerTab = opener
+        view.addTab(privateMode ? _privateBrowserComponent : _browserComponent, props, quiet)
+        if (parentIndex >= 0 && parentIndex + 1 < view.count - 1) {
+            view.moveTab(view.count - 1, parentIndex + 1)
+            if (quiet)
+                view.setCurrentIndex(tabIndex(view, previous))
+        }
 
         if(path.length === 0)
             Qt.callLater(openEditMode)
@@ -2202,23 +2273,24 @@ Maui.Page
     Timer
     {
         id: _sessionPersistenceTimer
-        interval: 0
+        interval: 250
         repeat: false
         onTriggered: control._persistSessionUrls()
     }
 
     function _scheduleSessionPersistence()
     {
-        if (!appSettings.clearSessionOnExit)
+        if (control === root.browserView && !appSettings.clearSessionOnExit)
             _sessionPersistenceTimer.restart()
     }
 
     function _persistSessionUrls()
     {
-        if (appSettings.clearSessionOnExit)
+        if (control !== root.browserView || appSettings.clearSessionOnExit)
             return
 
         appSettings.sessionUrlsJson = root.encodeSessionUrlsJson(control.collectSessionUrls(!appSettings.restoreSession))
+        appSettings.sync()
     }
 
     function collectSessionUrls(onlyPinned)
@@ -2229,21 +2301,12 @@ Maui.Page
             const tab = _browserListView.contentModel.get(i)
             if (!tab) continue
 
-            // Collect all pane URLs for this tab (1 for normal, 2 for split view).
-            var urls = []
-            for (var j = 0; j < tab.count; j++)
-            {
-                const browser = tab.model.get(j)
-                if (browser && browser.url)
-                {
-                    const u = browser.url.toString()
-                    if (u.length > 0 && u !== "about:blank")
-                        urls.push(u)
-                }
-            }
-            // Store as one entry per tab so split state is preserved on restore.
-            if (urls.length > 0 && (!onlyPinned || tab.pinned))
-                tabs.push({urls: urls, pinned: tab.pinned || false})
+            if (tab.browserProfile.offTheRecord || (onlyPinned && !tab.pinned))
+                continue
+            const urls = tab.urls.map(u => u.toString()).filter(u => /^(?:https?:|file:|view-source:https?:)\/\//i.test(u))
+            if (urls.length)
+                tabs.push({urls: urls, pinned: tab.pinned, selected: i === _browserListView.currentIndex,
+                           pane: urls.length === 2 ? tab.sessionPane : 0})
         }
         return tabs
     }

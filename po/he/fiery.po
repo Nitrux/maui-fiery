@@ -586,3 +586,141 @@ msgstr ""
 "הגבלת WebRTC לכתובות IP ציבוריות בלבד. כשהאפשרות מושבתת WebRTC יוכל להשתמש "
 "גם בכתובות IP ברשת המקומית אך מאחרים מרוחקים יוכלו גם הם לראות את כתובת ה־IP "
 "המקומית שלך."
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "יציאה ממצב קריאה"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "טעינת לשוניות לפי דרישה"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "טעינת לשוניות ששוחזרו רק בעת בחירתן."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "להשאיר לשוניות נעוצות בזיכרון"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "לא נמצא מאמר בדף הזה."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "מניעת פריקה של לשוניות נעוצות כדי לפנות זיכרון."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "יש לטעון את הדף מחדש כדי לנסות שוב."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "הלשונית הזאת קרסה"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "ניסיון לפתוח במצב קריאה"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "גופן"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "שחרור הלשונית מהזיכרון"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "סינון קוסמטי"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "הסתרת אזורי פרסום ושטחים ריקים לאחר טעינת הדף מחדש."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "עדכוני מסננים אוטומטיים"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "בדיקה יומית של עדכונים ל־EasyList ול־EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "רשימות מסננים"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "הורדת המסננים העדכניים ביותר של EasyList ושל EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "עדכון"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "חסימת תוכן"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "הפעלת חוסם הפרסומות באתר הזה לאחר טעינה מחדש."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "עוגיות צד שלישי"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "שינוי מדיניות העוגיות של הדפדפן עבור האתר הזה."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "לאפשר לאתר הזה להריץ תסריטים לאחר טעינה מחדש."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "כפיית מצב כהה"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "הצגת האתר הזה במצב כהה לאחר טעינה מחדש."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "פעיל"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "כבוי"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "החלפת כותרת ה־HTTP בשם User-Agent. להשאיר ריק כדי להשתמש בברירת המחדל."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "נתוני האתר"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "עוגיות גלויות לדף: %1 · רשומות באחסון המקומי: %2 · רשומות בהפעלה: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "ברירת מחדל"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "סוכן משתמש"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "ניקוי"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "דק׳ קריאה"

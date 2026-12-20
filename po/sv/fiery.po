@@ -592,6 +592,144 @@ msgstr ""
 "också använda lokala IP-adresser på nätverket, men fjärrvärddatorer kan "
 "också se IP-adresser i ditt lokala nätverk."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Avsluta läsvyn"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Fördröjd flikinläsning"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Läs in återställda flikar först när du väljer dem."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Behåll fästa flikar inlästa"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Ingen artikel hittades på den här sidan."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Förhindra att fästa flikar tas bort ur minnet för att frigöra utrymme."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Läs in sidan igen för att försöka på nytt."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Den här fliken kraschade"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Prova läsvyn"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Typsnitt"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Ta bort fliken från minnet"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kosmetisk filtrering"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Dölj annonsutrymmen och tomrum när sidan har lästs in på nytt."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Automatiska filteruppdateringar"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Sök dagligen efter uppdateringar av EasyList och EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Filterlistor"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Hämta de senaste filtren från EasyList och EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Uppdatera"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Innehållsblockering"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Använd annonsblockeraren på webbplatsen när sidan har lästs in på nytt."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Tredjepartskakor"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Åsidosätt webbläsarens kakpolicy för den här webbplatsen."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Tillåt webbplatsen att köra skript när sidan har lästs in på nytt."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Tvinga mörkt läge"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Visa webbplatsen i mörkt läge när sidan har lästs in på nytt."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "På"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Av"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Ersätt HTTP-huvudet User-Agent. Lämna tomt för att använda standardvärdet."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Webbplatsdata"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Kakor som sidan kan se: %1 · Lokala lagringsposter: %2 · Sessionsposter: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Standard"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Användaragent"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Rensa"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min lästid"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

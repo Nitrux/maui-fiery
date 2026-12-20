@@ -592,6 +592,144 @@ msgstr ""
 "შიდა ქსელის IP მისამართის გამოყენებაც შეუძლია, მაგრამ დაშორებული ჰოსტების "
 "შიდა მისამართს დანახავენ."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "კითხვის რეჟიმიდან გასვლა"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "ჩანართების მოთხოვნისამებრ ჩატვირთვა"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "აღდგენილი ჩანართები მხოლოდ მათი არჩევისას ჩაიტვირთოს."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "მიმაგრებული ჩანართების მეხსიერებაში დატოვება"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "ამ გვერდზე სტატია ვერ მოიძებნა."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "მეხსიერების გასათავისუფლებლად მიმაგრებული ჩანართები არ ამოიტვირთოს."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "ხელახლა საცდელად გადატვირთეთ გვერდი."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "ეს ჩანართი ავარიულად დაიხურა"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "სცადეთ კითხვის რეჟიმი"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "შრიფტი"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "ჩანართის მეხსიერებიდან ამოტვირთვა"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "კოსმეტიკური გაფილტვრა"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "გვერდის ხელახლა ჩატვირთვის შემდეგ დამალეთ სარეკლამო ბლოკები და ცარიელი ადგილები."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "ფილტრების ავტომატური განახლება"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "ყოველდღე შეამოწმეთ EasyList-ისა და EasyPrivacy-ის განახლებები."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "ფილტრების სიები"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "ჩამოტვირთეთ EasyList-ისა და EasyPrivacy-ის უახლესი ფილტრები."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "განახლება"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "შიგთავსის დაბლოკვა"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "გადატვირთვის შემდეგ ამ საიტზე რეკლამების დამბლოკველის გამოყენება."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "მესამე მხარის ქუქიები"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "ამ საიტისთვის ბრაუზერის ქუქიების წესების შეცვლა."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "გადატვირთვის შემდეგ ამ საიტისთვის სკრიპტების გაშვების უფლების მიცემა."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "მუქი რეჟიმის იძულება"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "გადატვირთვის შემდეგ ამ საიტის მუქ რეჟიმში ჩვენება."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "ჩართულია"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "გამორთულია"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "შეცვალეთ HTTP-ის User-Agent თავსართი. ნაგულისხმევი მნიშვნელობისთვის ველი ცარიელი დატოვეთ."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "საიტის მონაცემები"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "გვერდისთვის ხილული ქუქიები: %1 · ლოკალური საცავის ჩანაწერები: %2 · სეანსის ჩანაწერები: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "ნაგულისხმევი"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "მომხმარებლის აგენტი"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "გასუფთავება"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "წთ წასაკითხად"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

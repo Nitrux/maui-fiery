@@ -79,6 +79,19 @@ Maui.SettingsDialog
 
         Maui.FlexSectionItem
         {
+            label1.text: i18n("Lazy Tab Loading")
+            label2.text: i18n("Load restored tabs only when you select them.")
+
+            Switch
+            {
+                Layout.fillHeight: true
+                checked: appSettings.lazyTabLoading
+                onToggled: appSettings.lazyTabLoading = checked
+            }
+        }
+
+        Maui.FlexSectionItem
+        {
             label1.text: i18n("Switch to New Tab")
             label2.text: i18n("Automatically focus a tab when it is opened.")
 
@@ -298,7 +311,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Error Pages")
-                    label2.text: i18n("Show the browser's built-in error page when a site fails to load due to a network error.")
+                    label2.text: i18n("Show an error page for network failures.")
 
                     Switch
                     {
@@ -312,7 +325,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Dark Mode")
-                    label2.text: i18n("Signal a dark color scheme preference to web pages. Sites that support dark mode will switch automatically.")
+                    label2.text: i18n("Ask sites to use their dark theme.")
 
                     Switch
                     {
@@ -398,7 +411,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Tab Discard")
-                    label2.text: i18n("Automatically discard background tabs to free memory. The tab reloads when you switch back to it.")
+                    label2.text: i18n("Unload idle tabs to save memory. Select one to reload it.")
 
                     Switch
                     {
@@ -406,6 +419,17 @@ Maui.SettingsDialog
                         checkable: true
                         checked: appSettings.tabSleepEnabled
                         onToggled: appSettings.tabSleepEnabled = !appSettings.tabSleepEnabled
+                    }
+                }
+
+                Maui.FlexSectionItem
+                {
+                    label1.text: i18n("Keep Pinned Tabs Loaded")
+                    label2.text: i18n("Prevent pinned tabs from being discarded to free memory.")
+                    Switch
+                    {
+                        checked: appSettings.keepPinnedLoaded
+                        onToggled: appSettings.keepPinnedLoaded = checked
                     }
                 }
 
@@ -432,7 +456,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Enable JavaScript")
-                    label2.text: i18n("Run JavaScript on web pages. Disabling this will break most sites.")
+                    label2.text: i18n("Most sites need JavaScript to work.")
 
                     Switch
                     {
@@ -480,10 +504,10 @@ Maui.SettingsDialog
                 {
                     label1.text: i18n("Widevine DRM")
                     label2.text: (Fiery.WidevineInstaller.isInstalled && appSettings.widevineEnabled)
-                                    ? i18n("Widevine CDM version %1 is installed and active. DRM-protected content is available.", Fiery.WidevineInstaller.installedVersion || i18n("unknown"))
+                                    ? i18n("Widevine %1 is active.", Fiery.WidevineInstaller.installedVersion || i18n("unknown"))
                                     : Fiery.WidevineInstaller.isInstalled
-                                    ? i18n("Widevine CDM version %1 is installed. Enable to allow DRM-protected content.", Fiery.WidevineInstaller.installedVersion || i18n("unknown"))
-                                    : i18n("Enable playback of DRM-protected content (Netflix, etc.). Downloads the Widevine CDM from Google on first use.")
+                                    ? i18n("Enable Widevine %1 to play protected content.", Fiery.WidevineInstaller.installedVersion || i18n("unknown"))
+                                    : i18n("Download Widevine from Google on first use.")
 
                     Switch
                     {
@@ -592,7 +616,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Pointer Lock")
-                    label2.text: i18n("Allow websites to capture and hide the cursor (used in browser games).")
+                    label2.text: i18n("Let sites lock and hide the pointer.")
 
                     Switch
                     {
@@ -623,7 +647,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Do Not Track")
-                    label2.text: i18n("Send a DNT header asking sites not to track you. Compliance is voluntary.")
+                    label2.text: i18n("Ask sites not to track you. They may ignore this.")
 
                     Switch
                     {
@@ -637,7 +661,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Ad Blocker")
-                    label2.text: i18n("Block requests to known ad and tracker domains, and skip video ads. Changes take effect after reload.")
+                    label2.text: i18n("Block ads and trackers. Reload pages to apply.")
 
                     Switch
                     {
@@ -650,8 +674,53 @@ Maui.SettingsDialog
 
                 Maui.FlexSectionItem
                 {
+                    visible: _requestInterceptor.filterListsSupported
+                    enabled: appSettings.adBlockEnabled
+                    label1.text: i18n("Cosmetic Filtering")
+                    label2.text: i18n("Hide ad containers and empty spaces after reloading the page.")
+
+                    Switch
+                    {
+                        Layout.fillHeight: true
+                        checked: appSettings.cosmeticFiltering
+                        onToggled: appSettings.cosmeticFiltering = checked
+                    }
+                }
+
+                Maui.FlexSectionItem
+                {
+                    visible: _requestInterceptor.filterListsSupported
+                    enabled: appSettings.adBlockEnabled
+                    label1.text: i18n("Automatic Filter Updates")
+                    label2.text: i18n("Check for updates to EasyList and EasyPrivacy daily.")
+
+                    Switch
+                    {
+                        Layout.fillHeight: true
+                        checked: appSettings.automaticFilterUpdates
+                        onToggled: appSettings.automaticFilterUpdates = checked
+                    }
+                }
+
+                Maui.FlexSectionItem
+                {
+                    visible: _requestInterceptor.filterListsSupported
+                    enabled: appSettings.adBlockEnabled
+                    label1.text: i18n("Filter Lists")
+                    label2.text: i18n("Download the latest EasyList and EasyPrivacy filters.")
+
+                    Button
+                    {
+                        text: i18n("Update")
+                        enabled: !_requestInterceptor.updatingFilters
+                        onClicked: _requestInterceptor.updateFiltersNow()
+                    }
+                }
+
+                Maui.FlexSectionItem
+                {
                     label1.text: i18n("Strip Tracking Parameters")
-                    label2.text: i18n("Remove UTM, fbclid, gclid, and other tracking tokens from URLs before the request is sent.")
+                    label2.text: i18n("Remove tracking codes from links before opening them.")
 
                     Switch
                     {
@@ -665,7 +734,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Global Privacy Control")
-                    label2.text: i18n("Send a Sec-GPC header asking sites not to sell or share your data. Legally binding in some jurisdictions.")
+                    label2.text: i18n("Ask sites not to sell or share your data.")
 
                     Switch
                     {
@@ -679,7 +748,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Block AMP Links")
-                    label2.text: i18n("Redirect Google AMP pages to the original publisher URL, preventing Google from tracking your reading habits.")
+                    label2.text: i18n("Open original pages instead of AMP versions.")
 
                     Switch
                     {
@@ -693,7 +762,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Subscribe and Ad-Block Popup Blocker")
-                    label2.text: i18n("Automatically remove newsletter, subscription, and ad-blocker-detection overlays.")
+                    label2.text: i18n("Hide subscription and ad blocker pop-ups.")
 
                     Switch
                     {
@@ -707,7 +776,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Ad-Blocker Detection Bypass")
-                    label2.text: i18n("Suppress \"please disable your ad blocker\" walls by spoofing ad-presence signals and removing detection overlays.")
+                    label2.text: i18n("Bypass prompts to disable your ad blocker.")
 
                     Switch
                     {
@@ -735,7 +804,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Block Third-Party Cookies")
-                    label2.text: i18n("Prevent sites from setting cookies on behalf of domains other than the one you are visiting. Breaks some login flows on sites that delegate authentication to a third party.")
+                    label2.text: i18n("Block third-party cookies. Some sign-ins may fail.")
 
                     Switch
                     {
@@ -826,7 +895,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("HTTPS-Only Mode")
-                    label2.text: i18n("Automatically upgrade all HTTP requests to HTTPS. Pages that do not support HTTPS will fail to load.")
+                    label2.text: i18n("Sites without HTTPS won’t load.")
 
                     Switch
                     {
@@ -840,7 +909,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("DNS over HTTPS")
-                    label2.text: i18n("Encrypt DNS lookups to prevent snooping and tampering. Takes effect after restart.")
+                    label2.text: i18n("Encrypt DNS lookups after restart.")
 
                     Switch
                     {
@@ -855,21 +924,81 @@ Maui.SettingsDialog
                 {
                     visible: appSettings.dohEnabled
                     label1.text: i18n("DoH Resolver URL")
-                    label2.text: i18n("HTTPS endpoint for the DNS resolver. Leave blank for Cloudflare (default).")
+                    label2.text: i18n("HTTPS endpoint for the DNS resolver.")
 
-                    TextField
+                    Button
                     {
+                        text: i18n("Edit")
+                        onClicked: _dohUrlDialog.open()
+                    }
+                }
+
+                Maui.InfoDialog
+                {
+                    id: _dohUrlDialog
+                    parent: Overlay.overlay
+                    anchors.centerIn: parent
+                    padding: 0
+                    spacing: Maui.Style.space.small
+                    width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+                    height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+
+                    Binding
+                    {
+                        target: _dohUrlDialog.contentItem
+                        property: "rightPadding"
+                        value: Maui.Style.contentMargins + _dohUrlDialog.contentItem.effectiveScrollBarWidth
+                    }
+
+                    Binding
+                    {
+                        target: _dohUrlDialog.footer
+                        property: "padding"
+                        value: Maui.Style.contentMargins
+                    }
+
+                    modal: true
+                    title: i18n("DNS over HTTPS")
+                    standardButtons: Dialog.Save | Dialog.Cancel
+
+                    Component.onCompleted: standardButton(Dialog.Save).text = i18n("Save")
+
+                    onOpened:
+                    {
+                        _dohUrlField.text = appSettings.dohUrl
+                        _dohUrlField.forceActiveFocus()
+                    }
+
+                    onAccepted: appSettings.dohUrl = _dohUrlField.text.trim() || _dohUrlField.placeholderText
+
+                    Maui.FlexSectionItem
+                    {
+                        id: _dohUrlSection
                         Layout.fillWidth: true
-                        text: appSettings.dohUrl
-                        placeholderText: "https://cloudflare-dns.com/dns-query"
-                        onEditingFinished: appSettings.dohUrl = text
+                        wide: false
+                        flat: true
+                        leftPadding: 0
+                        rightPadding: 0
+                        label1.text: i18n("DoH Resolver URL")
+                        label2.text: i18n("Leave blank for Cloudflare (default).")
+                        label2.wrapMode: Text.WordWrap
+
+                        Maui.TextField
+                        {
+                            id: _dohUrlField
+                            Layout.fillWidth: true
+                            Accessible.name: _dohUrlSection.label1.text
+                            placeholderText: "https://cloudflare-dns.com/dns-query"
+                            inputMethodHints: Qt.ImhUrlCharactersOnly | Qt.ImhNoAutoUppercase
+                            onAccepted: _dohUrlDialog.accept()
+                        }
                     }
                 }
 
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("WebRTC IP Protection")
-                    label2.text: i18n("Limit WebRTC to public IP addresses only, preventing local network IP leaks.")
+                    label2.text: i18n("Use only public IP addresses for WebRTC.")
 
                     Switch
                     {
@@ -1029,7 +1158,7 @@ Maui.SettingsDialog
                 Maui.FlexSectionItem
                 {
                     label1.text: i18n("Show Password Details")
-                    label2.text: i18n("Display the password actions, password field, and username in the list.")
+                    label2.text: i18n("Show usernames, password fields and actions.")
 
                     Switch
                     {

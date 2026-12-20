@@ -440,7 +440,7 @@ msgstr ""
 #: src/views/widgets/SettingsDialog.qml:241
 #, kde-format
 msgid "JavaScript"
-msgstr ""
+msgstr "JavaScript"
 
 #: src/views/widgets/SettingsDialog.qml:225
 #, kde-format
@@ -577,3 +577,141 @@ msgid ""
 "local network IP addresses, but remote hosts can also see your local network "
 "IP address."
 msgstr ""
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Išeiti iš skaitymo rodinio"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Atidėtasis kortelių įkėlimas"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Įkelti atkurtas korteles tik jas pasirinkus."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Palikti prisegtas korteles įkeltas"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Šiame puslapyje straipsnio nerasta."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Neleisti iškelti prisegtų kortelių iš atminties siekiant ją atlaisvinti."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Įkelkite puslapį iš naujo ir bandykite dar kartą."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Ši kortelė užstrigo"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Išbandyti skaitymo rodinį"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Šriftas"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Iškelti kortelę iš atminties"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kosmetinis filtravimas"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Įkėlus puslapį iš naujo, slėpti reklamos blokus ir tuščias vietas."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Automatinis filtrų atnaujinimas"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Kasdien tikrinti, ar yra „EasyList“ ir „EasyPrivacy“ atnaujinimų."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Filtrų sąrašai"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Atsisiųsti naujausius „EasyList“ ir „EasyPrivacy“ filtrus."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Atnaujinti"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Turinio blokavimas"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Įkėlus puslapį iš naujo, šioje svetainėje taikyti reklamos blokavimą."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Trečiųjų šalių slapukai"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Pakeisti šiai svetainei taikomą naršyklės slapukų politiką."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Įkėlus puslapį iš naujo, leisti šiai svetainei vykdyti scenarijus."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Priverstinai naudoti tamsiąją veikseną"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Įkėlus puslapį iš naujo, rodyti šią svetainę tamsiąja veiksena."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Įjungta"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Išjungta"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Pakeisti HTTP antraštę „User-Agent“. Palikite tuščią, kad būtų naudojama numatytoji reikšmė."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Svetainės duomenys"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Puslapiui matomi slapukai: %1 · Vietinės saugyklos įrašai: %2 · Seanso įrašai: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Numatyta"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Naudotojo agentas"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Išvalyti"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min. skaitymo"

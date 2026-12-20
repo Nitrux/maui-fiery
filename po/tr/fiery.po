@@ -593,3 +593,141 @@ msgstr ""
 "WebRTC’yi yalnızca genel IP adresleriyle sınırlar. WebRTC devre dışı "
 "bırakıldığında yerel ağ IP adreslerini de kullanabilir, ancak uzak ana "
 "bilgisayarlar yerel ağ IP adresinizi de görebilir."
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Okuyucu Görünümünden Çık"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Sekmeleri İstek Üzerine Yükle"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Geri yüklenen sekmeleri yalnızca seçtiğinizde yükleyin."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Sabitlenmiş Sekmeleri Bellekte Tut"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Bu sayfada makale bulunamadı."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Bellekte yer açmak için sabitlenmiş sekmelerin bellekten çıkarılmasını önle."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Yeniden denemek için sayfayı yeniden yükleyin."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Bu sekme çöktü"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Okuyucu Görünümünü Dene"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Yazıtipi"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Sekmeyi Bellekten Çıkar"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kozmetik Süzme"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Sayfayı yeniden yükledikten sonra reklam alanlarını ve boşlukları gizleyin."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Otomatik Süzgeç Güncellemeleri"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "EasyList ve EasyPrivacy güncellemelerini her gün denetleyin."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Süzgeç Listeleri"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "En güncel EasyList ve EasyPrivacy süzgeçlerini indirin."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Güncelle"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "İçerik Engelleme"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Sayfa yeniden yüklendiğinde bu siteye reklam engelleyiciyi uygula."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Üçüncü Taraf Çerezleri"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Bu site için tarayıcının çerez ilkesini geçersiz kıl."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Sayfa yeniden yüklendiğinde bu sitenin betik çalıştırmasına izin ver."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Koyu Kipi Zorla"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Sayfa yeniden yüklendiğinde bu siteyi koyu kipte göster."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Açık"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Kapalı"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "HTTP User-Agent üstbilgisini geçersiz kıl. Öntanımlı değeri kullanmak için boş bırak."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Site Verileri"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Sayfanın görebildiği çerezler: %1 · Yerel depolama girdileri: %2 · Oturum girdileri: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Öntanımlı"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Kullanıcı Aracısı"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Temizle"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "dk. okuma süresi"

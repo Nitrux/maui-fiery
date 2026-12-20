@@ -1,6 +1,9 @@
 #include "dbactions.h"
 
 #include <QDateTime>
+#include <QDataStream>
+#include <QIODevice>
+#include <QWebEngineHistory>
 #include <QSqlQuery>
 #include <QSqlRecord>
 #include <QSqlError>
@@ -78,6 +81,8 @@ bool DBActions::isBookmark(const QUrl &url)
 
 void DBActions::clearHistory()
 {
+    m_closedHistories.clear();
+    m_reopening.clear();
     this->runQuery(QStringLiteral("DELETE FROM HISTORY_VISITS"));
     this->runQuery(QStringLiteral("DELETE FROM HISTORY_URLS"));
     this->runQuery(QStringLiteral(
@@ -87,25 +92,61 @@ void DBActions::clearHistory()
 
 void DBActions::pushClosedTab(const QStringList &urls)
 {
+    pushClosedTabWithHistory(urls, {});
+}
+
+void DBActions::pushClosedTabWithHistory(const QStringList &urls, const QVariantList &histories)
+{
     if (urls.isEmpty())
         return;
-    const QString now = QDateTime::currentDateTime().toString(Qt::ISODate);
-    this->runQuery(
-        QStringLiteral("INSERT INTO RECENTLY_CLOSED(urls, closeddate) VALUES(?,?)"),
-        {urls.join(QLatin1Char('\n')), now});
+    auto query = getQuery(QString());
+    query.prepare(QStringLiteral("INSERT INTO RECENTLY_CLOSED(urls, closeddate) VALUES(?,?)"));
+    query.addBindValue(urls.join(QLatin1Char('\n')));
+    query.addBindValue(QDateTime::currentDateTime().toString(Qt::ISODate));
+    if (!query.exec())
+        return;
+
+    QList<QByteArray> panes;
+    for (const auto &item : histories) {
+        QByteArray state;
+        auto *history = qobject_cast<QWebEngineHistory *>(item.value<QObject *>());
+        if (history && history->count() > 1) {
+            QDataStream stream(&state, QIODevice::WriteOnly);
+            stream << *history;
+            if (stream.status() != QDataStream::Ok)
+                state.clear();
+        }
+        panes.append(state);
+    }
+    m_closedHistories.insert(query.lastInsertId().toLongLong(), panes);
+    while (m_closedHistories.size() > 50)
+        m_closedHistories.erase(m_closedHistories.begin());
     this->runQuery(QStringLiteral(
         "DELETE FROM RECENTLY_CLOSED WHERE id NOT IN "
         "(SELECT id FROM RECENTLY_CLOSED ORDER BY id DESC LIMIT 50)"));
     Q_EMIT this->closedTabsChanged();
 }
 
+bool DBActions::restoreClosedPane(int pane, QObject *object)
+{
+    auto *history = qobject_cast<QWebEngineHistory *>(object);
+    if (!history || pane < 0 || pane >= m_reopening.size() || m_reopening.at(pane).isEmpty())
+        return false;
+    QDataStream stream(m_reopening.at(pane));
+    m_reopening[pane].clear();
+    stream >> *history;
+    return stream.status() == QDataStream::Ok;
+}
+
 QStringList DBActions::popClosedTab()
 {
+    m_reopening.clear();
     auto q = this->getQuery(
         QStringLiteral("SELECT id, urls FROM RECENTLY_CLOSED ORDER BY id DESC LIMIT 1"));
     if (!q.exec() || !q.next())
         return {};
-    const int id          = q.value(0).toInt();
+    const qint64 id = q.value(0).toLongLong();
+    m_reopening = m_closedHistories.take(id);
     const QStringList urls = q.value(1).toString().split(
         QLatin1Char('\n'), Qt::SkipEmptyParts);
     this->runQuery(
@@ -122,6 +163,8 @@ bool DBActions::hasClosedTabs() const
 
 void DBActions::clearClosedTabs()
 {
+    m_closedHistories.clear();
+    m_reopening.clear();
     this->runQuery(QStringLiteral("DELETE FROM RECENTLY_CLOSED"));
     Q_EMIT this->closedTabsChanged();
 }

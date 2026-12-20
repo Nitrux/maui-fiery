@@ -582,6 +582,144 @@ msgstr ""
 "限制 WebRTC 為只能使用公開 IP 位址。停用時 WebRTC 也可以使用本地網路 IP 位"
 "址，但遠端主機也會可以看到您的本地網路 IP 位址。"
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "離開閱讀模式"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "延遲載入分頁"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "只在選取已還原的分頁時載入其內容。"
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "保持釘選分頁的載入狀態"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "在此頁面找不到文章。"
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "釋放記憶體時不卸載釘選的分頁。"
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "請重新載入頁面以再試一次。"
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "此分頁已崩潰"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "試用閱讀模式"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "字型"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "從記憶體卸載分頁"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "隱藏網頁元素"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "重新載入頁面後隱藏廣告區塊和空白區域。"
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "自動更新過濾規則"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "每天檢查 EasyList 和 EasyPrivacy 是否有更新。"
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "過濾清單"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "下載最新的 EasyList 和 EasyPrivacy 過濾規則。"
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "更新"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "內容封鎖"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "重新載入後對此網站套用廣告封鎖功能。"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "第三方 Cookie"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "為此網站個別設定 Cookie 政策。"
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "重新載入後允許此網站執行指令碼。"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "強制深色模式"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "重新載入後以深色模式顯示此網站。"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "開啟"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "關閉"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "覆寫 HTTP User-Agent 標頭。留空即可使用預設值。"
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "網站資料"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "頁面可見的 Cookie：%1 · 本機儲存項目：%2 · 工作階段項目：%3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "預設"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "使用者代理程式"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "清除"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "分鐘讀完"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

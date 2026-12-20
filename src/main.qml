@@ -43,6 +43,28 @@ Maui.ApplicationWindow
     readonly property alias currentBrowser : _appView.currentBrowser
     readonly property alias browserView : _appView.browserView
 
+    readonly property var siteRules: {
+        try { return JSON.parse(appSettings.siteRulesJson) || {} }
+        catch (e) { return {} }
+    }
+
+    function setSiteRule(key, field, value)
+    {
+        if (!key)
+            return
+        const rules = Object.assign({}, siteRules)
+        const rule = Object.assign({}, rules[key])
+        if (value === undefined)
+            delete rule[field]
+        else
+            rule[field] = value
+        if (Object.keys(rule).length)
+            rules[key] = rule
+        else
+            delete rules[key]
+        appSettings.siteRulesJson = JSON.stringify(rules)
+    }
+
     function normalizeDownloadsPath(pathValue)
     {
         const fallbackPath = StandardPaths.writableLocation(StandardPaths.DownloadLocation)
@@ -105,6 +127,17 @@ Maui.ApplicationWindow
         return []
     }
 
+    function installTabGuard(profile)
+    {
+        const guard = WebEngine.script()
+        guard.name = "Fiery tab discard guards"
+        guard.sourceCode = fieryTabGuard
+        guard.worldId = WebEngineScript.MainWorld
+        guard.injectionPoint = WebEngineScript.DocumentCreation
+        guard.runsOnSubFrames = true
+        profile.userScripts.insert(guard)
+    }
+
     onClosing: (close) =>
     {
         if (appSettings.clearSessionOnExit)
@@ -113,6 +146,7 @@ Maui.ApplicationWindow
             appSettings.sessionUrlsJson = encodeSessionUrlsJson(browserView.collectSessionUrls(false))
         else
             appSettings.sessionUrlsJson = encodeSessionUrlsJson(browserView.collectSessionUrls(true))
+        appSettings.sync()
     }
 
     Settings
@@ -145,7 +179,18 @@ Maui.ApplicationWindow
         property bool forceDarkMode: false
         property bool headBarTintEnabled: true
         property bool restoreSession: true
+        property bool lazyTabLoading: true
         property bool clearSessionOnExit: false
+        onClearSessionOnExitChanged: {
+            if (clearSessionOnExit)
+                sessionUrlsJson = ""
+            else if (root.browserView)
+                root.browserView._scheduleSessionPersistence()
+        }
+        onRestoreSessionChanged: {
+            if (root.browserView)
+                root.browserView._scheduleSessionPersistence()
+        }
         property bool switchToTab: false
         property bool showPasswordDetails: true
         property double zoomFactor: 1.0
@@ -168,6 +213,8 @@ Maui.ApplicationWindow
         // Privacy
         property bool doNotTrack: false
         property bool adBlockEnabled: false
+        property bool cosmeticFiltering: true
+        property bool automaticFilterUpdates: true
         property bool stripTrackingParams: false
         property bool globalPrivacyControl: false
         property bool blockAmpLinks: false
@@ -178,6 +225,7 @@ Maui.ApplicationWindow
         property bool cookieBannerBlocker: false
         property bool subscribeBlockerEnabled: false
         property bool adblockDetectionBlockerEnabled: false
+        property string siteRulesJson: "{}"
         property string customUserAgent: ""
 
         // Security
@@ -191,14 +239,17 @@ Maui.ApplicationWindow
 
         // Tab sleep — discard background tabs after tabSleepDelay minutes to free memory.
         property bool tabSleepEnabled: false
+        property bool keepPinnedLoaded: true
         property int  tabSleepDelay: 30
     }
 
     Fiery.RequestInterceptor
     {
         id: _requestInterceptor
+        siteRules: root.siteRules
         doNotTrack:          appSettings.doNotTrack
         adBlockEnabled:      appSettings.adBlockEnabled
+        automaticFilterUpdates: appSettings.automaticFilterUpdates
         httpsOnly:           appSettings.httpsOnly
         stripTrackingParams: appSettings.stripTrackingParams
         globalPrivacyControl: appSettings.globalPrivacyControl
@@ -320,6 +371,8 @@ Maui.ApplicationWindow
 
     property WebEngineProfile profile: Fiery.FieryWebProfile
     {
+        siteRules: root.siteRules
+        Component.onCompleted: root.installTabGuard(this)
         downloadPath: root.normalizeDownloadsPath(appSettings.downloadsPath)
         // Only register the interceptor when at least one feature needs it.
         // A registered interceptor adds an IPC round-trip for every network request
@@ -331,7 +384,8 @@ Maui.ApplicationWindow
                          || _requestInterceptor.httpsOnly
                          || _requestInterceptor.stripTrackingParams
                          || _requestInterceptor.globalPrivacyControl
-                         || _requestInterceptor.blockAmpLinks)
+                         || _requestInterceptor.blockAmpLinks
+                         || Object.keys(root.siteRules).length > 0)
                         ? _requestInterceptor : null
 
         onDownloadFinished: (download) =>

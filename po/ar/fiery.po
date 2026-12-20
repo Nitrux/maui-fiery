@@ -584,3 +584,141 @@ msgstr ""
 "يقتصر استخدام WebRTC على عناوين IP العامة فقط. عند تعطيله، قد يستخدم WebRTC "
 "أيضًا عناوين IP للشبكة المحلية، ولكن يمكن للمضيفين البعيدين أيضًا رؤية عنوان "
 "IP لشبكتك المحلية."
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "الخروج من وضع القراءة"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "تحميل الألسنة عند الطلب"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "لا تُحمّل الألسنة المستعادة إلا عند اختيارها."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "إبقاء الألسنة المثبتة محمّلة"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "لم يُعثر على مقال في هذه الصفحة."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "منع إفراغ الألسنة المثبتة من الذاكرة لتوفير المساحة."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "أعِد تحميل الصفحة للمحاولة مجددًا."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "تعطّل هذا اللسان"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "جرّب وضع القراءة"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "نوع الخط"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "أفرغ اللسان من الذاكرة"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "الترشيح التجميلي"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "أخفِ حاويات الإعلانات والمساحات الفارغة بعد إعادة تحميل الصفحة."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "تحديث المرشحات تلقائيًا"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "تحقّق يوميًا من توفّر تحديثات لقائمتَي EasyList وEasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "قوائم المرشحات"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "نزّل أحدث مرشحات EasyList وEasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "حدّث"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "حجب المحتوى"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "طبّق حاجب الإعلانات على هذا الموقع بعد إعادة التحميل."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "ملفات تعريف ارتباط الأطراف الأخرى"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "تجاوز سياسة المتصفح لملفات تعريف الارتباط في هذا الموقع."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "اسمح لهذا الموقع بتشغيل البرامج النصية بعد إعادة التحميل."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "فرض الوضع الداكن"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "اعرض هذا الموقع بالوضع الداكن بعد إعادة التحميل."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "مفعّل"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "معطّل"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "استبدل ترويسة HTTP User-Agent. اترك الحقل فارغًا لاستخدام القيمة المبدئية."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "بيانات الموقع"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "ملفات تعريف الارتباط المرئية للصفحة: %1 · عناصر التخزين المحلي: %2 · عناصر الجلسة: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "مبدئي"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "وكيل المستخدم"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "امسح"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "د للقراءة"

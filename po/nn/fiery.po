@@ -441,7 +441,7 @@ msgstr ""
 #: src/views/widgets/SettingsDialog.qml:241
 #, kde-format
 msgid "JavaScript"
-msgstr ""
+msgstr "JavaScript"
 
 #: src/views/widgets/SettingsDialog.qml:225
 #, kde-format
@@ -580,3 +580,141 @@ msgid ""
 "local network IP addresses, but remote hosts can also see your local network "
 "IP address."
 msgstr ""
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Avslutt lesevising"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Utsett innlasting av faner"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Last inn gjenoppretta faner først når du vel dei."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Hald festa faner i minnet"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Fann ingen artikkel på denne sida."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Ikkje fjern festa faner frå minnet for å frigjera plass."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Last sida på nytt for å prøva igjen."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Denne fana krasja"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Prøv lesevising"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Skrifttype"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Fjern fana frå minnet"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kosmetisk filtrering"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Gøym annonsefelt og tomrom etter at sida er lasta inn på nytt."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Automatisk oppdatering av filter"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Sjå etter oppdateringar for EasyList og EasyPrivacy kvar dag."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Filterlister"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Last ned dei nyaste filtera frå EasyList og EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Oppdater"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Innhaldsblokkering"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Bruk reklameblokkering på denne nettstaden etter ny innlasting."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Tredjepartsinfokapslar"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Overstyr reglane for infokapslar i nettlesaren for denne nettstaden."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Lat denne nettstaden køyra skript etter ny innlasting."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Tving mørk modus"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Vis denne nettstaden i mørk modus etter ny innlasting."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "På"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Av"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Overstyr HTTP-feltet User-Agent. La feltet stå tomt for å bruka standardverdien."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Nettstaddata"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Infokapslar synlege for sida: %1 · Lokale lagringsoppføringar: %2 · Øktoppføringar: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Standard"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Brukaragent"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Tøm"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min lesetid"

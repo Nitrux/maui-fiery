@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QObject>
+#include <QMap>
 #include <QThread>
 #include <QDebug>
 #include <QCoreApplication>
@@ -56,12 +57,17 @@ public:
     // Closed-tabs stack — persisted in RECENTLY_CLOSED so Ctrl+Shift+T survives
     // crashes and restarts. urls is a list of 1 or 2 URLs (split-view tabs).
     Q_INVOKABLE void pushClosedTab(const QStringList &urls);
+    Q_INVOKABLE void pushClosedTabWithHistory(const QStringList &urls, const QVariantList &histories);
+    Q_INVOKABLE bool restoreClosedPane(int pane, QObject *history);
     Q_INVOKABLE QStringList popClosedTab();
     Q_INVOKABLE bool hasClosedTabs() const;
     Q_INVOKABLE void clearClosedTabs();
 
 private:
     static DBActions *m_instance;
+    // Navigation state can contain form data. Keep it in memory only.
+    QMap<qint64, QList<QByteArray>> m_closedHistories;
+    QList<QByteArray> m_reopening;
 
     explicit DBActions(QObject *parent = nullptr);
     DBActions(const DBActions &) = delete;

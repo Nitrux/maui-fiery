@@ -579,6 +579,144 @@ msgid ""
 "IP address."
 msgstr ""
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Ukončiť režim čítania"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Odložené načítanie kariet"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Načítať obnovené karty až po ich výbere."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Ponechať pripnuté karty načítané"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Na tejto stránke sa nenašiel žiadny článok."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Zabrániť uvoľneniu pripnutých kariet z pamäte pri jej nedostatku."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Znova načítajte stránku a skúste to ešte raz."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Táto karta zlyhala"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Vyskúšať režim čítania"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Písmo"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Uvoľniť kartu z pamäte"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kozmetické filtrovanie"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Po opätovnom načítaní stránky skryť reklamné plochy a prázdne miesta."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Automatické aktualizácie filtrov"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Denne kontrolovať aktualizácie zoznamov EasyList a EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Zoznamy filtrov"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Stiahnuť najnovšie filtre zo zoznamov EasyList a EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Aktualizovať"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Blokovanie obsahu"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Po opätovnom načítaní použiť na tomto webe blokovanie reklám."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Cookies tretích strán"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Prepísať pravidlá prehliadača pre cookies na tomto webe."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Po opätovnom načítaní povoliť tomuto webu spúšťanie skriptov."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Vynútiť tmavý režim"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Po opätovnom načítaní zobraziť tento web v tmavom režime."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Zapnuté"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Vypnuté"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Prepísať hlavičku HTTP User-Agent. Ak chcete použiť predvolenú hodnotu, nechajte pole prázdne."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Údaje webu"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Cookies viditeľné pre stránku: %1 · Položky miestneho úložiska: %2 · Položky relácie: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Predvolené"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Identifikácia prehliadača"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Vymazať"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min čítania"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

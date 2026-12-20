@@ -15,17 +15,120 @@ Maui.SplitViewItem
     property alias webView : _webView
     property WebEngineProfile browserProfile: root.profile
 
-    Connections
+    property var pipWindow: null
+    property var originalParent: null
+    readonly property bool inPip: pipWindow !== null
+
+    function togglePip(target)
     {
-        target: _webView
-
-        function onVisibleChanged()
-        {
-            if (!control.visible)
+        if (inPip) {
+            pipWindow.close()
+            return
+        }
+        const serial = _loadSerial
+        const script = "(function(){" + fieryPip + "\nreturn showFieryVideo(" + JSON.stringify(target) + ");})()"
+        _webView.runJavaScript(script, WebEngineScript.ApplicationWorld, function(ok) {
+            if (!ok || serial !== control._loadSerial || control.inPip)
                 return
+            control.originalParent = _webView.parent
+            control.pipWindow = _pipComponent.createObject(control._hostWindow)
+            _webView.parent = control.pipWindow.player
+            control.pipWindow.show()
+        })
+    }
 
-            if (!_webView.visible && !_webView.recentlyAudible && !_mediaPlaying && !control.overviewMode)
-                _webView.lifecycleState = 1 // WebEngineView.Frozen
+    function returnVideo()
+    {
+        if (!inPip)
+            return
+        const owner = splitView.ownerView
+        if (owner.privateMode !== browserProfile.offTheRecord)
+            owner.privateMode = browserProfile.offTheRecord
+        const index = owner.tabIndex(owner.activeView, splitView)
+        pipWindow.close()
+        if (index >= 0) {
+            owner.activeView.setCurrentIndex(index)
+            splitView.currentIndex = splitIndex
+            _webView.forceActiveFocus()
+            _hostWindow.raise()
+            _hostWindow.requestActivate()
+        }
+    }
+
+    Component
+    {
+        id: _pipComponent
+        Maui.BaseWindow
+        {
+            visible: false
+            title: control.title
+            flags: Qt.Window | Qt.WindowStaysOnTopHint
+            width: Math.max(minimumWidth, control._hostWindow.width / 3)
+            height: Math.max(minimumHeight, width * 9 / 16)
+            footer: ToolButton
+            {
+                text: i18n("Return to Tab")
+                icon.name: "go-previous"
+                onClicked: control.returnVideo()
+            }
+            readonly property alias player: _player
+            Item { id: _player; anchors.fill: parent }
+            onClosing: {
+                _webView.parent = control.originalParent
+                control.pipWindow = null
+                control.originalParent = null
+                _webView.runJavaScript("globalThis.restoreFieryVideo?.()", WebEngineScript.ApplicationWorld, function() {})
+                destroy()
+            }
+        }
+    }
+
+    Maui.Holder
+    {
+        anchors.fill: parent
+        visible: control.inPip
+        title: i18n("Playing in Picture-in-Picture")
+        Action
+        {
+            text: i18n("Return to Tab")
+            onTriggered: control.returnVideo()
+        }
+    }
+
+    readonly property var siteRule: browserProfile && !browserProfile.offTheRecord
+        ? root.siteRules[_requestInterceptor.siteKey(_webView.url)] || {} : {}
+    readonly property bool blockAds: appSettings.adBlockEnabled && !siteRule.allowAds
+    property int captureCount: 0
+    property bool _edited: false
+    property int _wakeLocks: 0
+    property bool _crashed: false
+    readonly property bool _canFreeze: !tabSelected && !overviewMode && !inPip && !_webView.visible
+        && !_webView.loading && !_webView.recentlyAudible && !_mediaPlaying && !_wakeLocks
+        && !_crashed && !_webFullScreen && !_isSleeping && !captureCount
+        && _webView.url.toString().length > 0 && _webView.url.toString() !== "about:blank"
+        && _webView.recommendedState !== WebEngineView.LifecycleState.Active
+    readonly property bool canDiscard: _canFreeze && !_edited
+        && !(splitView && splitView.pinned && appSettings.keepPinnedLoaded)
+        && _webView.recommendedState === WebEngineView.LifecycleState.Discarded
+
+    function discard()
+    {
+        if (!canDiscard)
+            return
+        _isSleeping = true
+        _webView.lifecycleState = WebEngineView.LifecycleState.Discarded
+        _isSleeping = _webView.lifecycleState === WebEngineView.LifecycleState.Discarded
+    }
+
+    on_CanFreezeChanged: {
+        if (!_isSleeping)
+            _webView.lifecycleState = _canFreeze ? WebEngineView.LifecycleState.Frozen : WebEngineView.LifecycleState.Active
+    }
+
+    onTabSelectedChanged: {
+        if (tabSelected && _webView) {
+            _webView.lifecycleState = WebEngineView.LifecycleState.Active
+            _isSleeping = false
         }
     }
     property bool tabSelected: true
@@ -89,22 +192,14 @@ Maui.SplitViewItem
     property bool overviewMode: false
     property bool _returningFromOverview: false
     property bool _mediaPlaying: false
+    property bool videoPlaying: false
     property int _surfaceResyncNudge: 0
     property var splitView: null
     property int splitIndex: -1
     padding: 0
-    onOverviewModeChanged:
-    {
+    onOverviewModeChanged: {
         if (overviewMode)
-        {
             _returningFromOverview = true
-            _sleepTimer.stop()
-            _isSleeping = false
-        }
-        else if (!control.visible && appSettings.tabSleepEnabled && !_webView.recentlyAudible && !_mediaPlaying)
-        {
-            _sleepTimer.restart()
-        }
     }
 
     function capturePreview()
@@ -269,18 +364,9 @@ Maui.SplitViewItem
 
     Timer
     {
-        id: _sleepTimer
-        repeat: false
+        running: appSettings.tabSleepEnabled && control.canDiscard
         interval: Math.max(1, appSettings.tabSleepDelay) * 60000
-        onTriggered:
-        {
-            const u = _webView.url.toString()
-            if (!control.overviewMode && u.length > 0 && u !== "about:blank" && !_webView.loading)
-            {
-                _webView.lifecycleState = 2 // WebEngineView.Discarded — frees GPU+CPU memory
-                control._isSleeping = true
-            }
-        }
+        onTriggered: control.discard()
     }
 
     ToolButton
@@ -369,6 +455,7 @@ Maui.SplitViewItem
         id: _menu
         webView: _webView
         webFullScreen: control._webFullScreen
+        sourcePane: control
     }
 
     FB.FileDialog
@@ -632,7 +719,7 @@ Maui.SplitViewItem
         anchors.bottomMargin: _surfaceResyncNudge
         visible: {
             const u = _webView.url.toString()
-            return (tabSelected || _webView.recentlyAudible || _mediaPlaying) && u.length > 0 && u !== "about:blank"
+            return !control._crashed && (control.inPip || tabSelected || _webView.recentlyAudible || _mediaPlaying) && u.length > 0 && u !== "about:blank"
         }
 
         profile: control.browserProfile
@@ -643,7 +730,7 @@ Maui.SplitViewItem
         {
             const u = _webView.url.toString()
             const isBlank = u === "" || u === "about:blank"
-            if (isBlank || appSettings.forceDarkMode)
+            if (isBlank || (control.siteRule.dark === undefined ? appSettings.forceDarkMode : control.siteRule.dark))
                 return Qt.rgba(Maui.Theme.backgroundColor.r,
                                Maui.Theme.backgroundColor.g,
                                Maui.Theme.backgroundColor.b, 1.0)
@@ -1123,7 +1210,21 @@ Maui.SplitViewItem
 
         onJavaScriptConsoleMessage: function(level, message, lineNumber, sourceId)
         {
-            if (message === "__FIERY_CRED_ARMED__" && !_webView.profile.offTheRecord) {
+            if (message === "__FIERY_PIP_ENDED__" && control.inPip)
+                control.pipWindow.close()
+            else if (message === "__FIERY_CAPTURE_STARTED__")
+                control.captureCount++
+            else if (message === "__FIERY_CAPTURE_STOPPED__")
+                control.captureCount = Math.max(0, control.captureCount - 1)
+            else if (message === "__FIERY_READER_OPENED__" || message === "__FIERY_READER_CLOSED__")
+                control.readerActive = message === "__FIERY_READER_OPENED__"
+            else if (message === "__FIERY_EDITED__")
+                control._edited = true
+            else if (message === "__FIERY_WAKE_LOCK__")
+                control._wakeLocks++
+            else if (message === "__FIERY_WAKE_RELEASE__")
+                control._wakeLocks = Math.max(0, control._wakeLocks - 1)
+            else if (message === "__FIERY_CRED_ARMED__" && !_webView.profile.offTheRecord) {
                 control._savePromptPending = true
                 control._savePromptMiss = 0
                 _savePromptTimer.restart()
@@ -1158,11 +1259,36 @@ Maui.SplitViewItem
             }
         }
 
+        onRenderProcessTerminated: function(status, exitCode) {
+            if (status === WebEngineView.NormalTerminationStatus || control._isSleeping
+                    || lifecycleState === WebEngineView.LifecycleState.Discarded)
+                return
+            if (control.inPip)
+                control.pipWindow.close()
+            control._crashed = true
+            control.videoPlaying = false
+            control.captureCount = 0
+            control.readerActive = false
+            control._mediaPlaying = false
+            portalInhibit.setInhibited(control, false)
+        }
+
         onLoadingChanged: function(loadingInfo)
         {
             if(loadingInfo.status === WebEngineView.LoadSucceededStatus)
             {
                 control._loadFailed = false
+                if (/^(https?|file):/i.test(_webView.url.toString())) {
+                    const serial = control._loadSerial
+                    _webView.runJavaScript("(function(){" + fieryReaderCheck + "\nreturn isProbablyReaderable(document);})()",
+                                           WebEngineScript.ApplicationWorld, function(result) {
+                        if (control._loadSerial === serial)
+                            control.readerAvailable = result === true
+                    })
+                    if (control.blockAds && appSettings.cosmeticFiltering && _requestInterceptor.filterListsSupported
+                            && /^https?:/i.test(_webView.url.toString()))
+                        control.applyCosmeticFilters()
+                }
                 const offTheRecord = _webView.profile && _webView.profile.offTheRecord
                 if (!offTheRecord)
                     Fiery.History.appendUrl(control.url, control.title)
@@ -1172,9 +1298,9 @@ Maui.SplitViewItem
                     _webView.runJavaScript(_webView._cookieBannerScript)
                 if (appSettings.subscribeBlockerEnabled)
                     _webView.runJavaScript(_webView._subscribeBlockerScript)
-                if (appSettings.adblockDetectionBlockerEnabled)
+                if (appSettings.adblockDetectionBlockerEnabled && !control.siteRule.allowAds)
                     _webView.runJavaScript(_webView._adblockDetectionScript)
-                if (appSettings.adBlockEnabled && _webView.url.toString().indexOf("youtube.com") !== -1)
+                if (control.blockAds && _webView.url.toString().indexOf("youtube.com") !== -1)
                     _webView.runJavaScript(_webView._youtubeAdBlockScript)
                 if (!_webView.profile.offTheRecord)
                     _webView.runJavaScript(_webView._drmDetectionScript)
@@ -1220,7 +1346,15 @@ Maui.SplitViewItem
                 control._faviconPageUrl = ""
                 control._loadFailed = false
                 control._drmNotified = false
+                if (control.inPip)
+                    control.pipWindow.close()
                 control._loadSerial += 1
+                control._crashed = false
+                control._edited = false
+                control._wakeLocks = 0
+                control.captureCount = 0
+                control.readerAvailable = false
+                control.readerActive = false
                 control._autofillPromptPending = false
 
                 // Harvest any credential the watcher recorded before the page unloads.
@@ -1282,7 +1416,7 @@ Maui.SplitViewItem
             if(!request.userInitiated)
                 return;
 
-            _appView.browserView.openTab(request.requestedUrl.toString())
+            control.splitView.ownerView.openTab(request.requestedUrl.toString(), null, false, control.splitView)
         }
 
         onFullScreenRequested: function(request)
@@ -1372,7 +1506,9 @@ Maui.SplitViewItem
         settings.javascriptCanAccessClipboard : appSettings.javascriptCanAccessClipboard
         settings.javascriptCanOpenWindows : appSettings.javascriptCanOpenWindows
         settings.javascriptCanPaste : false
-        settings.javascriptEnabled : appSettings.javascriptEnabled
+        settings.forceDarkMode: control.siteRule.dark === true
+        settings.javascriptEnabled: control.siteRule.javascript === undefined
+                                    ? appSettings.javascriptEnabled : control.siteRule.javascript
         settings.linksIncludedInFocusChain : true
         settings.localContentCanAccessFileUrls : false
         settings.localContentCanAccessRemoteUrls : false
@@ -1413,6 +1549,47 @@ Maui.SplitViewItem
                 "+'::-webkit-scrollbar-corner{background:transparent!important;}';" +
                 "})();"
         }
+    }
+
+    property bool readerAvailable: false
+    property bool readerActive: false
+
+    function toggleReader()
+    {
+        const labels = {time: i18n("min read"), font: i18n("Typeface"), exit: i18n("Exit Reader View")}
+        const code = "(function(){" + fieryReader + "\nreturn toggleReader(" + JSON.stringify(labels) + ");})()"
+        _webView.runJavaScript(code, WebEngineScript.ApplicationWorld, function(ok) {
+            if (!ok)
+                root.notify("dialog-information", i18n("Reader View"), i18n("No article found on this page."), [])
+        })
+    }
+
+    function applyCosmeticFilters()
+    {
+        const serial = _loadSerial
+        _webView.runJavaScript(`(() => {
+            const classes = new Set(), ids = new Set();
+            for (const node of document.querySelectorAll("[class],[id]")) {
+                if (node.id) ids.add(node.id);
+                for (const name of node.classList) classes.add(name);
+                if (ids.size + classes.size > 10000) break;
+            }
+            return [[...classes].join(" "), [...ids].join(" ")];
+        })()`, WebEngineScript.ApplicationWorld, function(tokens) {
+            if (!tokens || serial !== control._loadSerial || !control.blockAds || !appSettings.cosmeticFiltering)
+                return
+            const selectors = _requestInterceptor.selectors(_webView.url, tokens[0], tokens[1])
+            if (!selectors || selectors === "[]")
+                return
+            _webView.runJavaScript(`(() => {
+                const style = document.createElement("style");
+                document.documentElement.append(style);
+                for (const selector of ${selectors}) {
+                    if (!/[{}]/.test(selector) && CSS.supports("selector(" + selector + ")"))
+                        style.sheet.insertRule(selector + "{display:none!important}");
+                }
+            })()`, WebEngineScript.ApplicationWorld, function() {})
+        })
     }
 
     property bool _loadFailed: false
@@ -1505,10 +1682,13 @@ Maui.SplitViewItem
         onTriggered:
         {
             _webView.runJavaScript(
-                "(function(){return Array.from(document.querySelectorAll(\"video,audio\")).some(function(m){return !m.paused&&!m.ended&&m.readyState>=2;});})()",
+                "(() => {const playing = m => !m.paused && !m.ended && m.readyState >= 2;" +
+                "return Array.from(document.querySelectorAll('video')).some(playing) ? 'video' :" +
+                "Array.from(document.querySelectorAll('audio')).some(playing) ? 'audio' : '';})()",
                 function(result)
                 {
-                    const playing = result === true
+                    control.videoPlaying = result === "video"
+                    const playing = control.videoPlaying || result === "audio"
                     if (control._mediaPlaying !== playing)
                     {
                         control._mediaPlaying = playing
@@ -1519,7 +1699,11 @@ Maui.SplitViewItem
     }
 
     Component.onCompleted: portalInhibit.setInhibited(control, control._mediaPlaying)
-    Component.onDestruction: portalInhibit.setInhibited(control, false)
+    Component.onDestruction: {
+        if (inPip)
+            pipWindow.close()
+        portalInhibit.setInhibited(control, false)
+    }
 
     onVisibleChanged:
     {
@@ -1527,33 +1711,27 @@ Maui.SplitViewItem
         {
             const returningFromOverview = _returningFromOverview
             _returningFromOverview = false
-            // Cancel any pending sleep countdown and clear the sleeping flag.
-            _sleepTimer.stop()
-            _isSleeping = false
-            // Restore full rendering when the tab is brought to the foreground.
-            _webView.lifecycleState = 0 // WebEngineView.Active
             if (!returningFromOverview)
                 Qt.callLater(control.capturePreview)
             if (control._autofillPromptPending)
                 Qt.callLater(control._requestAutofillPromptCheck)
         }
-        else if (!_webView.recentlyAudible && !_mediaPlaying)
-        {
-            // Freeze the renderer while the tab is hidden: JavaScript timers,
-            // animations, and GPU compositing are paused, cutting CPU/GPU load
-            // for background tabs to near-zero.  Pages stay in memory and resume
-            // instantly when the tab is selected again.
-            // Skip if the tab is playing audio so background media keeps running.
-            if (!control.overviewMode)
-                _webView.lifecycleState = 1 // WebEngineView.Frozen
-            // Start the sleep countdown: if the tab stays hidden long enough,
-            // the timer will discard the page entirely to reclaim more memory.
-            if (appSettings.tabSleepEnabled && !control.overviewMode)
-                _sleepTimer.restart()
-        }
     }
 
-
+    Maui.Holder
+    {
+        anchors.fill: parent
+        visible: control._crashed
+        emoji: "dialog-warning"
+        title: i18n("This tab crashed")
+        body: i18n("Reload the page to try again.")
+        Action
+        {
+            text: i18n("Reload")
+            icon.name: "view-refresh"
+            onTriggered: _webView.reload()
+        }
+    }
 
     // Status bar: shows the URL of any link currently under the cursor.
     // Positioned at the bottom-left, overlaying the page content, matching
@@ -1561,8 +1739,8 @@ Maui.SplitViewItem
     Rectangle
     {
         z: 5
-        anchors.left: _webView.left
-        anchors.bottom: _webView.bottom
+        anchors.left: control.inPip ? parent.left : _webView.left
+        anchors.bottom: control.inPip ? parent.bottom : _webView.bottom
         visible: control._hoveredUrl.length > 0
 
         width: Math.min(_statusLabel.implicitWidth + Maui.Style.space.medium * 2,
@@ -1593,7 +1771,7 @@ Maui.SplitViewItem
     Maui.Holder
     {
         anchors.fill: parent
-        visible: control.url.toString().length <= 0
+        visible: !control._crashed && control.url.toString().length <= 0
         emoji: "internet-web-browser"
 
         title: i18n("Start Browsing")

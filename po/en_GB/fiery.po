@@ -591,6 +591,144 @@ msgstr ""
 "local network IP addresses, but remote hosts can also see your local network "
 "IP address."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Exit Reader View"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Lazy Tab Loading"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Load restored tabs only when you select them."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Keep Pinned Tabs Loaded"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "No article found on this page."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Prevent pinned tabs from being discarded to free memory."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Reload the page to try again."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "This tab crashed"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Try Reader View"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Typeface"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Unload Tab"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Cosmetic Filtering"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Hide ad containers and empty spaces after reloading the page."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Automatic Filter Updates"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Check for updates to EasyList and EasyPrivacy daily."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Filter Lists"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Download the latest EasyList and EasyPrivacy filters."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Update"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Content Blocking"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Apply the ad blocker to this site after reloading."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Third-Party Cookies"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Override the browser’s cookie policy for this site."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Allow this site to run scripts after reloading."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Force Dark Mode"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Display this site in dark mode after reloading."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "On"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Off"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Override the HTTP User-Agent header. Leave empty to use the default."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Site Data"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Default"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "User Agent"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Clear"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min read"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

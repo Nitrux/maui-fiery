@@ -585,6 +585,144 @@ msgstr ""
 "컬 네트워크 사설 IP 주소를 사용할 수도 있으나, 원격 호스트에서 로컬 네트워크 "
 "IP 주소를 볼 수도 있습니다."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "읽기 모드 종료"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "탭 지연 로딩"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "복원된 탭을 선택할 때만 불러옵니다."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "고정된 탭을 메모리에 유지"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "이 페이지에서 기사를 찾을 수 없습니다."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "메모리를 확보할 때 고정된 탭을 삭제하지 않습니다."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "페이지를 새로 고쳐 다시 시도하세요."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "이 탭이 비정상적으로 종료되었습니다"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "읽기 모드 사용해 보기"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "글꼴"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "메모리에서 탭 해제"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "요소 숨김 필터링"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "페이지를 새로 고치면 광고 영역과 빈 공간을 숨깁니다."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "필터 자동 업데이트"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "매일 EasyList 및 EasyPrivacy 업데이트를 확인합니다."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "필터 목록"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "최신 EasyList 및 EasyPrivacy 필터를 다운로드합니다."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "업데이트"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "콘텐츠 차단"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "새로 고친 후 이 사이트에 광고 차단기를 적용합니다."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "타사 쿠키"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "이 사이트에 적용할 브라우저 쿠키 정책을 변경합니다."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "새로 고친 후 이 사이트에서 스크립트를 실행하도록 허용합니다."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "다크 모드 강제 적용"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "새로 고친 후 이 사이트를 다크 모드로 표시합니다."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "켜기"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "끄기"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "HTTP User-Agent 헤더를 변경합니다. 기본값을 사용하려면 비워 두세요."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "사이트 데이터"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "페이지에서 볼 수 있는 쿠키: %1 · 로컬 저장소 항목: %2 · 세션 항목: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "기본값"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "사용자 에이전트"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "지우기"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "분 소요"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

@@ -592,6 +592,144 @@ msgstr ""
 "uporablja tudi lokalne mrežne naslove IP, a oddaljeni gostitelji vidijo tudi "
 "lokalne mrežne naslove IP."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Zapusti bralni pogled"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Odloženo nalaganje zavihkov"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Obnovljene zavihke naloži šele, ko jih izberete."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Ohrani pripete zavihke naložene"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Na tej strani ni bilo mogoče najti članka."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Prepreči odstranjevanje pripetih zavihkov iz pomnilnika za sprostitev prostora."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Za ponovni poskus znova naložite stran."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Ta zavihek se je sesul"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Preizkusi bralni pogled"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Pisava"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Odstrani zavihek iz pomnilnika"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kozmetično filtriranje"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Po ponovnem nalaganju strani skrij oglasne bloke in prazne prostore."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Samodejno posodabljanje filtrov"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Vsak dan preveri, ali so na voljo posodobitve seznamov EasyList in EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Seznami filtrov"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Prenesi najnovejše filtre s seznamov EasyList in EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Posodobi"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Blokiranje vsebine"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Po ponovnem nalaganju uporabi zaviralnik oglasov na tem spletišču."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Piškotki tretjih oseb"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Preglasi pravila brskalnika za piškotke na tem spletišču."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Po ponovnem nalaganju dovoli temu spletišču izvajanje skriptov."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Vsili temni način"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Po ponovnem nalaganju prikaži to spletišče v temnem načinu."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Vklopljeno"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Izklopljeno"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Preglasi glavo HTTP User-Agent. Za privzeto vrednost pustite polje prazno."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Podatki spletišča"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Piškotki, vidni strani: %1 · Vnosi v lokalni shrambi: %2 · Vnosi seje: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Privzeto"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Uporabniški agent"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Počisti"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min branja"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

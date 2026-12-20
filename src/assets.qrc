@@ -1,6 +1,11 @@
 <RCC>
     <qresource prefix="/">       
         <file>db/script.sql</file>
+        <file>reader/Readability-readerable.js</file>
+        <file>reader/Readability.js</file>
+        <file>reader/view.js</file>
+        <file>tabguard.js</file>
+        <file>pip.js</file>
         <file alias="knotifications6/fiery.notifyrc">fiery.notifyrc</file>
     </qresource>
 </RCC>

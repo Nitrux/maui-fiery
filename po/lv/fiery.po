@@ -590,3 +590,141 @@ msgstr ""
 "„WebRTC“ ierobežo tikai līdz publiskām IP adresēm. Kad izslēgts „WebRTC“ var "
 "izmantot arī lokālā tīkla IP adreses, tomēr tādā gadījumā arī attālais "
 "resursdators var redzēt jūsu lokālo tīkla IP adresi."
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Iziet no lasīšanas skata"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Atliktā ciļņu ielāde"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Ielādēt atjaunotās cilnes tikai tad, kad tās atlasāt."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Saglabāt piespraustās cilnes atmiņā"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Šajā lapā nav atrasts neviens raksts."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Neizņemt piespraustās cilnes no atmiņas, lai atbrīvotu vietu."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Pārlādējiet lapu, lai mēģinātu vēlreiz."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Šī cilne avarēja"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Izmēģināt lasīšanas skatu"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Fonts"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Izņemt cilni no atmiņas"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kosmētiskā filtrēšana"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Pēc lapas pārlādēšanas paslēpt reklāmu blokus un tukšās vietas."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Automātiska filtru atjaunināšana"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Katru dienu pārbaudīt, vai ir pieejami EasyList un EasyPrivacy atjauninājumi."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Filtru saraksti"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Lejupielādēt jaunākos EasyList un EasyPrivacy filtrus."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Atjaunināt"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Satura bloķēšana"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Pēc pārlādēšanas šajā vietnē lietot reklāmu bloķētāju."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Trešo pušu sīkdatnes"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Mainīt pārlūka sīkdatņu politiku šai vietnei."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Pēc pārlādēšanas ļaut šai vietnei izpildīt skriptus."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Piespiedu tumšais režīms"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Pēc pārlādēšanas rādīt šo vietni tumšajā režīmā."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Ieslēgts"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Izslēgts"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Aizstāt HTTP galveni „User-Agent“. Lai izmantotu noklusējuma vērtību, atstājiet lauku tukšu."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Vietnes dati"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Lapai redzamās sīkdatnes: %1 · Vietējās krātuves ieraksti: %2 · Sesijas ieraksti: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Noklusējums"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Lietotāja aģents"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Notīrīt"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min lasīšanai"

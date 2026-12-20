@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QObject>
+#include <QVariantMap>
 #include <QQuickItem>
 #include <QQuickWebEngineProfile>
 #include <QWebEngineUrlRequestInterceptor>
@@ -17,6 +18,7 @@ class FieryWebProfile : public QQuickWebEngineProfile
 {
     Q_OBJECT
     Q_PROPERTY(QWebEngineUrlRequestInterceptor *urlInterceptor WRITE setUrlInterceptor READ urlInterceptor NOTIFY urlInterceptorChanged)
+    Q_PROPERTY(QVariantMap siteRules MEMBER m_siteRules NOTIFY siteRulesChanged)
     Q_PROPERTY(bool blockThirdPartyCookies READ blockThirdPartyCookies WRITE setBlockThirdPartyCookies NOTIFY blockThirdPartyCookiesChanged)
     Q_PROPERTY(QStringList thirdPartyCookiesWhitelist READ thirdPartyCookiesWhitelist WRITE setThirdPartyCookiesWhitelist NOTIFY thirdPartyCookiesWhitelistChanged)
 
@@ -34,6 +36,7 @@ public:
 
 Q_SIGNALS:
     void urlInterceptorChanged();
+    void siteRulesChanged();
     void blockThirdPartyCookiesChanged();
     void thirdPartyCookiesWhitelistChanged();
     void downloadFinished(DownloadItem *download);
@@ -47,6 +50,7 @@ private:
          // A valid property needs a read function, and there is no getter in QQuickWebEngineProfile
          // so store a pointer ourselves
     QWebEngineUrlRequestInterceptor *m_urlInterceptor = nullptr;
+    QVariantMap m_siteRules;
     bool        m_blockThirdPartyCookies = false;
     QStringList m_thirdPartyCookiesWhitelist;
 

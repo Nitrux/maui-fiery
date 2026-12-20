@@ -48,6 +48,7 @@ FieryWebProfile::FieryWebProfile(QObject *parent)
         QDir().rmdir(defaultBase);                  // …/Maui/fiery  (only if now empty)
         QDir().rmdir(orgDir);                       // …/Maui        (only if now empty)
     }
+    connect(this, &FieryWebProfile::siteRulesChanged, this, &FieryWebProfile::updateCookieFilter);
     connect(this, &QQuickWebEngineProfile::downloadRequested, this, &FieryWebProfile::handleDownload);
     connect(this, &QQuickWebEngineProfile::downloadFinished, this, &FieryWebProfile::handleDownloadFinished);
     connect(this, &QQuickWebEngineProfile::presentNotification, this, &FieryWebProfile::showNotification);
@@ -132,17 +133,27 @@ void FieryWebProfile::showNotification(QWebEngineNotification *webNotification)
 
 void FieryWebProfile::updateCookieFilter()
 {
-    if (!m_blockThirdPartyCookies) {
+    QMap<QString, bool> exceptions;
+    for (auto it = m_siteRules.cbegin(); it != m_siteRules.cend(); ++it) {
+        const auto rule = it.value().toMap();
+        if (rule.contains("cookies"))
+            exceptions.insert(it.key().mid(1), rule.value("cookies").toBool());
+    }
+    if (!m_blockThirdPartyCookies && exceptions.isEmpty()) {
         cookieStore()->setCookieFilter(nullptr);
         return;
     }
     // Capture whitelist by value so the lambda stays valid after the property changes.
     const QStringList whitelist = m_thirdPartyCookiesWhitelist;
-    cookieStore()->setCookieFilter([whitelist](const QWebEngineCookieStore::FilterRequest &req) -> bool {
+    cookieStore()->setCookieFilter([whitelist, exceptions, block = m_blockThirdPartyCookies](const QWebEngineCookieStore::FilterRequest &req) -> bool {
         if (!req.thirdParty)
             return true;
         // Allow third-party cookies when the page's host matches a whitelisted domain.
-        const QString host = req.firstPartyUrl.host();
+        const QString host = req.firstPartyUrl.host().toLower();
+        if (exceptions.contains(host))
+            return exceptions.value(host);
+        if (!block)
+            return true;
         for (const QString &allowed : whitelist) {
             if (!allowed.isEmpty() && (host == allowed || host.endsWith(QLatin1Char('.') + allowed)))
                 return true;

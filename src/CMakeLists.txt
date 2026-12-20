@@ -104,3 +104,22 @@ target_link_libraries(${PROJECT_NAME}
 
     Qt::WebEngineCore
     Qt::WebEngineQuick)
+
+find_program(CARGO_EXECUTABLE cargo)
+if(CARGO_EXECUTABLE AND NOT CMAKE_CROSSCOMPILING)
+    find_package(Qt6 REQUIRED COMPONENTS Concurrent)
+    set(filter_dir "${CMAKE_CURRENT_SOURCE_DIR}/adblock")
+    set(filter_lib "${CMAKE_CURRENT_BINARY_DIR}/cargo/release/${CMAKE_STATIC_LIBRARY_PREFIX}fiery_adblock${CMAKE_STATIC_LIBRARY_SUFFIX}")
+    add_custom_command(OUTPUT "${filter_lib}"
+        COMMAND "${CARGO_EXECUTABLE}" build --release --locked
+            --manifest-path "${filter_dir}/Cargo.toml"
+            --target-dir "${CMAKE_CURRENT_BINARY_DIR}/cargo"
+        DEPENDS adblock/Cargo.toml adblock/Cargo.lock adblock/lib.rs
+        VERBATIM)
+    add_custom_target(fiery_filters DEPENDS "${filter_lib}")
+    add_dependencies(${PROJECT_NAME} fiery_filters)
+    target_compile_definitions(${PROJECT_NAME} PRIVATE FIERY_ADBLOCK)
+    target_link_libraries(${PROJECT_NAME} PRIVATE Qt6::Concurrent "${filter_lib}" ${CMAKE_DL_LIBS})
+else()
+    message(WARNING "Native Cargo build unavailable. Fiery will use hosts-only filtering.")
+endif()

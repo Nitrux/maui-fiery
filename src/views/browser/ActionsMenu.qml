@@ -11,6 +11,7 @@ Maui.ContextualMenu
     id: control
     property ContextMenuRequest request
     property WebEngineView webView
+    property var sourcePane
 
     property bool isValidUrl: request && request.linkUrl != "" // not strict equality
     property bool isAudio: request && request.mediaType === ContextMenuRequest.MediaTypeAudio
@@ -164,7 +165,7 @@ Maui.ContextualMenu
         visible: control.isValidUrl
         onTriggered:
         {
-            openTab(control.request.linkUrl)
+            sourcePane.splitView.ownerView.openTab(control.request.linkUrl.toString(), null, false, sourcePane.splitView)
         }
     }
 
@@ -248,7 +249,7 @@ Maui.ContextualMenu
         text: i18n("Open Image")
         onTriggered:
         {
-            openTab(control.request.mediaUrl)
+            sourcePane.splitView.ownerView.openTab(control.request.mediaUrl.toString(), null, false, sourcePane.splitView)
         }
     }
 
@@ -325,6 +326,15 @@ Maui.ContextualMenu
     {
         height: visible ? implicitHeight : -control.spacing
         visible: webView.settings.javascriptEnabled && control.interactiveMedia && control.isVideo
+    }
+
+    MenuItem
+    {
+        height: visible ? implicitHeight : -control.spacing
+        visible: webView.settings.javascriptEnabled && control.interactiveMedia && control.isVideo
+        text: sourcePane.inPip ? i18n("Return to Tab") : i18n("Picture-in-Picture")
+        enabled: !control.webFullScreen
+        onTriggered: sourcePane.inPip ? sourcePane.returnVideo() : sourcePane.togglePip(control.contextElemId)
     }
 
     MenuItem

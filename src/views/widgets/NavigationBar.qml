@@ -180,6 +180,19 @@ BrowserTabViewButton
     {
         anchors.fill: parent
 
+        Maui.Icon
+        {
+            readonly property var tab: control.tabView.contentModel.get(control.mindex)
+            visible: !!tab && tab.capturing
+            source: "media-record"
+            color: Maui.Theme.negativeTextColor
+            width: Maui.Style.iconSizes.small
+            height: width
+            anchors.right: parent.right
+            anchors.bottom: parent.bottom
+            z: 1
+        }
+
         // Favicon — shown when pinned and not audible.
         Maui.Icon
         {
@@ -289,7 +302,7 @@ BrowserTabViewButton
     {
         id: _closeTabAction
         text: i18n("Close")
-        onTriggered: control.tabView.closeTab(control.mindex)
+        onTriggered: control.tabView.closeTabClicked(control.mindex)
     }
 
     Maui.ContextualMenu
@@ -304,6 +317,25 @@ BrowserTabViewButton
         MenuItem
         {
             action: _pinTabAction
+        }
+
+        MenuItem
+        {
+            text: i18n("Close Duplicate Tabs")
+            onTriggered: {
+                const tab = control.tabView.tabAt(control.mindex)
+                if (tab)
+                    tab.ownerView.closeDuplicates(control.tabView, tab)
+            }
+        }
+
+        MenuItem
+        {
+            text: i18n("Unload Tab")
+            readonly property var tab: control.mindex >= 0 && control.mindex < control.tabView.count
+                ? control.tabView.tabAt(control.mindex) : null
+            enabled: tab && tab.canDiscard
+            onTriggered: tab.discard()
         }
 
         MenuSeparator

@@ -586,3 +586,141 @@ msgstr ""
 "WebRTC केवलं सार्वजनिक IP-सङ्केतेषु एव सीमितं करोति । यदा अक्षमं भवति तदा WebRTC "
 "स्थानीयजालस्य IP-सङ्केतानां अपि उपयोगं कर्तुं शक्नोति, परन्तु दूरस्थ-होस्ट्-जनाः अपि भवतः "
 "स्थानीय-जाल-IP-सङ्केतं द्रष्टुं शक्नुवन्ति ।"
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "पठनदृश्यात् निर्गच्छतु"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "आवश्यकतानुसारं ट्याब्-पत्राणाम् आरोपणम्"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "पुनःस्थापितानि ट्याब्-पत्राणि चयनसमये एव आरोपयतु।"
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "पिनकृतानि ट्याब्-पत्राणि स्मृतौ स्थापयतु"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "अस्मिन् पृष्ठे कोऽपि लेखः न प्राप्तः।"
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "स्मृतिं मुक्तां कर्तुं पिनकृतानि ट्याब्-पत्राणि मा निष्कासयतु।"
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "पुनः प्रयत्नाय पृष्ठं पुनः आरोपयतु।"
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "एतत् ट्याब्-पत्रं कार्यं कर्तुं विरतम्"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "पठनदृश्यं प्रयतताम्"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "अक्षरशैली"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "ट्याब्-पत्रं स्मृतेः निष्कासयतु"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "दृश्यपरिष्करणम्"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "पृष्ठस्य पुनरारोपणानन्तरं विज्ञापनस्थानानि रिक्तस्थानानि च गोपयतु।"
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "छानकानां स्वचालितम् अद्यतनीकरणम्"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "प्रतिदिनम् EasyList तथा EasyPrivacy इत्यनयोः अद्यतनानि परीक्षताम्।"
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "छानकसूच्यः"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "EasyList तथा EasyPrivacy इत्यनयोः नवीनतमान् छानकान् अवतारयतु।"
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "अद्यतनीकरोतु"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "सामग्रीनिरोधः"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "पुनरारोपणानन्तरम् अस्मिन् जालस्थाने विज्ञापननिरोधकं प्रयोजयतु।"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "तृतीयपक्षस्य कुकीज्"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "अस्य जालस्थानस्य कृते ब्राउजरस्य कुकीनीतिं परिवर्तयतु।"
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "पुनरारोपणानन्तरम् अस्मै जालस्थानाय स्क्रिप्ट्-चालनस्य अनुमतिं ददातु।"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "अन्धकारविधिं बलात् प्रयोजयतु"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "पुनरारोपणानन्तरम् इदं जालस्थानम् अन्धकारविधौ दर्शयतु।"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "सक्रियम्"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "निष्क्रियम्"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "HTTP User-Agent शीर्षकं परिवर्तयतु। पूर्वनिर्धारितमूल्यस्य प्रयोगाय रिक्तं त्यजतु।"
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "जालस्थानस्य दत्तांशः"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "पृष्ठाय दृश्यानि कुकीज्: %1 · स्थानीयसञ्चयस्य प्रविष्टयः: %2 · सत्रस्य प्रविष्टयः: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "पूर्वनिर्धारितम्"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "उपयोक्तृप्रतिनिधिः"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "मार्जयतु"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "निमेषाः पठनाय"

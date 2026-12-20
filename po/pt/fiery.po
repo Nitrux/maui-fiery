@@ -598,6 +598,144 @@ msgstr ""
 "desactivado, o WebRTC também poderá usar endereços IP da rede local, mas as "
 "máquinas remotas também poderão ver o seu endereço IP local."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Sair do modo de leitura"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Carregamento diferido de páginas"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Carregar as páginas restauradas apenas quando as selecionar."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Manter as páginas fixadas em memória"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Não foi encontrado nenhum artigo nesta página."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Impedir que as páginas fixadas sejam descartadas para libertar memória."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Recarregue a página para tentar novamente."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Esta página bloqueou"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Experimentar o modo de leitura"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Tipo de letra"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Libertar a página da memória"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Filtragem cosmética"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Ocultar os blocos de anúncios e os espaços vazios após recarregar a página."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Atualização automática dos filtros"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Procurar diariamente atualizações das listas EasyList e EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Listas de filtros"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Transferir os filtros mais recentes das listas EasyList e EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Atualizar"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Bloqueio de conteúdo"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Aplicar o bloqueador de anúncios a este sítio após recarregar a página."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Cookies de terceiros"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Substituir a política de cookies do navegador para este sítio."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Permitir que este sítio execute scripts após recarregar a página."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Forçar modo escuro"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Mostrar este sítio em modo escuro após recarregar a página."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Ativado"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Desativado"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Substituir o cabeçalho HTTP User-Agent. Deixe em branco para usar o valor predefinido."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Dados do sítio"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Cookies visíveis para a página: %1 · Entradas de armazenamento local: %2 · Entradas de sessão: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Predefinido"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Agente do utilizador"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Limpar"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min de leitura"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

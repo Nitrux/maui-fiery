@@ -97,8 +97,8 @@ msgstr ""
 msgid "Allow websites to access your microphone."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:595
-msgid "Allow websites to capture and hide the cursor (used in browser games)."
+#: src/views/widgets/SettingsDialog.qml:619
+msgid "Let sites lock and hide the pointer."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:581
@@ -121,14 +121,24 @@ msgstr ""
 msgid "Appearance"
 msgstr ""
 
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr ""
+
 #: src/views/widgets/SettingsDialog.qml:141
 msgid "Auto Save"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:401
-msgid ""
-"Automatically discard background tabs to free memory. The tab reloads when "
-"you switch back to it."
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Unload idle tabs to save memory. Select one to reload it."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:83
@@ -139,16 +149,12 @@ msgstr ""
 msgid "Automatically remove cookie consent popups and GDPR banners."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:696
-msgid ""
-"Automatically remove newsletter, subscription, and ad-blocker-detection "
-"overlays."
+#: src/views/widgets/SettingsDialog.qml:765
+msgid "Hide subscription and ad blocker pop-ups."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:829
-msgid ""
-"Automatically upgrade all HTTP requests to HTTPS. Pages that do not support "
-"HTTPS will fail to load."
+#: src/views/widgets/SettingsDialog.qml:898
+msgid "Sites without HTTPS won’t load."
 msgstr ""
 
 #: src/views/browser/ActionsMenu.qml:45
@@ -168,10 +174,8 @@ msgstr ""
 msgid "Block Third-Party Cookies"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:640
-msgid ""
-"Block requests to known ad and tracker domains, and skip video ads. Changes "
-"take effect after reload."
+#: src/views/widgets/SettingsDialog.qml:664
+msgid "Block ads and trackers. Reload pages to apply."
 msgstr ""
 
 #: src/views/widgets/ShortcutsDialog.qml:331
@@ -208,6 +212,10 @@ msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:183
 msgid "Change"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
 msgstr ""
 
 #: src/views/AppView.qml:147 src/views/browser/BrowserView.qml:664
@@ -291,6 +299,10 @@ msgstr ""
 msgid "Confirmation"
 msgstr ""
 
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr ""
+
 #: src/views/widgets/SettingsDialog.qml:220
 msgid "Control which features websites are allowed to use."
 msgstr ""
@@ -335,6 +347,10 @@ msgstr ""
 msgid "DNS over HTTPS"
 msgstr ""
 
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr ""
+
 #: src/views/browser/Browser.qml:1155
 msgid "DRM Content"
 msgstr ""
@@ -365,9 +381,8 @@ msgstr ""
 msgid "Developer"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:1032
-msgid ""
-"Display the password actions, password field, and username in the list."
+#: src/views/widgets/SettingsDialog.qml:1101
+msgid "Show usernames, password fields and actions."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:625
@@ -386,8 +401,16 @@ msgstr ""
 msgid "Domain"
 msgstr ""
 
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr ""
+
 #: src/views/widgets/SettingsDialog.qml:142
 msgid "Download files without asking each time."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
 msgstr ""
 
 #: src/views/AppView.qml:95 src/views/AppView.qml:285
@@ -420,16 +443,12 @@ msgstr ""
 msgid "Enable hardware-accelerated 3D graphics."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:486
-msgid ""
-"Enable playback of DRM-protected content (Netflix, etc.). Downloads the "
-"Widevine CDM from Google on first use."
+#: src/views/widgets/SettingsDialog.qml:510
+msgid "Download Widevine from Google on first use."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:843
-msgid ""
-"Encrypt DNS lookups to prevent snooping and tampering. Takes effect after "
-"restart."
+#: src/views/widgets/SettingsDialog.qml:912
+msgid "Encrypt DNS lookups after restart."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:110
@@ -465,6 +484,11 @@ msgstr ""
 msgid "Exit Private Browsing"
 msgstr ""
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr ""
+
 #: src/views/browser/ActionsMenu.qml:334
 msgid "Exit fullscreen"
 msgstr ""
@@ -486,6 +510,10 @@ msgstr ""
 msgid "Fill credentials for %1?"
 msgstr ""
 
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr ""
+
 #: src/views/widgets/SettingsDialog.qml:1182
 msgid "Filter saved credentials by domain."
 msgstr ""
@@ -493,6 +521,10 @@ msgstr ""
 #: src/views/browser/BrowserView.qml:2071
 #: src/views/widgets/ShortcutsDialog.qml:289
 msgid "Find In Page"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:958
@@ -521,9 +553,12 @@ msgstr ""
 msgid "Global Site Permissions"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:858
-msgid ""
-"HTTPS endpoint for the DNS resolver. Leave blank for Cloudflare (default)."
+#: src/views/widgets/SettingsDialog.qml:927
+msgid "HTTPS endpoint for the DNS resolver."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:983
+msgid "Leave blank for Cloudflare (default)."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:828
@@ -536,6 +571,10 @@ msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:1282
 msgid "Hide"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
 msgstr ""
 
 #: src/views/browser/ActionsMenu.qml:353
@@ -583,13 +622,24 @@ msgstr ""
 msgid "Jump to Tab"
 msgstr ""
 
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr ""
+
 #: src/views/browser/Browser.qml:482
 msgid "Leave This Page?"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:872
-msgid ""
-"Limit WebRTC to public IP addresses only, preventing local network IP leaks."
+#: src/views/widgets/SettingsDialog.qml:941
+msgid "Use only public IP addresses for WebRTC."
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:899
@@ -679,6 +729,10 @@ msgstr ""
 msgid "No Bookmarks"
 msgstr ""
 
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr ""
+
 #: src/views/browser/BrowserView.qml:417
 msgid "No certificate information is available."
 msgstr ""
@@ -696,8 +750,16 @@ msgstr ""
 msgid "Notifications"
 msgstr ""
 
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr ""
+
 #: src/views/history/HistoryView.qml:34 src/views/history/HistoryView.qml:52
 msgid "Oldest first"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
 msgstr ""
 
 #: src/controllers/fierywebprofile.cpp:123 src/views/AppView.qml:219
@@ -745,6 +807,14 @@ msgstr ""
 msgid "Open previous tabs on launch."
 msgstr ""
 
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr ""
+
 #: src/views/widgets/SettingsDialog.qml:123
 msgid "Override the browser identity string sent to websites."
 msgstr ""
@@ -763,6 +833,10 @@ msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:97
 msgid "Page loaded on startup and for new tabs."
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:1164
@@ -830,11 +904,8 @@ msgstr ""
 msgid "Pre-resolve DNS for links on the page to speed up navigation."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:738
-msgid ""
-"Prevent sites from setting cookies on behalf of domains other than the one "
-"you are visiting. Breaks some login flows on sites that delegate "
-"authentication to a third party."
+#: src/views/widgets/SettingsDialog.qml:807
+msgid "Block third-party cookies. Some sign-ins may fail."
 msgstr ""
 
 #: src/views/browser/BrowserView.qml:1813
@@ -854,11 +925,16 @@ msgstr ""
 msgid "Private Browsing"
 msgstr ""
 
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr ""
+
 #: src/views/browser/Browser.qml:480
 msgid "Prompt"
 msgstr ""
 
-#: src/views/browser/BrowserView.qml:2063
+#: src/views/browser/Browser.qml:1461
+#: src/views/browser/BrowserView.qml:1972
 msgid "Reader View"
 msgstr ""
 
@@ -866,10 +942,8 @@ msgstr ""
 msgid "Recent"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:682
-msgid ""
-"Redirect Google AMP pages to the original publisher URL, preventing Google "
-"from tracking your reading habits."
+#: src/views/widgets/SettingsDialog.qml:751
+msgid "Open original pages instead of AMP versions."
 msgstr ""
 
 #: src/views/browser/ActionsMenu.qml:85
@@ -877,12 +951,17 @@ msgid "Redo"
 msgstr ""
 
 #: src/views/browser/ActionsMenu.qml:63
+#: src/views/browser/Browser.qml:1621
 msgid "Reload"
 msgstr ""
 
 #: src/views/browser/BrowserView.qml:1994
 #: src/views/widgets/ShortcutsDialog.qml:204
 msgid "Reload Page"
+msgstr ""
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:1293
@@ -897,10 +976,8 @@ msgstr ""
 msgid "Remove Saved Credentials"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:654
-msgid ""
-"Remove UTM, fbclid, gclid, and other tracking tokens from URLs before the "
-"request is sent."
+#: src/views/widgets/SettingsDialog.qml:723
+msgid "Remove tracking codes from links before opening them."
 msgstr ""
 
 #: src/views/AppView.qml:261
@@ -949,8 +1026,8 @@ msgstr ""
 msgid "Retry"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:435
-msgid "Run JavaScript on web pages. Disabling this will break most sites."
+#: src/views/widgets/SettingsDialog.qml:459
+msgid "Most sites need JavaScript to work."
 msgstr ""
 
 #: src/views/browser/BrowserView.qml:480
@@ -1031,15 +1108,12 @@ msgstr ""
 msgid "Select all"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:626
-msgid ""
-"Send a DNT header asking sites not to track you. Compliance is voluntary."
+#: src/views/widgets/SettingsDialog.qml:650
+msgid "Ask sites not to track you. They may ignore this."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:668
-msgid ""
-"Send a Sec-GPC header asking sites not to sell or share your data. Legally "
-"binding in some jurisdictions."
+#: src/views/widgets/SettingsDialog.qml:737
+msgid "Ask sites not to sell or share your data."
 msgstr ""
 
 #: src/views/browser/BrowserView.qml:473
@@ -1077,16 +1151,12 @@ msgstr ""
 msgid "Show tabs"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:301
-msgid ""
-"Show the browser's built-in error page when a site fails to load due to a "
-"network error."
+#: src/views/widgets/SettingsDialog.qml:314
+msgid "Show an error page for network failures."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:315
-msgid ""
-"Signal a dark color scheme preference to web pages. Sites that support dark "
-"mode will switch automatically."
+#: src/views/widgets/SettingsDialog.qml:328
+msgid "Ask sites to use their dark theme."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:268
@@ -1148,14 +1218,16 @@ msgstr ""
 msgid "Subscribe and Ad-Block Popup Blocker"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:710
-msgid ""
-"Suppress \"please disable your ad blocker\" walls by spoofing ad-presence "
-"signals and removing detection overlays."
+#: src/views/widgets/SettingsDialog.qml:779
+msgid "Bypass prompts to disable your ad blocker."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:82
 msgid "Switch to New Tab"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:396
@@ -1205,6 +1277,14 @@ msgid ""
 "This will permanently delete all saved credentials. This cannot be undone."
 msgstr ""
 
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr ""
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr ""
+
 #: src/views/widgets/SettingsDialog.qml:347
 msgid "Tint Header Bar"
 msgstr ""
@@ -1225,6 +1305,14 @@ msgstr ""
 msgid "Tracking and Ads"
 msgstr ""
 
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr ""
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr ""
+
 #: src/main.cpp:212
 msgid "URL to open"
 msgstr ""
@@ -1235,6 +1323,10 @@ msgstr ""
 
 #: src/views/history/HistoryView.qml:75 src/views/history/HistoryView.qml:97
 msgid "Unknown date"
+msgstr ""
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
 msgstr ""
 
 #: src/views/browser/ActionsMenu.qml:271
@@ -1252,6 +1344,10 @@ msgstr ""
 
 #: src/views/widgets/NavigationBar.qml:252
 msgid "Unpin"
+msgstr ""
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:348
@@ -1286,15 +1382,12 @@ msgstr ""
 msgid "WebRTC IP Protection"
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:483
-msgid ""
-"Widevine CDM version %1 is installed and active. DRM-protected content is "
-"available."
+#: src/views/widgets/SettingsDialog.qml:507
+msgid "Widevine %1 is active."
 msgstr ""
 
-#: src/views/widgets/SettingsDialog.qml:485
-msgid ""
-"Widevine CDM version %1 is installed. Enable to allow DRM-protected content."
+#: src/views/widgets/SettingsDialog.qml:509
+msgid "Enable Widevine %1 to play protected content."
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:481
@@ -1311,6 +1404,10 @@ msgstr ""
 
 #: src/views/widgets/ShortcutsDialog.qml:416
 msgid "Zoom Out"
+msgstr ""
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
 msgstr ""
 
 #: src/views/widgets/SettingsDialog.qml:483

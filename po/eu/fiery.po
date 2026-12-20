@@ -596,6 +596,144 @@ msgstr ""
 "sare lokaleko IP helbideak ere erabil ditzake, baina urruneko ostalariek ere "
 "zure sare lokaleko IP helbidea ikus dezakete."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Irten irakurketa-ikuspegitik"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Fitxak behar ahala kargatu"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Kargatu leheneratutako fitxak hautatzen dituzunean bakarrik."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Mantendu ainguratutako fitxak kargatuta"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Ez da artikulurik aurkitu orri honetan."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Eragotzi memoria askatzeko ainguratutako fitxak baztertzea."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Kargatu berriro orria berriz saiatzeko."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Fitxa honek huts egin du"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Probatu irakurketa-ikuspegia"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Letra-tipoa"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Kendu fitxa memoriatik"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Iragazketa kosmetikoa"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Ezkutatu iragarkien edukiontziak eta hutsuneak orria berriz kargatzean."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Iragazkien eguneratze automatikoa"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Egiaztatu egunero EasyList eta EasyPrivacy zerrendetarako eguneratzerik dagoen."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Iragazki-zerrendak"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Deskargatu EasyList eta EasyPrivacy zerrendetako azken iragazkiak."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Eguneratu"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Edukien blokeoa"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Aplikatu iragarki-blokeatzailea webgune honi orria berriro kargatzean."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Hirugarrenen cookieak"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Aldatu nabigatzailearen cookie-politika webgune honetarako."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Baimendu webgune honi scriptak exekutatzea orria berriro kargatzean."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Behartu modu iluna"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Erakutsi webgune hau modu ilunean orria berriro kargatzean."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Aktibatuta"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Desaktibatuta"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Ordeztu HTTP User-Agent goiburua. Utzi hutsik balio lehenetsia erabiltzeko."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Webguneko datuak"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Orriak ikus ditzakeen cookieak: %1 · Tokiko biltegiko sarrerak: %2 · Saioko sarrerak: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Lehenetsia"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Erabiltzaile-agentea"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Garbitu"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min irakurtzeko"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

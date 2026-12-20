@@ -589,6 +589,144 @@ msgstr ""
 "WebRTC voi käyttää paikallisverkon IP-osoitteita, mutta etäkoneet näkevät "
 "myös paikallisverkon IP-osoitteet."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Poistu lukunäkymästä"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Välilehtien lataus tarvittaessa"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Lataa palautetut välilehdet vasta, kun ne valitaan."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Pidä kiinnitetyt välilehdet ladattuina"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Tältä sivulta ei löytynyt artikkelia."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Estä kiinnitettyjen välilehtien poistaminen muistista muistin vapauttamiseksi."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Yritä uudelleen lataamalla sivu uudelleen."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Tämä välilehti kaatui"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Kokeile lukunäkymää"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Fontti"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Poista välilehti muistista"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kosmeettinen suodatus"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Piilota mainosalueet ja tyhjät tilat, kun sivu ladataan uudelleen."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Suodattimien automaattinen päivitys"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Tarkista EasyList- ja EasyPrivacy-luetteloiden päivitykset päivittäin."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Suodatinluettelot"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Lataa uusimmat EasyList- ja EasyPrivacy-suodattimet."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Päivitä"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Sisällön esto"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Käytä sivustolla mainosten estoa uudelleenlatauksen jälkeen."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Kolmannen osapuolen evästeet"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Ohita selaimen evästekäytäntö tällä sivustolla."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Salli sivuston suorittaa komentosarjoja uudelleenlatauksen jälkeen."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Pakota tumma tila"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Näytä sivusto tummassa tilassa uudelleenlatauksen jälkeen."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Käytössä"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Ei käytössä"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Korvaa HTTP-pyynnön User-Agent-otsake. Käytä oletusta jättämällä kenttä tyhjäksi."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Sivuston tiedot"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Sivulle näkyvät evästeet: %1 · Paikalliset tallenteet: %2 · Istuntotallenteet: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Oletus"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Käyttäjäagentti"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Tyhjennä"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min lukuaikaa"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

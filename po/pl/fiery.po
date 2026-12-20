@@ -591,6 +591,144 @@ msgstr ""
 "także używać miejscowych adresów sieciowych IP, lecz zdalni gospodarze także "
 "będą mogli zobaczyć twoje adresy IP z twojej miejscowej sieci."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Opuść tryb czytania"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Wczytywanie kart na żądanie"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Wczytuj przywrócone karty dopiero po ich wybraniu."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Zachowaj przypięte karty w pamięci"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Nie znaleziono artykułu na tej stronie."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Nie usuwaj przypiętych kart z pamięci w celu jej zwolnienia."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Odśwież stronę, aby spróbować ponownie."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Ta karta uległa awarii"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Wypróbuj tryb czytania"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Krój pisma"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Usuń kartę z pamięci"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Filtrowanie kosmetyczne"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Ukrywaj bloki reklamowe i puste miejsca po ponownym wczytaniu strony."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Automatyczne aktualizacje filtrów"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Codziennie sprawdzaj dostępność aktualizacji list EasyList i EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Listy filtrów"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Pobierz najnowsze filtry z list EasyList i EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Zaktualizuj"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Blokowanie treści"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Zastosuj blokowanie reklam na tej stronie po jej ponownym wczytaniu."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Ciasteczka stron trzecich"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Zmień zasady przeglądarki dotyczące ciasteczek dla tej witryny."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Zezwól tej witrynie na uruchamianie skryptów po ponownym wczytaniu."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Wymuś tryb ciemny"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Wyświetl tę witrynę w trybie ciemnym po ponownym wczytaniu."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Włączone"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Wyłączone"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Zastąp nagłówek HTTP User-Agent. Pozostaw puste pole, aby użyć wartości domyślnej."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Dane witryny"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Ciasteczka widoczne dla strony: %1 · Wpisy w pamięci lokalnej: %2 · Wpisy sesji: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Domyślne"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Identyfikator przeglądarki"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Wyczyść"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min czytania"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

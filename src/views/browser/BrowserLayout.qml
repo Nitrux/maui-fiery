@@ -14,6 +14,37 @@ Item
 
     property url url
     property bool pinned: false
+    property var openerTab: null
+    property var ownerView: null
+    readonly property bool capturing: {
+        for (let i = 0; i < count; ++i)
+            if (model.get(i).captureCount > 0)
+                return true
+        return false
+    }
+    property var pendingUrls: []
+    property int pendingPane: 0
+    readonly property bool deferred: pendingUrls.length > 0
+    readonly property int sessionPane: deferred ? pendingPane : activeSplitIndex
+
+    function loadPending(background = false)
+    {
+        if (!deferred || (!tabSelected && !background) || !currentItem)
+            return
+        const paths = pendingUrls
+        currentItem.url = paths[0]
+        if (paths.length > 1)
+            split(paths[1])
+        currentIndex = pendingPane
+        if (tabSelected)
+            currentItem.webView.forceActiveFocus()
+        pendingUrls = []
+    }
+
+    onTabSelectedChanged: {
+        if (tabSelected && deferred)
+            Qt.callLater(loadPending)
+    }
     property WebEngineProfile browserProfile: root.profile
     property bool faviconRenderingEnabled: true
     property int popupGeometryNudge: 0
@@ -37,8 +68,8 @@ Item
     readonly property alias count : _splitView.count
     readonly property alias currentItem : _splitView.currentItem
     readonly property alias model : _splitView.contentModel
-    readonly property string title : currentItem ? currentItem.title : ""
-    readonly property var urls : count === 2 ?  [model.get(0).url,  model.get(1).url] : [currentItem.url]
+    readonly property string title : deferred ? pendingUrls[pendingPane] : currentItem ? currentItem.title : ""
+    readonly property var urls : deferred ? pendingUrls : count === 2 ? [model.get(0).url, model.get(1).url] : currentItem ? [currentItem.url] : []
 
     readonly property alias browser : _splitView.currentItem
     readonly property url faviconSource: currentItem ? currentItem.faviconSource : ""
@@ -75,6 +106,22 @@ Item
         }
 
         _webFullScreenItem = null
+    }
+
+    readonly property bool canDiscard: {
+        if (!count || tabSelected)
+            return false
+        for (let i = 0; i < count; ++i)
+            if (!model.get(i).canDiscard)
+                return false
+        return true
+    }
+
+    function discard()
+    {
+        if (canDiscard)
+            for (let i = 0; i < count; ++i)
+                model.get(i).discard()
     }
 
     function capturePreview()

@@ -577,3 +577,141 @@ msgid ""
 "local network IP addresses, but remote hosts can also see your local network "
 "IP address."
 msgstr ""
+
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Forlasi legoreĝimon"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Prokrastita ŝargado de langetoj"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Ŝargi restarigitajn langetojn nur kiam vi elektas ilin."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Teni alpinglitajn langetojn ŝargitaj"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "Neniu artikolo trovita sur ĉi tiu paĝo."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Ne malŝargi alpinglitajn langetojn por liberigi memoron."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Reŝargu la paĝon por reprovi."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Ĉi tiu langeto paneis"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Provi legoreĝimon"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Tiparo"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Malŝargi langeton"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Kosmetika filtrado"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Kaŝi reklamujojn kaj malplenajn spacojn post reŝargo de la paĝo."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Aŭtomata ĝisdatigo de filtriloj"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Ĉiutage kontroli ĉu estas ĝisdatigoj por EasyList kaj EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Listoj de filtriloj"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Elŝuti la plej novajn filtrilojn de EasyList kaj EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Ĝisdatigi"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Blokado de enhavo"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Apliki la reklamblokilon al ĉi tiu retejo post reŝargo."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Kuketoj de triaj partioj"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Anstataŭigi la kuketopolitikon de la retumilo por ĉi tiu retejo."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Permesi al ĉi tiu retejo ruli skriptojn post reŝargo."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Devigi malhelan reĝimon"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Montri ĉi tiun retejon en malhela reĝimo post reŝargo."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Ŝaltita"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Malŝaltita"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Anstataŭigi la HTTP-kapon User-Agent. Lasu malplena por uzi la defaŭltan valoron."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Retejaj datumoj"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Kuketoj videblaj por la paĝo: %1 · Lokaj konservaĵoj: %2 · Seancaj eroj: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Defaŭlta"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Uzanto-agento"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Vakigi"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min da legado"

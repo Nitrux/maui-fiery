@@ -601,6 +601,144 @@ msgstr ""
 "també es poden usar les adreces IP de la xarxa local, però els servidors "
 "remots també poden veure l'adreça IP de la xarxa local."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Surt de la vista de lectura"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Càrrega diferida de pestanyes"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Carrega les pestanyes restaurades només quan les seleccioneu."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Mantén carregades les pestanyes fixades"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "No s’ha trobat cap article en aquesta pàgina."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Evita que es descartin les pestanyes fixades per a alliberar memòria."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Torna a carregar la pàgina per a tornar-ho a provar."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Aquesta pestanya ha fallat"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Prova la vista de lectura"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Tipus de lletra"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Allibera la pestanya de la memòria"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Filtratge cosmètic"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Amaga els contenidors d’anuncis i els espais buits en tornar a carregar la pàgina."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Actualització automàtica dels filtres"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Comprova cada dia si hi ha actualitzacions d’EasyList i EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Llistes de filtres"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Baixa els filtres més recents d’EasyList i EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Actualitza"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Bloqueig de contingut"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Aplica el bloquejador d’anuncis a aquest lloc en tornar a carregar la pàgina."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Galetes de tercers"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Substitueix la política de galetes del navegador per a aquest lloc."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Permet que aquest lloc executi scripts en tornar a carregar la pàgina."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Força el mode fosc"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Mostra aquest lloc en mode fosc en tornar a carregar la pàgina."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Activat"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Desactivat"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Substitueix la capçalera HTTP User-Agent. Deixeu el camp buit per a usar el valor predeterminat."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Dades del lloc"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Galetes visibles per a la pàgina: %1 · Entrades d’emmagatzematge local: %2 · Entrades de sessió: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Predeterminat"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Agent d’usuari"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Neteja"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "min de lectura"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

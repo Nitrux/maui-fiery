@@ -598,6 +598,144 @@ msgstr ""
 "може також використовувати IP-адреси локальної мережі, але віддалені вузли "
 "також можуть отримувати дані щодо вашої IP-адреси у локальній мережі."
 
+#: src/views/browser/Browser.qml:1457
+#: src/views/browser/BrowserView.qml:1970
+msgid "Exit Reader View"
+msgstr "Вийти з режиму читання"
+
+#: src/views/widgets/SettingsDialog.qml:82
+msgid "Lazy Tab Loading"
+msgstr "Відкладене завантаження вкладок"
+
+#: src/views/widgets/SettingsDialog.qml:83
+msgid "Load restored tabs only when you select them."
+msgstr "Завантажувати відновлені вкладки лише після їх вибору."
+
+#: src/views/widgets/SettingsDialog.qml:414
+msgid "Keep Pinned Tabs Loaded"
+msgstr "Залишати закріплені вкладки завантаженими"
+
+#: src/views/browser/Browser.qml:1461
+msgid "No article found on this page."
+msgstr "На цій сторінці не знайдено статті."
+
+#: src/views/widgets/SettingsDialog.qml:415
+msgid "Prevent pinned tabs from being discarded to free memory."
+msgstr "Не вивантажувати закріплені вкладки для звільнення пам’яті."
+
+#: src/views/browser/Browser.qml:1618
+msgid "Reload the page to try again."
+msgstr "Перезавантажте сторінку, щоб повторити спробу."
+
+#: src/views/browser/Browser.qml:1617
+msgid "This tab crashed"
+msgstr "Ця вкладка аварійно завершила роботу"
+
+#: src/views/browser/BrowserView.qml:1972
+msgid "Try Reader View"
+msgstr "Спробувати режим читання"
+
+#: src/views/browser/Browser.qml:1457
+msgid "Typeface"
+msgstr "Гарнітура"
+
+#: src/views/widgets/NavigationBar.qml:311
+msgid "Unload Tab"
+msgstr "Вивантажити вкладку"
+
+#: src/views/widgets/SettingsDialog.qml:679
+msgid "Cosmetic Filtering"
+msgstr "Косметичне фільтрування"
+
+#: src/views/widgets/SettingsDialog.qml:680
+msgid "Hide ad containers and empty spaces after reloading the page."
+msgstr "Приховувати рекламні блоки й порожні місця після перезавантаження сторінки."
+
+#: src/views/widgets/SettingsDialog.qml:694
+msgid "Automatic Filter Updates"
+msgstr "Автоматичне оновлення фільтрів"
+
+#: src/views/widgets/SettingsDialog.qml:695
+msgid "Check for updates to EasyList and EasyPrivacy daily."
+msgstr "Щодня перевіряти наявність оновлень для EasyList та EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:709
+msgid "Filter Lists"
+msgstr "Списки фільтрів"
+
+#: src/views/widgets/SettingsDialog.qml:710
+msgid "Download the latest EasyList and EasyPrivacy filters."
+msgstr "Завантажити найновіші фільтри EasyList та EasyPrivacy."
+
+#: src/views/widgets/SettingsDialog.qml:714
+msgid "Update"
+msgstr "Оновити"
+
+#: src/views/browser/BrowserView.qml:653
+msgid "Content Blocking"
+msgstr "Блокування вмісту"
+
+#: src/views/browser/BrowserView.qml:654
+msgid "Apply the ad blocker to this site after reloading."
+msgstr "Застосовувати блокувальник реклами на цьому сайті після перезавантаження."
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Third-Party Cookies"
+msgstr "Сторонні куки"
+
+#: src/views/browser/BrowserView.qml:667
+msgid "Override the browser’s cookie policy for this site."
+msgstr "Змінити правила браузера щодо куків для цього сайту."
+
+#: src/views/browser/BrowserView.qml:668
+msgid "Allow this site to run scripts after reloading."
+msgstr "Дозволити цьому сайту запускати скрипти після перезавантаження."
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Force Dark Mode"
+msgstr "Примусово ввімкнути темний режим"
+
+#: src/views/browser/BrowserView.qml:669
+msgid "Display this site in dark mode after reloading."
+msgstr "Показувати цей сайт у темному режимі після перезавантаження."
+
+#: src/views/browser/BrowserView.qml:681
+msgid "On"
+msgstr "Увімкнено"
+
+#: src/views/browser/BrowserView.qml:681
+msgid "Off"
+msgstr "Вимкнено"
+
+#: src/views/browser/BrowserView.qml:696
+msgid "Override the HTTP User-Agent header. Leave empty to use the default."
+msgstr "Перевизначити заголовок HTTP User-Agent. Залиште поле порожнім, щоб використовувати типове значення."
+
+#: src/views/browser/BrowserView.qml:711
+msgid "Site Data"
+msgstr "Дані сайту"
+
+#: src/views/browser/BrowserView.qml:581
+msgid "Page-visible cookies: %1 · Local storage entries: %2 · Session entries: %3"
+msgstr "Куки, видимі для сторінки: %1 · Записи локального сховища: %2 · Записи сеансу: %3"
+
+#: src/views/browser/BrowserView.qml:681
+#: src/views/browser/BrowserView.qml:702
+msgid "Default"
+msgstr "Типово"
+
+#: src/views/browser/BrowserView.qml:695
+msgid "User Agent"
+msgstr "Агент користувача"
+
+#: src/views/browser/BrowserView.qml:716
+msgid "Clear"
+msgstr "Очистити"
+
+#: src/views/browser/Browser.qml:1457
+msgid "min read"
+msgstr "хв читання"
+
 #~ msgid "Fiery"
 #~ msgstr "Fiery"
 

@@ -225,6 +225,17 @@ int main(int argc, char *argv[])
 
     PortalInhibit portalInhibit(8, QStringLiteral("Playing media"), &app);
     QQmlApplicationEngine engine;
+    const auto script = [](const QString &path) {
+        QFile file(path);
+        if (!file.open(QIODevice::ReadOnly))
+            qWarning() << "Cannot load browser script" << path;
+        return QString::fromUtf8(file.readAll());
+    };
+    engine.rootContext()->setContextProperty("fieryPip", script(":/pip.js"));
+    engine.rootContext()->setContextProperty("fieryTabGuard", script(":/tabguard.js"));
+    engine.rootContext()->setContextProperty("fieryReaderCheck", script(":/reader/Readability-readerable.js"));
+    const QString readerScript = script(":/reader/Readability.js") + "\n" + script(":/reader/view.js");
+    engine.rootContext()->setContextProperty("fieryReader", readerScript);
     engine.rootContext()->setContextProperty(QStringLiteral("fieryLaunchUrls"), launchUrls);
     engine.rootContext()->setContextProperty(QStringLiteral("portalInhibit"), &portalInhibit);
     engine.rootContext()->setContextProperty(QStringLiteral("fieryFaviconCachePath"), faviconCachePath);
